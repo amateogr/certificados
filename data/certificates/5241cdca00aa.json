@@ -2,12 +2,12 @@
   "added_at": "2026-12-15",
   "category": "Ciencia de datos e IA",
   "confidence": {
-    "category": 0.8,
-    "expiry_date": 0.9,
-    "issue_date": 0.95,
-    "issuer": 0.95,
-    "skills": 0.5,
-    "title": 0.95
+    "category": 1.0,
+    "expiry_date": 1.0,
+    "issue_date": 1.0,
+    "issuer": 1.0,
+    "skills": 0.9,
+    "title": 1.0
   },
   "credential_id": "2A7IGH0QQ8HR",
   "expiry_date": null,
@@ -17,10 +17,11 @@
   "issues": [],
   "kind": "course",
   "language": "en",
-  "original": null,
+  "original": "originals/5241cdca00aa.pdf",
   "parents": [],
   "skills": [
-    "Inteligencia artificial"
+    "AI Foundations",
+    "Artificial Intelligence"
   ],
   "source": {
     "name": null,
@@ -29,8 +30,8 @@
     "url": "https://www.coursera.org/account/accomplishments/verify/2A7IGH0QQ8HR"
   },
   "status": "ok",
-  "summary": "Curso de IBM en Coursera.",
-  "thumbnail": null,
+  "summary": "Certificado de finalización del curso en línea 'AI Foundations: How Artificial Intelligence Works', autorizado por IBM y ofrecido a través de Coursera.",
+  "thumbnail": "thumbs/5241cdca00aa.webp",
   "title": "AI Foundations: How Artificial Intelligence Works",
-  "verification_url": "https://www.coursera.org/account/accomplishments/verify/2A7IGH0QQ8HR"
+  "verification_url": "https://coursera.org/verify/2A7IGH0QQ8HR"
 }

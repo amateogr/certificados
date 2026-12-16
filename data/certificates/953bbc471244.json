@@ -2,12 +2,12 @@
   "added_at": "2026-12-15",
   "category": "Ciberseguridad",
   "confidence": {
-    "category": 0.8,
-    "expiry_date": 0.9,
-    "issue_date": 0.95,
-    "issuer": 0.95,
-    "skills": 0.5,
-    "title": 0.95
+    "category": 1.0,
+    "expiry_date": 1.0,
+    "issue_date": 1.0,
+    "issuer": 1.0,
+    "skills": 0.9,
+    "title": 1.0
   },
   "credential_id": "0MMZX1XMUN4W",
   "expiry_date": null,
@@ -17,13 +17,13 @@
   "issues": [],
   "kind": "course",
   "language": "en",
-  "original": null,
+  "original": "originals/953bbc471244.pdf",
   "parents": [
     "3f3bd445bd39"
   ],
   "skills": [
-    "Búsqueda de empleo",
-    "Ciberseguridad"
+    "Cybersecurity",
+    "Cybersecurity Jobs"
   ],
   "source": {
     "name": null,
@@ -32,8 +32,8 @@
     "url": "https://www.coursera.org/account/accomplishments/verify/0MMZX1XMUN4W"
   },
   "status": "ok",
-  "summary": "Curso de Google en Coursera.",
-  "thumbnail": null,
+  "summary": "Certificado del curso en línea 'Put It to Work: Prepare for Cybersecurity Jobs', autorizado por Google y ofrecido a través de Coursera.",
+  "thumbnail": "thumbs/953bbc471244.webp",
   "title": "Put It to Work: Prepare for Cybersecurity Jobs",
-  "verification_url": "https://www.coursera.org/account/accomplishments/verify/0MMZX1XMUN4W"
+  "verification_url": "https://coursera.org/verify/0MMZX1XMUN4W"
 }

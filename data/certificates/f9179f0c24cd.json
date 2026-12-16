@@ -1,13 +1,13 @@
 {
   "added_at": "2026-12-15",
-  "category": "Ingeniería de software",
+  "category": "Diseño y multimedia",
   "confidence": {
-    "category": 0.8,
-    "expiry_date": 0.9,
-    "issue_date": 0.95,
-    "issuer": 0.95,
-    "skills": 0.5,
-    "title": 0.95
+    "category": 0.9,
+    "expiry_date": 1.0,
+    "issue_date": 1.0,
+    "issuer": 1.0,
+    "skills": 1.0,
+    "title": 1.0
   },
   "credential_id": "JPW0DIF4925L",
   "expiry_date": null,
@@ -17,11 +17,11 @@
   "issues": [],
   "kind": "course",
   "language": "en",
-  "original": null,
+  "original": "originals/f9179f0c24cd.pdf",
   "parents": [],
   "skills": [
-    "Diseño web",
-    "UX"
+    "Web Design",
+    "User Experience Engineering"
   ],
   "source": {
     "name": null,
@@ -30,8 +30,8 @@
     "url": "https://www.coursera.org/account/accomplishments/verify/JPW0DIF4925L"
   },
   "status": "ok",
-  "summary": "Curso de Northeastern University en Coursera.",
-  "thumbnail": null,
+  "summary": "Certificado de finalización del curso en línea \"Web Design and User Experience Engineering: Assessment\" emitido por Northeastern University a través de Coursera.",
+  "thumbnail": "thumbs/f9179f0c24cd.webp",
   "title": "Web Design and User Experience Engineering: Assessment",
-  "verification_url": "https://www.coursera.org/account/accomplishments/verify/JPW0DIF4925L"
+  "verification_url": "https://coursera.org/verify/JPW0DIF4925L"
 }

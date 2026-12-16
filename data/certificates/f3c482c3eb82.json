@@ -1,26 +1,27 @@
 {
   "added_at": "2026-12-15",
-  "category": "Humanidades y derecho",
+  "category": "Negocios",
   "confidence": {
     "category": 0.8,
-    "expiry_date": 0.9,
-    "issue_date": 0.95,
-    "issuer": 0.95,
-    "skills": 0.5,
-    "title": 0.95
+    "expiry_date": 1.0,
+    "issue_date": 1.0,
+    "issuer": 1.0,
+    "skills": 0.9,
+    "title": 1.0
   },
   "credential_id": "171GZOBNKHPQ",
   "expiry_date": null,
   "id": "f3c482c3eb82",
   "issue_date": "2026-12-04",
-  "issuer": "Technion – Israel Institute of Technology",
+  "issuer": "Technion - Israel Institute of Technology",
   "issues": [],
   "kind": "course",
   "language": "en",
-  "original": null,
+  "original": "originals/f3c482c3eb82.pdf",
   "parents": [],
   "skills": [
-    "Creatividad"
+    "Creativity",
+    "Idea Generation"
   ],
   "source": {
     "name": null,
@@ -29,8 +30,8 @@
     "url": "https://www.coursera.org/account/accomplishments/verify/171GZOBNKHPQ"
   },
   "status": "ok",
-  "summary": "Curso de Technion – Israel Institute of Technology en Coursera.",
-  "thumbnail": null,
+  "summary": "Certificado de la finalización del curso en línea 'Cracking the Creativity Code: Discovering Ideas' ofrecido por Technion - Israel Institute of Technology a través de Coursera.",
+  "thumbnail": "thumbs/f3c482c3eb82.webp",
   "title": "Cracking the Creativity Code: Discovering Ideas",
-  "verification_url": "https://www.coursera.org/account/accomplishments/verify/171GZOBNKHPQ"
+  "verification_url": "https://coursera.org/verify/171GZOBNKHPQ"
 }

@@ -2,12 +2,12 @@
   "added_at": "2026-12-15",
   "category": "Ciencia de datos e IA",
   "confidence": {
-    "category": 0.8,
-    "expiry_date": 0.9,
-    "issue_date": 0.95,
-    "issuer": 0.95,
-    "skills": 0.5,
-    "title": 0.95
+    "category": 0.9,
+    "expiry_date": 1.0,
+    "issue_date": 1.0,
+    "issuer": 1.0,
+    "skills": 0.9,
+    "title": 1.0
   },
   "credential_id": "FKZYRCK1L2T7",
   "expiry_date": null,
@@ -17,12 +17,12 @@
   "issues": [],
   "kind": "course",
   "language": "en",
-  "original": null,
+  "original": "originals/def011ba80e4.pdf",
   "parents": [],
   "skills": [
-    "Ingeniería de prompts",
-    "IA generativa",
-    "Inteligencia artificial"
+    "Prompt Engineering",
+    "Generative AI",
+    "AI Prompts"
   ],
   "source": {
     "name": null,
@@ -31,8 +31,8 @@
     "url": "https://www.coursera.org/account/accomplishments/verify/FKZYRCK1L2T7"
   },
   "status": "ok",
-  "summary": "Curso de IBM en Coursera.",
-  "thumbnail": null,
+  "summary": "Certificado de finalización del curso en línea 'Prompt Engineering for Generative AI: Build Better AI Prompts' ofrecido por IBM a través de Coursera.",
+  "thumbnail": "thumbs/def011ba80e4.webp",
   "title": "Prompt Engineering for Generative AI: Build Better AI Prompts",
-  "verification_url": "https://www.coursera.org/account/accomplishments/verify/FKZYRCK1L2T7"
+  "verification_url": "https://coursera.org/verify/FKZYRCK1L2T7"
 }

@@ -2,25 +2,32 @@
   "added_at": "2026-12-15",
   "category": "Ciberseguridad",
   "confidence": {
-    "category": 0.8,
-    "expiry_date": 0.9,
-    "issue_date": 0.95,
-    "issuer": 0.95,
-    "skills": 0.5,
-    "title": 0.95
+    "category": 1.0,
+    "expiry_date": 1.0,
+    "issue_date": 0.0,
+    "issuer": 1.0,
+    "skills": 0.9,
+    "title": 1.0
   },
   "credential_id": "228BKTRV045D",
-  "expiry_date": null,
+  "expiry_date": "2026-11-14",
   "id": "3f3bd445bd39",
   "issue_date": "2026-11-14",
   "issuer": "Google",
   "issues": [],
   "kind": "professional-certificate",
   "language": "en",
-  "original": null,
+  "original": "originals/3f3bd445bd39.pdf",
   "parents": [],
   "skills": [
-    "Ciberseguridad"
+    "Python",
+    "Linux",
+    "SQL",
+    "SIEM",
+    "IDS",
+    "Cybersecurity",
+    "Network Security",
+    "Risk Management"
   ],
   "source": {
     "name": null,
@@ -29,8 +36,8 @@
     "url": "https://www.coursera.org/account/accomplishments/professional-cert/228BKTRV045D"
   },
   "status": "ok",
-  "summary": "Certificado profesional de 9 cursos de Google en Coursera.",
-  "thumbnail": null,
+  "summary": "Certificado profesional de Google Cybersecurity completado en línea a través de Coursera por Ángel Mateo G. R.",
+  "thumbnail": "thumbs/3f3bd445bd39.webp",
   "title": "Google Cybersecurity",
-  "verification_url": "https://www.coursera.org/account/accomplishments/professional-cert/228BKTRV045D"
+  "verification_url": "https://coursera.org/verify/professional-cert/228BKTRV045D"
 }

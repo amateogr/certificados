@@ -2,12 +2,12 @@
   "added_at": "2026-12-15",
   "category": "Ciberseguridad",
   "confidence": {
-    "category": 0.8,
-    "expiry_date": 0.9,
-    "issue_date": 0.95,
-    "issuer": 0.95,
-    "skills": 0.5,
-    "title": 0.95
+    "category": 0.9,
+    "expiry_date": 1.0,
+    "issue_date": 1.0,
+    "issuer": 1.0,
+    "skills": 0.8,
+    "title": 1.0
   },
   "credential_id": "HA285YHJBQ82",
   "expiry_date": null,
@@ -17,12 +17,15 @@
   "issues": [],
   "kind": "course",
   "language": "en",
-  "original": null,
+  "original": "originals/825522678923.pdf",
   "parents": [
     "3f3bd445bd39"
   ],
   "skills": [
-    "Gestión de vulnerabilidades"
+    "Assets",
+    "Threats",
+    "Vulnerabilities",
+    "Ciberseguridad"
   ],
   "source": {
     "name": null,
@@ -31,8 +34,8 @@
     "url": "https://www.coursera.org/account/accomplishments/verify/HA285YHJBQ82"
   },
   "status": "ok",
-  "summary": "Curso de Google en Coursera.",
-  "thumbnail": null,
+  "summary": "Certificado de finalización del curso en línea 'Assets, Threats, and Vulnerabilities' autorizado por Google a través de Coursera.",
+  "thumbnail": "thumbs/825522678923.webp",
   "title": "Assets, Threats, and Vulnerabilities",
-  "verification_url": "https://www.coursera.org/account/accomplishments/verify/HA285YHJBQ82"
+  "verification_url": "https://coursera.org/verify/HA285YHJBQ82"
 }

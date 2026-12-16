@@ -2,12 +2,12 @@
   "added_at": "2026-12-15",
   "category": "Ciberseguridad",
   "confidence": {
-    "category": 0.8,
-    "expiry_date": 0.9,
-    "issue_date": 0.95,
-    "issuer": 0.95,
-    "skills": 0.5,
-    "title": 0.95
+    "category": 0.9,
+    "expiry_date": 1.0,
+    "issue_date": 1.0,
+    "issuer": 1.0,
+    "skills": 1.0,
+    "title": 1.0
   },
   "credential_id": "ILGH6UNMD3DE",
   "expiry_date": null,
@@ -17,12 +17,12 @@
   "issues": [],
   "kind": "course",
   "language": "en",
-  "original": null,
+  "original": "originals/ec795ff7ff60.pdf",
   "parents": [
     "3f3bd445bd39"
   ],
   "skills": [
-    "Detección y respuesta"
+    "Detection and Response"
   ],
   "source": {
     "name": null,
@@ -31,8 +31,8 @@
     "url": "https://www.coursera.org/account/accomplishments/verify/ILGH6UNMD3DE"
   },
   "status": "ok",
-  "summary": "Curso de Google en Coursera.",
-  "thumbnail": null,
+  "summary": "Certificado de finalización del curso en línea Sound the Alarm: Detection and Response, autorizado por Google a través de Coursera.",
+  "thumbnail": "thumbs/ec795ff7ff60.webp",
   "title": "Sound the Alarm: Detection and Response",
-  "verification_url": "https://www.coursera.org/account/accomplishments/verify/ILGH6UNMD3DE"
+  "verification_url": "https://coursera.org/verify/ILGH6UNMD3DE"
 }
