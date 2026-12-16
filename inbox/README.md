@@ -10,7 +10,9 @@ publica el sitio. Si un archivo no se puede procesar, pasa a `inbox/failed/` con
 
 Sube el PDF/PNG igualmente: si el **ID de credencial** que lee la IA (p. ej. el código de verificación de Coursera
 o el ID de HackerRank) coincide con un registro existente, el archivo **se adjunta a ese registro** (miniatura +
-original) y conserva su especialización/curso padre. No se crea un duplicado. Subir el mismo archivo otra vez
+original) y conserva su especialización/curso padre. **El archivo manda sobre el CV/enlace**: título, institución,
+fechas, área, habilidades y resumen se reemplazan por lo leído del archivo (solo si esa lectura es fiable; si no, se
+conservan los datos previos y solo se adjunta el archivo). No se crea un duplicado. Subir el mismo archivo otra vez
 tampoco duplica.
 
 * Sin ID de credencial legible (o de menos de 6 caracteres) no se puede emparejar: se crearía un registro nuevo.

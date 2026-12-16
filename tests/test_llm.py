@@ -124,3 +124,42 @@ def test_env_can_override_provider():
     cfg = {"provider": "github-models", "model": "m1", "gemini_model": "g1"}
     p = make_provider(cfg, {"CERTFOLIO_PROVIDER": "gemini", "GEMINI_API_KEY": "k"})
     assert isinstance(p, Gemini)
+
+
+# ---------- diagnóstico de respuestas que no son JSON ----------
+
+class _FakeResp:
+    def __init__(self, body: bytes, status=200, ctype="text/html", url="https://example.test/x"):
+        self._b, self.status, self._u = body, status, url
+        self.headers = {"Content-Type": ctype}
+
+    def read(self, n=-1):
+        return self._b[:n] if n and n > 0 else self._b
+
+    def geturl(self):
+        return self._u
+
+    def __enter__(self):
+        return self
+
+    def __exit__(self, *a):
+        return False
+
+
+def test_non_json_200_reports_status_type_and_snippet(monkeypatch):
+    from certfolio import llm
+    monkeypatch.setattr(llm.urllib.request, "urlopen",
+                        lambda req, timeout=0: _FakeResp(b"<html>Sign in to GitHub</html>", url="https://github.com/login"))
+    with pytest.raises(llm.LLMError) as e:
+        llm._post_json("https://models.example/inference", {}, {}, 5)
+    msg = str(e.value)
+    assert "HTTP 200" in msg and "text/html" in msg and "Sign in to GitHub" in msg and "github.com" in msg
+    assert "Bearer" not in msg
+
+
+def test_snippet_is_single_line_and_capped(monkeypatch):
+    from certfolio import llm
+    monkeypatch.setattr(llm.urllib.request, "urlopen", lambda req, timeout=0: _FakeResp(b"a\n\n" + b"x" * 5000))
+    with pytest.raises(llm.LLMError) as e:
+        llm._post_json("https://models.example/inference", {}, {}, 5)
+    assert "\n" not in str(e.value) and len(str(e.value)) < 400

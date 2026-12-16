@@ -86,3 +86,11 @@ GITHUB_TOKEN=... python -m certfolio ingest-url https://www.credly.com/badges/..
 
 Conecta el repo, *build command* `pip install -r requirements.txt && python -m certfolio build --out public`,
 *output* `public`. `site/_headers` ya incluye cabeceras de seguridad. Con repo privado, las originales no se exponen.
+
+
+## Si los archivos acaban en `inbox/failed/`
+
+1. Abre el `.error.txt` de al lado: ahora indica el estado HTTP, el tipo de contenido y un fragmento de lo que respondió el servidor.
+2. Reintento: mueve el archivo de `inbox/failed/` a `inbox/`, borra su `.error.txt` y haz push (prueba primero con UNO).
+3. Alternativa a GitHub Models: crea una clave gratuita en https://aistudio.google.com/apikey, guárdala como secreto
+   `GEMINI_API_KEY` (*Settings → Secrets and variables → Actions*) y pon `"provider": "gemini"` en `config.json → llm`.

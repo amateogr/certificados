@@ -49,12 +49,14 @@ jobs:
           # Se pasa por variable de entorno (nunca interpolado en el shell) para evitar inyección de comandos.
           ISSUE_BODY: ${{ github.event.issue.body }}
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
         run: python -m certfolio ingest-issue --body-env ISSUE_BODY --report report.json --comment-file comment.md
 
       - name: Ingest inbox
         if: github.event_name != 'issues'
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
         run: python -m certfolio ingest-inbox --report report.json
 
       - name: Commit results

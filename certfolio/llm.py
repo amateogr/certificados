@@ -6,6 +6,7 @@ import json
 import re
 import time
 import urllib.error
+import urllib.parse
 import urllib.request
 
 from .schema import CATEGORIES
@@ -61,6 +62,17 @@ def parse_model_json(text: str) -> dict:
     raise LLMError("model reply is not a JSON object")
 
 
+def _describe_non_json(resp, raw: bytes) -> str:
+    """Mensaje de diagnóstico: estado, tipo de contenido, host final y un fragmento (una línea, acotado)."""
+    ctype = str(getattr(resp, "headers", {}).get("Content-Type", "?"))[:60]
+    try:
+        host = urllib.parse.urlsplit(resp.geturl()).hostname or "?"
+    except Exception:
+        host = "?"
+    snippet = " ".join(raw[:300].decode("utf-8", "replace").split())[:160]
+    return f"HTTP {getattr(resp, 'status', '?')} non-JSON reply ({ctype}) from {host}: {snippet}"
+
+
 def _post_json(url: str, headers: dict, body: dict, timeout: float) -> tuple[int, dict]:
     req = urllib.request.Request(
         url, data=json.dumps(body).encode(), method="POST",
@@ -68,7 +80,11 @@ def _post_json(url: str, headers: dict, body: dict, timeout: float) -> tuple[int
     )
     try:
         with urllib.request.urlopen(req, timeout=timeout) as resp:
-            return resp.status, json.loads(resp.read(5_000_000))
+            raw = resp.read(5_000_000)
+            try:
+                return resp.status, json.loads(raw)
+            except json.JSONDecodeError as exc:
+                raise LLMError(_describe_non_json(resp, raw)) from exc
     except urllib.error.HTTPError as exc:
         try:
             payload = json.loads(exc.read(100_000))

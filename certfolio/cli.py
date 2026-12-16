@@ -30,6 +30,8 @@ def extract_urls(body: str) -> list[str]:
 
 
 MIN_CREDENTIAL_LEN = 6
+FILE_PRIORITY_FIELDS = ("title", "issuer", "issue_date", "expiry_date", "category", "skills", "credential_id",
+                        "verification_url", "language", "summary")
 
 
 class Pipeline:
@@ -57,7 +59,13 @@ class Pipeline:
             if match.get("thumbnail") or not (source.thumb_source or source.original):
                 return {"source": label, "status": "duplicate", "id": match["id"], "title": match.get("title"),
                         "issuer": match.get("issuer"), "issues": []}
-            kept = self.store.save(match, source.thumb_source, source.original, source.ext)
+            merged = dict(match)
+            if record.get("status") == "ok":  # el archivo manda; si su lectura no es fiable, se conservan los datos previos
+                for key in FILE_PRIORITY_FIELDS:
+                    if record.get(key) not in (None, "", []):
+                        merged[key] = record[key]
+                merged["confidence"] = {**match.get("confidence", {}), **record.get("confidence", {})}
+            kept = self.store.save(merged, source.thumb_source, source.original, source.ext)
             return {"source": label, "status": "merged", "id": kept["id"], "title": kept["title"],
                     "issuer": kept["issuer"], "issues": []}
         saved = self.store.save(record, source.thumb_source, source.original, source.ext)

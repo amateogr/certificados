@@ -205,7 +205,7 @@ def test_file_with_same_credential_id_is_attached_to_existing_record(root):
     files = list((root / "data/certificates").glob("*.json"))
     assert [f.stem for f in files] == [CV_ID]
     rec = json.loads(files[0].read_text("utf-8"))
-    assert rec["kind"] == "course" and rec["parents"] == ["d" * 12] and rec["skills"] == ["Regresión"]
+    assert rec["kind"] == "course" and rec["parents"] == ["d" * 12]
     assert rec["thumbnail"] == f"thumbs/{CV_ID}.webp" and rec["original"] == f"originals/{CV_ID}.pdf"
     assert (root / f"data/thumbs/{CV_ID}.webp").exists() and not (root / "inbox/ml.pdf").exists()
 
@@ -225,3 +225,22 @@ def test_short_or_missing_credential_ids_never_merge(root):
     run(root, ["ingest-inbox", "--report", "report.json"], provider=FakeProvider(_reply("12345")))
     assert report(root)["results"][0]["status"] == "ok"
     assert len(list((root / "data/certificates").glob("*.json"))) == 2
+
+
+def test_file_data_takes_priority_over_cv_row_data_on_merge(root):
+    _cv_record(root, title="ML Spec (CV)", issuer="DLAI", issue_date="2025-03-01", skills=["Regresión"])
+    (root / "inbox/ml.pdf").write_bytes(make_pdf())
+    run(root, ["ingest-inbox", "--report", "report.json"], provider=FakeProvider(_reply("ABC123XYZ9")))
+    rec = json.loads((root / f"data/certificates/{CV_ID}.json").read_text("utf-8"))
+    assert (rec["title"], rec["issuer"], rec["issue_date"]) == ("Machine Learning Specialization", "DeepLearning.AI", "2025-03-02")
+    assert rec["skills"] == ["Python", "Regression"] and rec["confidence"]["title"] == 0.95
+    assert rec["verification_url"].endswith("ABC123XYZ9") and rec["kind"] == "course" and rec["status"] == "ok"
+
+
+def test_unreliable_file_extraction_keeps_cv_data_but_attaches_file(root):
+    _cv_record(root, title="ML Spec (CV)", issuer="DLAI")
+    bad = json.dumps({**json.loads(_reply("ABC123XYZ9")), "title": "Otra cosa totalmente distinta"})
+    (root / "inbox/ml.pdf").write_bytes(make_pdf())
+    run(root, ["ingest-inbox", "--report", "report.json"], provider=FakeProvider(bad))
+    rec = json.loads((root / f"data/certificates/{CV_ID}.json").read_text("utf-8"))
+    assert rec["title"] == "ML Spec (CV)" and rec["thumbnail"] and rec["status"] == "ok"
