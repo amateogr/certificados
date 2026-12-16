@@ -1,0 +1,36 @@
+{
+  "added_at": "2026-12-16",
+  "category": "Competencias y concursos",
+  "confidence": {
+    "category": 0.9,
+    "expiry_date": 1.0,
+    "issue_date": 1.0,
+    "issuer": 1.0,
+    "skills": 1.0,
+    "title": 1.0
+  },
+  "credential_id": "ID4DOODD48AD4F",
+  "expiry_date": null,
+  "id": "a5bb68d28185",
+  "issue_date": "2026-07-31",
+  "issuer": "HackerRank",
+  "issues": [],
+  "kind": "certificate",
+  "language": "en",
+  "original": "originals/a5bb68d28185.pdf",
+  "parents": [],
+  "skills": [
+    "Problem Solving"
+  ],
+  "source": {
+    "name": "golang_basic certificate.pdf",
+    "sha256": "a5bb68d2818519bdcf58f9350ba969b5bc3fac3b674c48bc7cbeb012b2871392",
+    "type": "file",
+    "url": null
+  },
+  "status": "ok",
+  "summary": "Certificado de logro emitido por HackerRank a Angel Mateo G. R. por aprobar la prueba de certificación de habilidades de resolución de problemas en nivel intermedio.",
+  "thumbnail": "thumbs/a5bb68d28185.webp",
+  "title": "Problem Solving (Intermediate)",
+  "verification_url": null
+}

@@ -2,14 +2,14 @@
   "added_at": "2026-12-15",
   "category": "Ingeniería de software",
   "confidence": {
-    "category": 0.8,
-    "expiry_date": 0.9,
-    "issue_date": 0.95,
-    "issuer": 0.95,
-    "skills": 0.5,
-    "title": 0.95
+    "category": 1.0,
+    "expiry_date": 1.0,
+    "issue_date": 1.0,
+    "issuer": 1.0,
+    "skills": 1.0,
+    "title": 1.0
   },
-  "credential_id": "26761322fe6f",
+  "credential_id": "26761322FE6F",
   "expiry_date": null,
   "id": "8977f78e9e06",
   "issue_date": "2026-07-31",
@@ -17,7 +17,7 @@
   "issues": [],
   "kind": "certificate",
   "language": "en",
-  "original": null,
+  "original": "originals/8977f78e9e06.pdf",
   "parents": [],
   "skills": [
     "JavaScript"
@@ -29,8 +29,8 @@
     "url": "https://www.hackerrank.com/certificates/26761322fe6f"
   },
   "status": "ok",
-  "summary": "Certificado de HackerRank en HackerRank.",
-  "thumbnail": null,
+  "summary": "Certificado de realización emitido por HackerRank a Angel Mateo G. R. por aprobar la prueba de certificación de habilidades de JavaScript (Basic).",
+  "thumbnail": "thumbs/8977f78e9e06.webp",
   "title": "JavaScript (Basic)",
   "verification_url": "https://www.hackerrank.com/certificates/26761322fe6f"
 }

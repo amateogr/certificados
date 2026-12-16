@@ -2,12 +2,12 @@
   "added_at": "2026-12-15",
   "category": "Ciencia de datos e IA",
   "confidence": {
-    "category": 0.8,
-    "expiry_date": 0.9,
-    "issue_date": 0.95,
-    "issuer": 0.95,
-    "skills": 0.5,
-    "title": 0.95
+    "category": 1.0,
+    "expiry_date": 1.0,
+    "issue_date": 1.0,
+    "issuer": 1.0,
+    "skills": 0.9,
+    "title": 1.0
   },
   "credential_id": "ZU5GY8G9IZCJ",
   "expiry_date": null,
@@ -17,12 +17,13 @@
   "issues": [],
   "kind": "course",
   "language": "en",
-  "original": null,
+  "original": "originals/2085b27a8936.pdf",
   "parents": [
     "4f2cad54d747"
   ],
   "skills": [
-    "Inteligencia artificial"
+    "Artificial Intelligence",
+    "AI"
   ],
   "source": {
     "name": null,
@@ -31,8 +32,8 @@
     "url": "https://www.coursera.org/account/accomplishments/verify/ZU5GY8G9IZCJ"
   },
   "status": "ok",
-  "summary": "Curso de Google en Coursera.",
-  "thumbnail": null,
+  "summary": "Certificado de la finalización del curso en línea 'Introduction to AI', autorizado por Google y ofrecido a través de Coursera.",
+  "thumbnail": "thumbs/2085b27a8936.webp",
   "title": "Introduction to AI",
-  "verification_url": "https://www.coursera.org/account/accomplishments/verify/ZU5GY8G9IZCJ"
+  "verification_url": "https://coursera.org/verify/ZU5GY8G9IZCJ"
 }

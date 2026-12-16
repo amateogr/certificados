@@ -2,25 +2,26 @@
   "added_at": "2026-12-15",
   "category": "Finanzas y economía",
   "confidence": {
-    "category": 0.8,
-    "expiry_date": 0.9,
-    "issue_date": 0.95,
-    "issuer": 0.95,
-    "skills": 0.5,
-    "title": 0.95
+    "category": 1.0,
+    "expiry_date": 1.0,
+    "issue_date": 1.0,
+    "issuer": 1.0,
+    "skills": 0.9,
+    "title": 1.0
   },
   "credential_id": "VMBMU1YBCO4S",
   "expiry_date": null,
   "id": "fd0001b4e334",
   "issue_date": "2026-06-16",
-  "issuer": "Wharton (Univ. of Pennsylvania)",
+  "issuer": "University of Pennsylvania",
   "issues": [],
   "kind": "course",
   "language": "en",
-  "original": null,
+  "original": "originals/fd0001b4e334.pdf",
   "parents": [],
   "skills": [
-    "Microeconomía"
+    "Microeconomics",
+    "Markets"
   ],
   "source": {
     "name": null,
@@ -29,8 +30,8 @@
     "url": "https://www.coursera.org/account/accomplishments/verify/VMBMU1YBCO4S"
   },
   "status": "ok",
-  "summary": "Curso de Wharton (Univ. of Pennsylvania) en Coursera.",
-  "thumbnail": null,
+  "summary": "Certificado de finalización del curso en línea \"Microeconomics: The Power of Markets\", emitido por la University of Pennsylvania a través de Coursera.",
+  "thumbnail": "thumbs/fd0001b4e334.webp",
   "title": "Microeconomics: The Power of Markets",
-  "verification_url": "https://www.coursera.org/account/accomplishments/verify/VMBMU1YBCO4S"
+  "verification_url": "https://coursera.org/verify/VMBMU1YBCO4S"
 }

@@ -1,13 +1,13 @@
 {
   "added_at": "2026-12-15",
-  "category": "Finanzas y economía",
+  "category": "Negocios",
   "confidence": {
     "category": 0.8,
-    "expiry_date": 0.9,
-    "issue_date": 0.95,
-    "issuer": 0.95,
-    "skills": 0.5,
-    "title": 0.95
+    "expiry_date": 1.0,
+    "issue_date": 1.0,
+    "issuer": 1.0,
+    "skills": 1.0,
+    "title": 1.0
   },
   "credential_id": "W9567UX079YM",
   "expiry_date": null,
@@ -17,10 +17,10 @@
   "issues": [],
   "kind": "course",
   "language": "en",
-  "original": null,
+  "original": "originals/1f48743ac440.pdf",
   "parents": [],
   "skills": [
-    "Teoría de juegos"
+    "Game Theory"
   ],
   "source": {
     "name": null,
@@ -29,8 +29,8 @@
     "url": "https://www.coursera.org/account/accomplishments/verify/W9567UX079YM"
   },
   "status": "ok",
-  "summary": "Curso de The University of Tokyo en Coursera.",
-  "thumbnail": null,
-  "title": "Welcome to Game Theory",
-  "verification_url": "https://www.coursera.org/account/accomplishments/verify/W9567UX079YM"
+  "summary": "Certificado de finalización del curso en línea 'Game Theory' emitido por The University of Tokyo a través de Coursera.",
+  "thumbnail": "thumbs/1f48743ac440.webp",
+  "title": "Game Theory",
+  "verification_url": "https://coursera.org/verify/W9567UX079YM"
 }

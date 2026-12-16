@@ -2,12 +2,12 @@
   "added_at": "2026-12-15",
   "category": "Ciencia de datos e IA",
   "confidence": {
-    "category": 0.8,
-    "expiry_date": 0.9,
-    "issue_date": 0.95,
-    "issuer": 0.95,
-    "skills": 0.5,
-    "title": 0.95
+    "category": 0.9,
+    "expiry_date": 1.0,
+    "issue_date": 1.0,
+    "issuer": 1.0,
+    "skills": 0.8,
+    "title": 1.0
   },
   "credential_id": "W2AHE37AZJN1",
   "expiry_date": null,
@@ -17,12 +17,13 @@
   "issues": [],
   "kind": "course",
   "language": "en",
-  "original": null,
+  "original": "originals/32a4a0a0d917.pdf",
   "parents": [
     "4f2cad54d747"
   ],
   "skills": [
-    "Inteligencia artificial"
+    "AI",
+    "Artificial Intelligence"
   ],
   "source": {
     "name": null,
@@ -31,8 +32,8 @@
     "url": "https://www.coursera.org/account/accomplishments/verify/W2AHE37AZJN1"
   },
   "status": "ok",
-  "summary": "Curso de Google en Coursera.",
-  "thumbnail": null,
+  "summary": "Certificado de finalización del curso en línea 'Stay Ahead of the AI Curve' emitido por Google a través de Coursera y otorgado a Ángel Mateo G. R.",
+  "thumbnail": "thumbs/32a4a0a0d917.webp",
   "title": "Stay Ahead of the AI Curve",
-  "verification_url": "https://www.coursera.org/account/accomplishments/verify/W2AHE37AZJN1"
+  "verification_url": "https://coursera.org/verify/W2AHE37AZJN1"
 }
