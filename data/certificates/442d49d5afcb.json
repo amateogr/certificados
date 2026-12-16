@@ -2,12 +2,12 @@
   "added_at": "2026-12-15",
   "category": "Ciberseguridad",
   "confidence": {
-    "category": 0.8,
-    "expiry_date": 0.9,
-    "issue_date": 0.95,
-    "issuer": 0.95,
-    "skills": 0.5,
-    "title": 0.95
+    "category": 1.0,
+    "expiry_date": 1.0,
+    "issue_date": 1.0,
+    "issuer": 1.0,
+    "skills": 0.9,
+    "title": 1.0
   },
   "credential_id": "8JQIGXG1Z76K",
   "expiry_date": null,
@@ -17,13 +17,12 @@
   "issues": [],
   "kind": "course",
   "language": "en",
-  "original": null,
+  "original": "originals/442d49d5afcb.pdf",
   "parents": [
     "3f3bd445bd39"
   ],
   "skills": [
-    "Gestión de riesgos de seguridad",
-    "Ciberseguridad"
+    "Security Risks"
   ],
   "source": {
     "name": null,
@@ -32,8 +31,8 @@
     "url": "https://www.coursera.org/account/accomplishments/verify/8JQIGXG1Z76K"
   },
   "status": "ok",
-  "summary": "Curso de Google en Coursera.",
-  "thumbnail": null,
+  "summary": "Ángel Mateo G. R. completó el curso en línea \"Play It Safe: Manage Security Risks\", autorizado por Google y ofrecido a través de Coursera.",
+  "thumbnail": "thumbs/442d49d5afcb.webp",
   "title": "Play It Safe: Manage Security Risks",
-  "verification_url": "https://www.coursera.org/account/accomplishments/verify/8JQIGXG1Z76K"
+  "verification_url": "https://coursera.org/verify/8JQIGXG1Z76K"
 }

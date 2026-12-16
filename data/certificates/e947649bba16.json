@@ -3,11 +3,11 @@
   "category": "Ingeniería de software",
   "confidence": {
     "category": 0.8,
-    "expiry_date": 0.9,
-    "issue_date": 0.95,
-    "issuer": 0.95,
-    "skills": 0.5,
-    "title": 0.95
+    "expiry_date": 1.0,
+    "issue_date": 1.0,
+    "issuer": 1.0,
+    "skills": 1.0,
+    "title": 1.0
   },
   "credential_id": "BR0JPZP2J4XJ",
   "expiry_date": null,
@@ -17,14 +17,13 @@
   "issues": [],
   "kind": "course",
   "language": "en",
-  "original": null,
+  "original": "originals/e947649bba16.pdf",
   "parents": [
     "89a866db65bd"
   ],
   "skills": [
-    "NP-completitud",
-    "Algoritmos",
-    "Estructuras de datos"
+    "Shortest Paths",
+    "NP-Complete Problems"
   ],
   "source": {
     "name": null,
@@ -33,8 +32,8 @@
     "url": "https://www.coursera.org/account/accomplishments/verify/BR0JPZP2J4XJ"
   },
   "status": "ok",
-  "summary": "Curso de Stanford University en Coursera.",
-  "thumbnail": null,
+  "summary": "Certificado de la Universidad de Stanford en Coursera que acredita la finalización del curso Shortest Paths Revisited, NP-Complete Problems and What To Do About Them por Ángel Mateo G. R.",
+  "thumbnail": "thumbs/e947649bba16.webp",
   "title": "Shortest Paths Revisited, NP-Complete Problems and What To Do About Them",
-  "verification_url": "https://www.coursera.org/account/accomplishments/verify/BR0JPZP2J4XJ"
+  "verification_url": "https://coursera.org/verify/BR0JPZP2J4XJ"
 }

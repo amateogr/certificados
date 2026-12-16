@@ -2,12 +2,12 @@
   "added_at": "2026-12-15",
   "category": "Matemáticas y estadística",
   "confidence": {
-    "category": 0.8,
-    "expiry_date": 0.9,
-    "issue_date": 0.95,
-    "issuer": 0.95,
-    "skills": 0.5,
-    "title": 0.95
+    "category": 0.9,
+    "expiry_date": 1.0,
+    "issue_date": 0.9,
+    "issuer": 1.0,
+    "skills": 0.8,
+    "title": 1.0
   },
   "credential_id": "BKLPSI13YOHM",
   "expiry_date": null,
@@ -17,11 +17,10 @@
   "issues": [],
   "kind": "course",
   "language": "en",
-  "original": null,
+  "original": "originals/197a16742cab.pdf",
   "parents": [],
   "skills": [
-    "Matemática discreta",
-    "Razonamiento matemático"
+    "Mathematical Thinking"
   ],
   "source": {
     "name": null,
@@ -30,8 +29,8 @@
     "url": "https://www.coursera.org/account/accomplishments/verify/BKLPSI13YOHM"
   },
   "status": "ok",
-  "summary": "Curso de Stanford University en Coursera.",
-  "thumbnail": null,
+  "summary": "Certificado del curso en línea \"Introduction to Mathematical Thinking\", ofrecido por Stanford University a través de Coursera.",
+  "thumbnail": "thumbs/197a16742cab.webp",
   "title": "Introduction to Mathematical Thinking",
-  "verification_url": "https://www.coursera.org/account/accomplishments/verify/BKLPSI13YOHM"
+  "verification_url": "https://coursera.org/verify/BKLPSI13YOHM"
 }

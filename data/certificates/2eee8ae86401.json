@@ -1,13 +1,13 @@
 {
   "added_at": "2026-12-15",
-  "category": "Matemáticas y estadística",
+  "category": "Ciencia de datos e IA",
   "confidence": {
-    "category": 0.8,
-    "expiry_date": 0.9,
-    "issue_date": 0.95,
-    "issuer": 0.95,
-    "skills": 0.5,
-    "title": 0.95
+    "category": 1.0,
+    "expiry_date": 1.0,
+    "issue_date": 1.0,
+    "issuer": 1.0,
+    "skills": 1.0,
+    "title": 1.0
   },
   "credential_id": "E0K0WL5D7Y9H",
   "expiry_date": null,
@@ -17,11 +17,11 @@
   "issues": [],
   "kind": "course",
   "language": "en",
-  "original": null,
+  "original": "originals/2eee8ae86401.pdf",
   "parents": [],
   "skills": [
-    "Álgebra lineal",
-    "Álgebra"
+    "Mathematics for Machine Learning",
+    "Linear Algebra"
   ],
   "source": {
     "name": null,
@@ -30,8 +30,8 @@
     "url": "https://www.coursera.org/account/accomplishments/verify/E0K0WL5D7Y9H"
   },
   "status": "ok",
-  "summary": "Curso de Imperial College London en Coursera.",
-  "thumbnail": null,
+  "summary": "Certificado del curso en línea \"Mathematics for Machine Learning: Linear Algebra\" emitido por Imperial College London a través de Coursera.",
+  "thumbnail": "thumbs/2eee8ae86401.webp",
   "title": "Mathematics for Machine Learning: Linear Algebra",
-  "verification_url": "https://www.coursera.org/account/accomplishments/verify/E0K0WL5D7Y9H"
+  "verification_url": "https://coursera.org/verify/E0K0WL5D7Y9H"
 }

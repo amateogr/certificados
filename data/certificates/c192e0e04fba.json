@@ -2,12 +2,12 @@
   "added_at": "2026-12-15",
   "category": "Ciencia de datos e IA",
   "confidence": {
-    "category": 0.8,
-    "expiry_date": 0.9,
-    "issue_date": 0.95,
-    "issuer": 0.95,
-    "skills": 0.5,
-    "title": 0.95
+    "category": 1.0,
+    "expiry_date": 1.0,
+    "issue_date": 1.0,
+    "issuer": 1.0,
+    "skills": 1.0,
+    "title": 1.0
   },
   "credential_id": "GUIPKA8A4OHZ",
   "expiry_date": null,
@@ -17,10 +17,10 @@
   "issues": [],
   "kind": "course",
   "language": "en",
-  "original": null,
+  "original": "originals/c192e0e04fba.pdf",
   "parents": [],
   "skills": [
-    "Ciencia de datos"
+    "Data Science"
   ],
   "source": {
     "name": null,
@@ -29,8 +29,8 @@
     "url": "https://www.coursera.org/account/accomplishments/verify/GUIPKA8A4OHZ"
   },
   "status": "ok",
-  "summary": "Curso de IBM en Coursera.",
-  "thumbnail": null,
+  "summary": "Ángel Mateo G. R. completó con éxito el curso en línea \"What is Data Science?\", autorizado por IBM y ofrecido a través de Coursera.",
+  "thumbnail": "thumbs/c192e0e04fba.webp",
   "title": "What is Data Science?",
-  "verification_url": "https://www.coursera.org/account/accomplishments/verify/GUIPKA8A4OHZ"
+  "verification_url": "https://coursera.org/verify/GUIPKA8A4OHZ"
 }

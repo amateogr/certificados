@@ -2,27 +2,29 @@
   "added_at": "2026-12-15",
   "category": "Matemáticas y estadística",
   "confidence": {
-    "category": 0.8,
-    "expiry_date": 0.9,
-    "issue_date": 0.95,
-    "issuer": 0.95,
-    "skills": 0.5,
-    "title": 0.95
+    "category": 0.9,
+    "expiry_date": 1.0,
+    "issue_date": 1.0,
+    "issuer": 1.0,
+    "skills": 0.9,
+    "title": 1.0
   },
   "credential_id": "2MLWH4Z5NM2M",
   "expiry_date": null,
   "id": "2ff656342bad",
   "issue_date": "2026-06-25",
-  "issuer": "UC San Diego",
+  "issuer": "University of California San Diego",
   "issues": [],
   "kind": "course",
   "language": "en",
-  "original": null,
+  "original": "originals/2ff656342bad.pdf",
   "parents": [
     "623e1829848a"
   ],
   "skills": [
-    "Teoría de grafos"
+    "Graph Theory",
+    "Mathematics",
+    "Computer Science"
   ],
   "source": {
     "name": null,
@@ -31,8 +33,8 @@
     "url": "https://www.coursera.org/account/accomplishments/verify/2MLWH4Z5NM2M"
   },
   "status": "ok",
-  "summary": "Curso de UC San Diego en Coursera.",
-  "thumbnail": null,
+  "summary": "Ángel Mateo G. R. completó el curso en línea 'Introduction to Graph Theory' autorizado por la Universidad de California en San Diego a través de Coursera.",
+  "thumbnail": "thumbs/2ff656342bad.webp",
   "title": "Introduction to Graph Theory",
-  "verification_url": "https://www.coursera.org/account/accomplishments/verify/2MLWH4Z5NM2M"
+  "verification_url": "https://coursera.org/verify/2MLWH4Z5NM2M"
 }

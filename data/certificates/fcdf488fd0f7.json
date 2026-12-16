@@ -2,12 +2,12 @@
   "added_at": "2026-12-15",
   "category": "Negocios",
   "confidence": {
-    "category": 0.8,
-    "expiry_date": 0.9,
-    "issue_date": 0.95,
-    "issuer": 0.95,
-    "skills": 0.5,
-    "title": 0.95
+    "category": 0.9,
+    "expiry_date": 1.0,
+    "issue_date": 1.0,
+    "issuer": 1.0,
+    "skills": 1.0,
+    "title": 1.0
   },
   "credential_id": "GNAM7YS9GU7N",
   "expiry_date": null,
@@ -17,12 +17,13 @@
   "issues": [],
   "kind": "course",
   "language": "en",
-  "original": null,
+  "original": "originals/fcdf488fd0f7.pdf",
   "parents": [
     "ff12df909d4b"
   ],
   "skills": [
-    "Gestión de proyectos"
+    "Project Execution",
+    "Running the Project"
   ],
   "source": {
     "name": null,
@@ -31,8 +32,8 @@
     "url": "https://www.coursera.org/account/accomplishments/verify/GNAM7YS9GU7N"
   },
   "status": "ok",
-  "summary": "Curso de Google en Coursera.",
-  "thumbnail": null,
+  "summary": "Certificado de la realización del curso en línea \"Project Execution: Running the Project\", ofrecido por Google a través de Coursera.",
+  "thumbnail": "thumbs/fcdf488fd0f7.webp",
   "title": "Project Execution: Running the Project",
-  "verification_url": "https://www.coursera.org/account/accomplishments/verify/GNAM7YS9GU7N"
+  "verification_url": "https://coursera.org/verify/GNAM7YS9GU7N"
 }

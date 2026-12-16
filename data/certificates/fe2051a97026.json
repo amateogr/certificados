@@ -1,29 +1,28 @@
 {
   "added_at": "2026-12-15",
-  "category": "Matemáticas y estadística",
+  "category": "Ingeniería de software",
   "confidence": {
     "category": 0.8,
-    "expiry_date": 0.9,
-    "issue_date": 0.95,
-    "issuer": 0.95,
-    "skills": 0.5,
-    "title": 0.95
+    "expiry_date": 1.0,
+    "issue_date": 1.0,
+    "issuer": 1.0,
+    "skills": 0.9,
+    "title": 1.0
   },
   "credential_id": "56U5Z7TM9FG9",
   "expiry_date": null,
   "id": "fe2051a97026",
   "issue_date": "2026-06-28",
-  "issuer": "UC San Diego",
+  "issuer": "University of California San Diego",
   "issues": [],
   "kind": "course",
   "language": "en",
-  "original": null,
+  "original": "originals/fe2051a97026.pdf",
   "parents": [
     "623e1829848a"
   ],
   "skills": [
-    "Optimización",
-    "Algoritmos"
+    "Delivery Problem"
   ],
   "source": {
     "name": null,
@@ -32,8 +31,8 @@
     "url": "https://www.coursera.org/account/accomplishments/verify/56U5Z7TM9FG9"
   },
   "status": "ok",
-  "summary": "Curso de UC San Diego en Coursera.",
-  "thumbnail": null,
+  "summary": "Ángel Mateo G. R. completó con éxito el curso en línea \"Delivery Problem\", autorizado por la University of California San Diego y ofrecido a través de Coursera.",
+  "thumbnail": "thumbs/fe2051a97026.webp",
   "title": "Delivery Problem",
-  "verification_url": "https://www.coursera.org/account/accomplishments/verify/56U5Z7TM9FG9"
+  "verification_url": "https://coursera.org/verify/56U5Z7TM9FG9"
 }

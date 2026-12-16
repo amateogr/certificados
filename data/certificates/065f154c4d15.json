@@ -2,12 +2,12 @@
   "added_at": "2026-12-15",
   "category": "Ingeniería de software",
   "confidence": {
-    "category": 0.8,
-    "expiry_date": 0.9,
-    "issue_date": 0.95,
-    "issuer": 0.95,
-    "skills": 0.5,
-    "title": 0.95
+    "category": 1.0,
+    "expiry_date": 1.0,
+    "issue_date": 0.9,
+    "issuer": 1.0,
+    "skills": 0.9,
+    "title": 1.0
   },
   "credential_id": "BNU5RP2W3WQE",
   "expiry_date": null,
@@ -17,13 +17,13 @@
   "issues": [],
   "kind": "course",
   "language": "en",
-  "original": null,
+  "original": "originals/065f154c4d15.pdf",
   "parents": [
     "f35c5c4b0940"
   ],
   "skills": [
-    "Java",
-    "Ingeniería de software"
+    "Java Programming",
+    "Software"
   ],
   "source": {
     "name": null,
@@ -32,8 +32,8 @@
     "url": "https://www.coursera.org/account/accomplishments/verify/BNU5RP2W3WQE"
   },
   "status": "ok",
-  "summary": "Curso de Duke University en Coursera.",
-  "thumbnail": null,
+  "summary": "Certificado de la Universidad de Duke en Coursera que acredita que Ángel Mateo G. R. completó el curso de programación en Java.",
+  "thumbnail": "thumbs/065f154c4d15.webp",
   "title": "Java Programming: Solving Problems with Software",
-  "verification_url": "https://www.coursera.org/account/accomplishments/verify/BNU5RP2W3WQE"
+  "verification_url": "https://coursera.org/verify/BNU5RP2W3WQE"
 }

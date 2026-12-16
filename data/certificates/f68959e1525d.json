@@ -2,22 +2,22 @@
   "added_at": "2026-12-15",
   "category": "Negocios",
   "confidence": {
-    "category": 0.8,
-    "expiry_date": 0.9,
-    "issue_date": 0.95,
-    "issuer": 0.95,
-    "skills": 0.5,
-    "title": 0.95
+    "category": 1.0,
+    "expiry_date": 1.0,
+    "issue_date": 1.0,
+    "issuer": 1.0,
+    "skills": 1.0,
+    "title": 1.0
   },
   "credential_id": "9ICZOBG971BA",
   "expiry_date": null,
   "id": "f68959e1525d",
   "issue_date": "2026-02-24",
-  "issuer": "Wharton (Univ. of Pennsylvania)",
+  "issuer": "University of Pennsylvania",
   "issues": [],
   "kind": "course",
   "language": "en",
-  "original": null,
+  "original": "originals/f68959e1525d.pdf",
   "parents": [],
   "skills": [
     "Marketing"
@@ -29,8 +29,8 @@
     "url": "https://www.coursera.org/account/accomplishments/verify/9ICZOBG971BA"
   },
   "status": "ok",
-  "summary": "Curso de Wharton (Univ. of Pennsylvania) en Coursera.",
-  "thumbnail": null,
+  "summary": "Certificado del curso en línea \"Introduction to Marketing\" ofrecido por la University of Pennsylvania a través de Coursera y completado por Ángel Mateo G. R.",
+  "thumbnail": "thumbs/f68959e1525d.webp",
   "title": "Introduction to Marketing",
-  "verification_url": "https://www.coursera.org/account/accomplishments/verify/9ICZOBG971BA"
+  "verification_url": "https://coursera.org/verify/9ICZOBG971BA"
 }

@@ -3,11 +3,11 @@
   "category": "Negocios",
   "confidence": {
     "category": 0.8,
-    "expiry_date": 0.9,
-    "issue_date": 0.95,
-    "issuer": 0.95,
-    "skills": 0.5,
-    "title": 0.95
+    "expiry_date": 1.0,
+    "issue_date": 1.0,
+    "issuer": 1.0,
+    "skills": 0.9,
+    "title": 1.0
   },
   "credential_id": "2J7FJGB2ZT3P",
   "expiry_date": null,
@@ -17,14 +17,14 @@
   "issues": [],
   "kind": "course",
   "language": "en",
-  "original": null,
+  "original": "originals/7453a54df365.pdf",
   "parents": [
     "3f3bd445bd39",
     "ff12df909d4b"
   ],
   "skills": [
-    "Inteligencia artificial",
-    "Búsqueda de empleo"
+    "AI",
+    "Job Search"
   ],
   "source": {
     "name": null,
@@ -33,8 +33,8 @@
     "url": "https://www.coursera.org/account/accomplishments/verify/2J7FJGB2ZT3P"
   },
   "status": "ok",
-  "summary": "Curso de Google en Coursera.",
-  "thumbnail": null,
+  "summary": "Certificado de finalización del curso en línea \"Accelerate Your Job Search with AI\", autorizado por Google y ofrecido a través de Coursera.",
+  "thumbnail": "thumbs/7453a54df365.webp",
   "title": "Accelerate Your Job Search with AI",
-  "verification_url": "https://www.coursera.org/account/accomplishments/verify/2J7FJGB2ZT3P"
+  "verification_url": "https://coursera.org/verify/2J7FJGB2ZT3P"
 }

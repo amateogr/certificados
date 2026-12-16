@@ -2,12 +2,12 @@
   "added_at": "2026-12-15",
   "category": "Humanidades y derecho",
   "confidence": {
-    "category": 0.8,
-    "expiry_date": 0.9,
-    "issue_date": 0.95,
-    "issuer": 0.95,
-    "skills": 0.5,
-    "title": 0.95
+    "category": 1.0,
+    "expiry_date": 1.0,
+    "issue_date": 1.0,
+    "issuer": 1.0,
+    "skills": 0.9,
+    "title": 1.0
   },
   "credential_id": "F20A362E0554",
   "expiry_date": null,
@@ -17,10 +17,10 @@
   "issues": [],
   "kind": "course",
   "language": "en",
-  "original": null,
+  "original": "originals/752a1ea6ade5.pdf",
   "parents": [],
   "skills": [
-    "Derecho común inglés"
+    "English Common Law"
   ],
   "source": {
     "name": null,
@@ -29,8 +29,8 @@
     "url": "https://www.coursera.org/account/accomplishments/verify/F20A362E0554"
   },
   "status": "ok",
-  "summary": "Curso de University of London en Coursera.",
-  "thumbnail": null,
+  "summary": "Certificado de finalización del curso en línea \"Introduction to English Common Law\" impartido por la University of London a través de Coursera.",
+  "thumbnail": "thumbs/752a1ea6ade5.webp",
   "title": "Introduction to English Common Law",
-  "verification_url": "https://www.coursera.org/account/accomplishments/verify/F20A362E0554"
+  "verification_url": "https://coursera.org/verify/F20A362E0554"
 }

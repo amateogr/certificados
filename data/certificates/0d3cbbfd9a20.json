@@ -2,26 +2,25 @@
   "added_at": "2026-12-15",
   "category": "Ingeniería de software",
   "confidence": {
-    "category": 0.8,
-    "expiry_date": 0.9,
-    "issue_date": 0.95,
-    "issuer": 0.95,
-    "skills": 0.5,
-    "title": 0.95
+    "category": 0.9,
+    "expiry_date": 1.0,
+    "issue_date": 1.0,
+    "issuer": 1.0,
+    "skills": 0.8,
+    "title": 1.0
   },
   "credential_id": "AZBAPXLJJED0",
   "expiry_date": null,
   "id": "0d3cbbfd9a20",
   "issue_date": "2026-07-03",
-  "issuer": "UC San Diego",
+  "issuer": "University of California San Diego",
   "issues": [],
   "kind": "course",
   "language": "en",
-  "original": null,
+  "original": "originals/0d3cbbfd9a20.pdf",
   "parents": [],
   "skills": [
-    "Algoritmos",
-    "Estructuras de datos"
+    "Algorithms"
   ],
   "source": {
     "name": null,
@@ -30,8 +29,8 @@
     "url": "https://www.coursera.org/account/accomplishments/verify/AZBAPXLJJED0"
   },
   "status": "ok",
-  "summary": "Curso de UC San Diego en Coursera.",
-  "thumbnail": null,
+  "summary": "Ángel Mateo G. R. completó con éxito el curso en línea Algorithmic Toolbox, ofrecido por University of California San Diego a través de Coursera.",
+  "thumbnail": "thumbs/0d3cbbfd9a20.webp",
   "title": "Algorithmic Toolbox",
-  "verification_url": "https://www.coursera.org/account/accomplishments/verify/AZBAPXLJJED0"
+  "verification_url": "https://coursera.org/verify/AZBAPXLJJED0"
 }

@@ -2,12 +2,12 @@
   "added_at": "2026-12-15",
   "category": "Negocios",
   "confidence": {
-    "category": 0.8,
-    "expiry_date": 0.9,
-    "issue_date": 0.95,
-    "issuer": 0.95,
-    "skills": 0.5,
-    "title": 0.95
+    "category": 0.9,
+    "expiry_date": 1.0,
+    "issue_date": 1.0,
+    "issuer": 1.0,
+    "skills": 1.0,
+    "title": 1.0
   },
   "credential_id": "I705B9GGMCKF",
   "expiry_date": null,
@@ -17,12 +17,12 @@
   "issues": [],
   "kind": "course",
   "language": "en",
-  "original": null,
+  "original": "originals/d46c630adebd.pdf",
   "parents": [
     "ff12df909d4b"
   ],
   "skills": [
-    "Gestión de proyectos"
+    "Project Planning"
   ],
   "source": {
     "name": null,
@@ -31,8 +31,8 @@
     "url": "https://www.coursera.org/account/accomplishments/verify/I705B9GGMCKF"
   },
   "status": "ok",
-  "summary": "Curso de Google en Coursera.",
-  "thumbnail": null,
+  "summary": "Certificado del curso en línea \"Project Planning: Putting It All Together\" ofrecido por Google a través de Coursera y completado por Ángel Mateo G. R.",
+  "thumbnail": "thumbs/d46c630adebd.webp",
   "title": "Project Planning: Putting It All Together",
-  "verification_url": "https://www.coursera.org/account/accomplishments/verify/I705B9GGMCKF"
+  "verification_url": "https://coursera.org/verify/I705B9GGMCKF"
 }

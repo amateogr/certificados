@@ -2,12 +2,12 @@
   "added_at": "2026-12-15",
   "category": "Ingeniería de software",
   "confidence": {
-    "category": 0.8,
-    "expiry_date": 0.9,
-    "issue_date": 0.95,
-    "issuer": 0.95,
-    "skills": 0.5,
-    "title": 0.95
+    "category": 1.0,
+    "expiry_date": 1.0,
+    "issue_date": 1.0,
+    "issuer": 1.0,
+    "skills": 1.0,
+    "title": 1.0
   },
   "credential_id": "9RHNNF8PYYUZ",
   "expiry_date": null,
@@ -17,13 +17,16 @@
   "issues": [],
   "kind": "course",
   "language": "en",
-  "original": null,
+  "original": "originals/5da1f9207e20.pdf",
   "parents": [
     "f35c5c4b0940"
   ],
   "skills": [
     "Java",
-    "Ingeniería de software"
+    "Programming",
+    "Arrays",
+    "Lists",
+    "Structured Data"
   ],
   "source": {
     "name": null,
@@ -32,8 +35,8 @@
     "url": "https://www.coursera.org/account/accomplishments/verify/9RHNNF8PYYUZ"
   },
   "status": "ok",
-  "summary": "Curso de Duke University en Coursera.",
-  "thumbnail": null,
+  "summary": "Certificado del curso en línea 'Java Programming: Arrays, Lists, and Structured Data' emitido por Duke University a través de Coursera.",
+  "thumbnail": "thumbs/5da1f9207e20.webp",
   "title": "Java Programming: Arrays, Lists, and Structured Data",
-  "verification_url": "https://www.coursera.org/account/accomplishments/verify/9RHNNF8PYYUZ"
+  "verification_url": "https://coursera.org/verify/9RHNNF8PYYUZ"
 }
