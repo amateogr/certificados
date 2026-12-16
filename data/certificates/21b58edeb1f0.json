@@ -1,0 +1,37 @@
+{
+  "added_at": "2026-12-16",
+  "category": "Ciberseguridad",
+  "confidence": {
+    "category": 1.0,
+    "expiry_date": 0.0,
+    "issue_date": 0.0,
+    "issuer": 1.0,
+    "skills": 0.9,
+    "title": 1.0
+  },
+  "credential_id": null,
+  "expiry_date": null,
+  "id": "21b58edeb1f0",
+  "issue_date": null,
+  "issuer": "Cisco Networking Academy",
+  "issues": [],
+  "kind": "certificate",
+  "language": "en",
+  "original": "originals/21b58edeb1f0.png",
+  "parents": [],
+  "skills": [
+    "Cybersecurity",
+    "Introduction to Cybersecurity"
+  ],
+  "source": {
+    "name": "introduction-to-cybersecurity.png",
+    "sha256": "21b58edeb1f07ebcb3b5fd6cd8412d0324aa7df57a4be7d46fabd67ae26dea65",
+    "type": "file",
+    "url": null
+  },
+  "status": "ok",
+  "summary": "Certificado de Cisco Networking Academy para el curso Introduction to Cybersecurity.",
+  "thumbnail": "thumbs/21b58edeb1f0.webp",
+  "title": "Introduction to Cybersecurity",
+  "verification_url": null
+}

@@ -1,13 +1,13 @@
 {
   "added_at": "2026-12-15",
-  "category": "Finanzas y economía",
+  "category": "Negocios",
   "confidence": {
     "category": 0.8,
-    "expiry_date": 0.9,
-    "issue_date": 0.95,
-    "issuer": 0.95,
-    "skills": 0.5,
-    "title": 0.95
+    "expiry_date": 1.0,
+    "issue_date": 1.0,
+    "issuer": 1.0,
+    "skills": 0.9,
+    "title": 1.0
   },
   "credential_id": "MG8OQ881O8X1",
   "expiry_date": null,
@@ -17,12 +17,12 @@
   "issues": [],
   "kind": "course",
   "language": "en",
-  "original": null,
+  "original": "originals/55c04b5428c3.pdf",
   "parents": [
     "88b627e6227b"
   ],
   "skills": [
-    "FinTech"
+    "Payment Technologies"
   ],
   "source": {
     "name": null,
@@ -31,8 +31,8 @@
     "url": "https://www.coursera.org/account/accomplishments/verify/MG8OQ881O8X1"
   },
   "status": "ok",
-  "summary": "Curso de University of Michigan en Coursera.",
-  "thumbnail": null,
+  "summary": "Certificado de finalización del curso en línea \"The Future of Payment Technologies\", ofrecido por la University of Michigan a través de Coursera.",
+  "thumbnail": "thumbs/55c04b5428c3.webp",
   "title": "The Future of Payment Technologies",
-  "verification_url": "https://www.coursera.org/account/accomplishments/verify/MG8OQ881O8X1"
+  "verification_url": "https://coursera.org/verify/MG8OQ881O8X1"
 }

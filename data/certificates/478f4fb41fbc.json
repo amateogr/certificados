@@ -2,12 +2,12 @@
   "added_at": "2026-12-15",
   "category": "Finanzas y economía",
   "confidence": {
-    "category": 0.8,
-    "expiry_date": 0.9,
-    "issue_date": 0.95,
-    "issuer": 0.95,
-    "skills": 0.5,
-    "title": 0.95
+    "category": 1.0,
+    "expiry_date": 1.0,
+    "issue_date": 1.0,
+    "issuer": 1.0,
+    "skills": 1.0,
+    "title": 1.0
   },
   "credential_id": "RBRF268TUL45",
   "expiry_date": null,
@@ -17,12 +17,15 @@
   "issues": [],
   "kind": "course",
   "language": "en",
-  "original": null,
+  "original": "originals/478f4fb41fbc.pdf",
   "parents": [
     "88b627e6227b"
   ],
   "skills": [
-    "Financiamiento"
+    "Raising Capital",
+    "Credit Tech",
+    "Coin Offerings",
+    "Crowdfunding"
   ],
   "source": {
     "name": null,
@@ -31,8 +34,8 @@
     "url": "https://www.coursera.org/account/accomplishments/verify/RBRF268TUL45"
   },
   "status": "ok",
-  "summary": "Curso de University of Michigan en Coursera.",
-  "thumbnail": null,
+  "summary": "Certificado del curso en línea \"Raising Capital: Credit Tech, Coin Offerings, and Crowdfunding\" ofrecido por la University de Michigan a través de Coursera.",
+  "thumbnail": "thumbs/478f4fb41fbc.webp",
   "title": "Raising Capital: Credit Tech, Coin Offerings, and Crowdfunding",
-  "verification_url": "https://www.coursera.org/account/accomplishments/verify/RBRF268TUL45"
+  "verification_url": "https://coursera.org/verify/RBRF268TUL45"
 }

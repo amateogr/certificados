@@ -1,13 +1,13 @@
 {
   "added_at": "2026-12-15",
-  "category": "Ciencia de datos e IA",
+  "category": "Finanzas cuantitativas",
   "confidence": {
-    "category": 0.8,
-    "expiry_date": 0.9,
-    "issue_date": 0.95,
-    "issuer": 0.95,
-    "skills": 0.5,
-    "title": 0.95
+    "category": 0.9,
+    "expiry_date": 1.0,
+    "issue_date": 1.0,
+    "issuer": 1.0,
+    "skills": 0.9,
+    "title": 1.0
   },
   "credential_id": "T5J41LNORLWZ",
   "expiry_date": null,
@@ -17,14 +17,13 @@
   "issues": [],
   "kind": "course",
   "language": "en",
-  "original": null,
+  "original": "originals/9718dcc0dbf9.pdf",
   "parents": [
     "88b627e6227b"
   ],
   "skills": [
-    "Inversión",
-    "IA",
-    "Inteligencia artificial"
+    "Artificial Intelligence",
+    "Investment Technology"
   ],
   "source": {
     "name": null,
@@ -33,8 +32,8 @@
     "url": "https://www.coursera.org/account/accomplishments/verify/T5J41LNORLWZ"
   },
   "status": "ok",
-  "summary": "Curso de University of Michigan en Coursera.",
-  "thumbnail": null,
+  "summary": "Certificado del curso en línea 'Innovations in Investment Technology: Artificial Intelligence' ofrecido por University of Michigan a través de Coursera.",
+  "thumbnail": "thumbs/9718dcc0dbf9.webp",
   "title": "Innovations in Investment Technology: Artificial Intelligence",
-  "verification_url": "https://www.coursera.org/account/accomplishments/verify/T5J41LNORLWZ"
+  "verification_url": "https://coursera.org/verify/T5J41LNORLWZ"
 }

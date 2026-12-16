@@ -2,28 +2,28 @@
   "added_at": "2026-12-15",
   "category": "Negocios",
   "confidence": {
-    "category": 0.8,
-    "expiry_date": 0.9,
-    "issue_date": 0.95,
-    "issuer": 0.95,
-    "skills": 0.5,
-    "title": 0.95
+    "category": 1.0,
+    "expiry_date": 1.0,
+    "issue_date": 1.0,
+    "issuer": 1.0,
+    "skills": 0.9,
+    "title": 1.0
   },
   "credential_id": "U84EQBA8OJN0",
   "expiry_date": null,
   "id": "2393623d3312",
   "issue_date": "2026-09-23",
-  "issuer": "Univ. of Illinois Urbana-Champaign",
+  "issuer": "University of Illinois Urbana-Champaign",
   "issues": [],
   "kind": "course",
   "language": "en",
-  "original": null,
+  "original": "originals/2393623d3312.pdf",
   "parents": [
     "4a38d7cbed20"
   ],
   "skills": [
-    "Trabajo en equipo",
-    "Liderazgo"
+    "Leadership",
+    "Team Development"
   ],
   "source": {
     "name": null,
@@ -32,8 +32,8 @@
     "url": "https://www.coursera.org/account/accomplishments/verify/U84EQBA8OJN0"
   },
   "status": "ok",
-  "summary": "Curso de Univ. of Illinois Urbana-Champaign en Coursera.",
-  "thumbnail": null,
+  "summary": "Certificado del curso en línea 'Leading Teams: Developing as a Leader', autorizado por la University of Illinois Urbana-Champaign y ofrecido a través de Coursera.",
+  "thumbnail": "thumbs/2393623d3312.webp",
   "title": "Leading Teams: Developing as a Leader",
-  "verification_url": "https://www.coursera.org/account/accomplishments/verify/U84EQBA8OJN0"
+  "verification_url": "https://coursera.org/verify/U84EQBA8OJN0"
 }

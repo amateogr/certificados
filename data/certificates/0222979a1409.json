@@ -2,12 +2,12 @@
   "added_at": "2026-12-15",
   "category": "Negocios",
   "confidence": {
-    "category": 0.8,
-    "expiry_date": 0.9,
-    "issue_date": 0.95,
-    "issuer": 0.95,
-    "skills": 0.5,
-    "title": 0.95
+    "category": 1.0,
+    "expiry_date": 1.0,
+    "issue_date": 1.0,
+    "issuer": 1.0,
+    "skills": 1.0,
+    "title": 1.0
   },
   "credential_id": "MWV3M4UXX763",
   "expiry_date": null,
@@ -17,11 +17,14 @@
   "issues": [],
   "kind": "specialization",
   "language": "en",
-  "original": null,
+  "original": "originals/0222979a1409.pdf",
   "parents": [],
   "skills": [
-    "Negocios internacionales",
-    "Estrategia empresarial"
+    "International Business Context",
+    "International Marketing and Management",
+    "International Supply Chains and Logistics",
+    "International Finance and Accounting",
+    "International Business Entry Strategies"
   ],
   "source": {
     "name": null,
@@ -30,8 +33,8 @@
     "url": "https://www.coursera.org/account/accomplishments/specialization/MWV3M4UXX763"
   },
   "status": "ok",
-  "summary": "Especialización de 5 cursos de University of Colorado Boulder en Coursera.",
-  "thumbnail": null,
+  "summary": "Certificado de la especialización online en International Business emitido por la University of Colorado Boulder y completado por Ángel Mateo G. R.",
+  "thumbnail": "thumbs/0222979a1409.webp",
   "title": "International Business",
-  "verification_url": "https://www.coursera.org/account/accomplishments/specialization/MWV3M4UXX763"
+  "verification_url": "https://coursera.org/verify/specializat"
 }

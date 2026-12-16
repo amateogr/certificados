@@ -2,12 +2,12 @@
   "added_at": "2026-12-15",
   "category": "Negocios",
   "confidence": {
-    "category": 0.8,
-    "expiry_date": 0.9,
-    "issue_date": 0.95,
-    "issuer": 0.95,
-    "skills": 0.5,
-    "title": 0.95
+    "category": 1.0,
+    "expiry_date": 1.0,
+    "issue_date": 1.0,
+    "issuer": 1.0,
+    "skills": 0.9,
+    "title": 1.0
   },
   "credential_id": "Q4VRZ1Z8I1CI",
   "expiry_date": null,
@@ -17,12 +17,12 @@
   "issues": [],
   "kind": "course",
   "language": "en",
-  "original": null,
+  "original": "originals/a670f701a20b.pdf",
   "parents": [
     "82939e4f17d3"
   ],
   "skills": [
-    "Liderazgo"
+    "Leadership"
   ],
   "source": {
     "name": null,
@@ -31,8 +31,8 @@
     "url": "https://www.coursera.org/account/accomplishments/verify/Q4VRZ1Z8I1CI"
   },
   "status": "ok",
-  "summary": "Curso de Harvard Business School Online en Coursera.",
-  "thumbnail": null,
+  "summary": "Ángel Mateo G. R. completó el curso en línea \"Becoming an Effective Leader\", autorizado por Harvard Business School Online a través de Coursera.",
+  "thumbnail": "thumbs/a670f701a20b.webp",
   "title": "Becoming an Effective Leader",
-  "verification_url": "https://www.coursera.org/account/accomplishments/verify/Q4VRZ1Z8I1CI"
+  "verification_url": "https://coursera.org/verify/Q4VRZ1Z8I1CI"
 }

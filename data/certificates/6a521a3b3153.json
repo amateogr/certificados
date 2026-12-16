@@ -2,12 +2,12 @@
   "added_at": "2026-12-15",
   "category": "Negocios",
   "confidence": {
-    "category": 0.8,
-    "expiry_date": 0.9,
-    "issue_date": 0.95,
-    "issuer": 0.95,
-    "skills": 0.5,
-    "title": 0.95
+    "category": 1.0,
+    "expiry_date": 1.0,
+    "issue_date": 1.0,
+    "issuer": 1.0,
+    "skills": 1.0,
+    "title": 1.0
   },
   "credential_id": "ON146ANICPUI",
   "expiry_date": null,
@@ -17,10 +17,12 @@
   "issues": [],
   "kind": "specialization",
   "language": "en",
-  "original": null,
+  "original": "originals/6a521a3b3153.pdf",
   "parents": [],
   "skills": [
-    "Estrategia empresarial"
+    "Creating Customer Value",
+    "Building Competitive Advantage",
+    "Business Strategy"
   ],
   "source": {
     "name": null,
@@ -29,8 +31,8 @@
     "url": "https://www.coursera.org/account/accomplishments/specialization/ON146ANICPUI"
   },
   "status": "ok",
-  "summary": "Especialización de 2 cursos de Harvard Business School Online en Coursera.",
-  "thumbnail": null,
+  "summary": "Certificado de la especialización Introduction to Business Strategy emitido por Harvard Business School Online a través de Coursera.",
+  "thumbnail": "thumbs/6a521a3b3153.webp",
   "title": "Introduction to Business Strategy",
-  "verification_url": "https://www.coursera.org/account/accomplishments/specialization/ON146ANICPUI"
+  "verification_url": "https://coursera.org/verify/specialization/ON146ANICPUI"
 }
