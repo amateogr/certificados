@@ -29,6 +29,9 @@ def extract_urls(body: str) -> list[str]:
     return list(seen)[:MAX_ISSUE_URLS]
 
 
+MIN_CREDENTIAL_LEN = 6
+
+
 class Pipeline:
     def __init__(self, root: Path, cfg: dict, env: dict, provider_factory, fetch):
         self.root, self.cfg, self.env = root, cfg, env
@@ -49,9 +52,27 @@ class Pipeline:
             return {"source": label, "status": "duplicate", "id": cid, "title": prev.get("title"),
                     "issuer": prev.get("issuer"), "issues": []}
         record = extract_certificate(source, self.provider, self.cfg)
+        match = self._find_by_credential(record.get("credential_id"))
+        if match is not None:
+            if match.get("thumbnail") or not (source.thumb_source or source.original):
+                return {"source": label, "status": "duplicate", "id": match["id"], "title": match.get("title"),
+                        "issuer": match.get("issuer"), "issues": []}
+            kept = self.store.save(match, source.thumb_source, source.original, source.ext)
+            return {"source": label, "status": "merged", "id": kept["id"], "title": kept["title"],
+                    "issuer": kept["issuer"], "issues": []}
         saved = self.store.save(record, source.thumb_source, source.original, source.ext)
         return {"source": label, "status": saved["status"], "id": cid, "title": saved["title"],
                 "issuer": saved["issuer"], "issues": saved["issues"]}
+
+    def _find_by_credential(self, cred) -> dict | None:
+        """Registro ya existente con el mismo ID de credencial (≥ 6 caracteres, sin distinguir mayúsculas)."""
+        key = "".join(str(cred or "").split()).lower()
+        if len(key) < MIN_CREDENTIAL_LEN:
+            return None
+        for rec in self.store.load_all():
+            if "".join(str(rec.get("credential_id") or "").split()).lower() == key:
+                return rec
+        return None
 
     def guarded(self, label: str, fn) -> dict:
         try:
@@ -76,6 +97,8 @@ def _comment(results: list[dict]) -> str:
             why = "; ".join(r["issues"][:3]) or "confianza baja"
             lines.append(f"- ⚠️ {who} guardado pero **sin publicar**: {why}. "
                          f"Revisa `data/certificates/{r['id']}.json` y ejecuta `python -m certfolio approve {r['id']}`.")
+        elif r["status"] == "merged":
+            lines.append(f"- 🔗 {who}: archivo adjuntado a la credencial que ya existía.")
         elif r["status"] == "duplicate":
             lines.append(f"- ♻️ {who} ya estaba registrado.")
         else:

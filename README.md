@@ -35,6 +35,7 @@ URL de verificación · idioma · resumen` + una **confianza por campo**.
   `python -m certfolio approve <id>` (o edita `"status": "ok"`).
 * Lo que no está en el documento queda `null`: nunca se inventa.
 * Los duplicados se detectan por hash del archivo (o de la URL).
+* Si el ID de credencial del archivo coincide con un registro existente (≥ 6 caracteres), el archivo se **adjunta** a ese registro (miniatura + original) en vez de crear uno nuevo; ver `inbox/README.md`.
 
 ## Importar tu CV (cursos, especializaciones, anexos, reconocimientos)
 
@@ -51,7 +52,7 @@ python scripts/import_cv.py CV_ES.md CV_ES.pdf     # idempotente; mismo camino d
 ## Comandos locales
 
 ```bash
-pip install -r requirements-dev.txt && python -m pytest && npm test   # 166 tests Python + 15 JS
+pip install -r requirements-dev.txt && python -m pytest && npm test   # 169 tests Python + 15 JS
 python scripts/make_demo.py && python -m http.server -d dist-demo      # demo con datos FICTICIOS
 python -m certfolio list | validate | approve <id>
 GITHUB_TOKEN=... python -m certfolio ingest-url https://www.credly.com/badges/...

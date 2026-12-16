@@ -170,3 +170,58 @@ def test_validate_command_flags_corrupt_record(root):
     (root / "data/certificates").mkdir(parents=True)
     (root / "data/certificates/aaaaaaaaaaaa.json").write_text("{not json")
     assert run(root, ["validate"]) == 1
+
+
+# ---------- adjuntar el archivo a un registro ya importado (p. ej. desde el CV) ----------
+
+CV_ID = "abcdef012345"
+
+
+def _cv_record(root, **over):
+    from certfolio.store import Store
+    rec = {
+        "id": CV_ID, "title": "Machine Learning Specialization", "issuer": "DeepLearning.AI",
+        "issue_date": "2025-03-02", "expiry_date": None, "category": "Ciencia de datos e IA", "kind": "course",
+        "parents": ["d" * 12], "skills": ["Regresión"], "credential_id": "ABC123XYZ9",
+        "verification_url": "https://www.coursera.org/account/accomplishments/verify/ABC123XYZ9",
+        "language": "en", "summary": None, "confidence": {}, "status": "ok", "issues": [],
+        "source": {"type": "url", "name": None, "url": "https://x.example/", "sha256": "0" * 64},
+        "thumbnail": None, "original": None, "added_at": "2026-12-15",
+    }
+    rec.update(over)
+    Store(root).save(rec, None, None, None)
+
+
+def _reply(cred):
+    return json.dumps({**json.loads(__import__("conftest").GOOD_JSON), "credential_id": cred})
+
+
+def test_file_with_same_credential_id_is_attached_to_existing_record(root):
+    _cv_record(root)
+    (root / "inbox/ml.pdf").write_bytes(make_pdf())
+    run(root, ["ingest-inbox", "--report", "report.json"], provider=FakeProvider(_reply("abc123xyz9")))
+    res = report(root)["results"][0]
+    assert res["status"] == "merged" and res["id"] == CV_ID
+    files = list((root / "data/certificates").glob("*.json"))
+    assert [f.stem for f in files] == [CV_ID]
+    rec = json.loads(files[0].read_text("utf-8"))
+    assert rec["kind"] == "course" and rec["parents"] == ["d" * 12] and rec["skills"] == ["Regresión"]
+    assert rec["thumbnail"] == f"thumbs/{CV_ID}.webp" and rec["original"] == f"originals/{CV_ID}.pdf"
+    assert (root / f"data/thumbs/{CV_ID}.webp").exists() and not (root / "inbox/ml.pdf").exists()
+
+
+def test_reuploading_the_same_file_does_not_create_a_duplicate(root):
+    _cv_record(root)
+    for name in ("a.pdf", "b.pdf"):
+        (root / "inbox" / name).write_bytes(make_pdf())
+        run(root, ["ingest-inbox", "--report", "report.json"], provider=FakeProvider(_reply("ABC123XYZ9")))
+    assert report(root)["results"][0]["status"] == "duplicate"
+    assert len(list((root / "data/certificates").glob("*.json"))) == 1
+
+
+def test_short_or_missing_credential_ids_never_merge(root):
+    _cv_record(root, credential_id="12345")
+    (root / "inbox/ml.pdf").write_bytes(make_pdf())
+    run(root, ["ingest-inbox", "--report", "report.json"], provider=FakeProvider(_reply("12345")))
+    assert report(root)["results"][0]["status"] == "ok"
+    assert len(list((root / "data/certificates").glob("*.json"))) == 2
