@@ -1,15 +1,15 @@
 {
   "added_at": "2026-12-15",
-  "category": "Ciberseguridad",
+  "category": "Ingeniería de software",
   "confidence": {
-    "category": 0.8,
-    "expiry_date": 0.9,
-    "issue_date": 0.95,
-    "issuer": 0.95,
-    "skills": 0.5,
-    "title": 0.95
+    "category": 0.9,
+    "expiry_date": 1.0,
+    "issue_date": 1.0,
+    "issuer": 1.0,
+    "skills": 1.0,
+    "title": 1.0
   },
-  "credential_id": "29D04OLJUEJ4",
+  "credential_id": "29D04OLJUE J4",
   "expiry_date": null,
   "id": "588bcc7f806a",
   "issue_date": "2026-11-05",
@@ -17,14 +17,13 @@
   "issues": [],
   "kind": "course",
   "language": "en",
-  "original": null,
+  "original": "originals/588bcc7f806a.pdf",
   "parents": [
     "3f3bd445bd39"
   ],
   "skills": [
-    "SQL",
-    "Bases de datos",
-    "Linux"
+    "Linux",
+    "SQL"
   ],
   "source": {
     "name": null,
@@ -33,8 +32,8 @@
     "url": "https://www.coursera.org/account/accomplishments/verify/29D04OLJUEJ4"
   },
   "status": "ok",
-  "summary": "Curso de Google en Coursera.",
-  "thumbnail": null,
+  "summary": "Certificado del curso en línea 'Tools of the Trade: Linux and SQL' autorizado por Google y ofrecido a través de Coursera a Ángel Mateo G. R.",
+  "thumbnail": "thumbs/588bcc7f806a.webp",
   "title": "Tools of the Trade: Linux and SQL",
-  "verification_url": "https://www.coursera.org/account/accomplishments/verify/29D04OLJUEJ4"
+  "verification_url": "https://coursera.org/verify/29D04OLJUEJ4"
 }

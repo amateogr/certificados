@@ -2,26 +2,31 @@
   "added_at": "2026-12-15",
   "category": "Negocios",
   "confidence": {
-    "category": 0.8,
-    "expiry_date": 0.9,
-    "issue_date": 0.95,
-    "issuer": 0.95,
-    "skills": 0.5,
-    "title": 0.95
+    "category": 1.0,
+    "expiry_date": 1.0,
+    "issue_date": 1.0,
+    "issuer": 0.8,
+    "skills": 0.9,
+    "title": 1.0
   },
   "credential_id": "ZZLEV74ZDVH6",
   "expiry_date": null,
   "id": "4a38d7cbed20",
   "issue_date": "2026-11-04",
-  "issuer": "Univ. of Illinois Urbana-Champaign",
+  "issuer": "Coursera",
   "issues": [],
   "kind": "specialization",
   "language": "en",
-  "original": null,
+  "original": "originals/4a38d7cbed20.pdf",
   "parents": [],
   "skills": [
-    "Liderazgo",
-    "Estrategia empresarial"
+    "Leading Teams",
+    "Designing the Organization",
+    "Managing the Organization",
+    "Business Strategy",
+    "Corporate Strategy",
+    "Strategic Leadership",
+    "Management"
   ],
   "source": {
     "name": null,
@@ -30,8 +35,8 @@
     "url": "https://www.coursera.org/account/accomplishments/specialization/ZZLEV74ZDVH6"
   },
   "status": "ok",
-  "summary": "Especialización de 7 cursos de Univ. of Illinois Urbana-Champaign en Coursera.",
-  "thumbnail": null,
+  "summary": "Ángel Mateo G. R. completó la especialización en línea Strategic Leadership and Management, enfocada en liderazgo, gestión de organizaciones y estrategia.",
+  "thumbnail": "thumbs/4a38d7cbed20.webp",
   "title": "Strategic Leadership and Management",
-  "verification_url": "https://www.coursera.org/account/accomplishments/specialization/ZZLEV74ZDVH6"
+  "verification_url": "https://coursera.org/verify/specialization/ZZLEV74ZDVH6"
 }

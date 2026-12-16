@@ -2,12 +2,12 @@
   "added_at": "2026-12-15",
   "category": "Ciberseguridad",
   "confidence": {
-    "category": 0.8,
-    "expiry_date": 0.9,
-    "issue_date": 0.95,
-    "issuer": 0.95,
-    "skills": 0.5,
-    "title": 0.95
+    "category": 1.0,
+    "expiry_date": 1.0,
+    "issue_date": 1.0,
+    "issuer": 1.0,
+    "skills": 0.9,
+    "title": 1.0
   },
   "credential_id": "RRFJ5NW5DYXP",
   "expiry_date": null,
@@ -17,10 +17,11 @@
   "issues": [],
   "kind": "course",
   "language": "en",
-  "original": null,
+  "original": "originals/60a5d4c76aa6.pdf",
   "parents": [],
   "skills": [
-    "Hacking ético"
+    "Ethical Hacking",
+    "Cybersecurity"
   ],
   "source": {
     "name": null,
@@ -29,8 +30,8 @@
     "url": "https://www.coursera.org/account/accomplishments/verify/RRFJ5NW5DYXP"
   },
   "status": "ok",
-  "summary": "Curso de SkillUp en Coursera.",
-  "thumbnail": null,
+  "summary": "Certificado de finalización del curso en línea \"Introduction to Ethical Hacking Principles\", ofrecido por SkillUp a través de Coursera y completado por Ángel Mateo G. R.",
+  "thumbnail": "thumbs/60a5d4c76aa6.webp",
   "title": "Introduction to Ethical Hacking Principles",
-  "verification_url": "https://www.coursera.org/account/accomplishments/verify/RRFJ5NW5DYXP"
+  "verification_url": "https://coursera.org/verify/RRFJ5NW5DYXP"
 }

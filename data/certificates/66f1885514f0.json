@@ -2,22 +2,22 @@
   "added_at": "2026-12-15",
   "category": "Ciencia de datos e IA",
   "confidence": {
-    "category": 0.8,
-    "expiry_date": 0.9,
-    "issue_date": 0.95,
-    "issuer": 0.95,
-    "skills": 0.5,
-    "title": 0.95
+    "category": 1.0,
+    "expiry_date": 1.0,
+    "issue_date": 1.0,
+    "issuer": 1.0,
+    "skills": 0.9,
+    "title": 1.0
   },
   "credential_id": "J9MESKNB539R",
   "expiry_date": null,
   "id": "66f1885514f0",
   "issue_date": "2026-10-19",
-  "issuer": "UC San Diego",
+  "issuer": "University of California San Diego",
   "issues": [],
   "kind": "course",
   "language": "en",
-  "original": null,
+  "original": "originals/66f1885514f0.pdf",
   "parents": [],
   "skills": [
     "Big Data"
@@ -29,8 +29,8 @@
     "url": "https://www.coursera.org/account/accomplishments/verify/J9MESKNB539R"
   },
   "status": "ok",
-  "summary": "Curso de UC San Diego en Coursera.",
-  "thumbnail": null,
+  "summary": "Certificado del curso en línea 'Introduction to Big Data' emitido por University of California San Diego a través de Coursera.",
+  "thumbnail": "thumbs/66f1885514f0.webp",
   "title": "Introduction to Big Data",
-  "verification_url": "https://www.coursera.org/account/accomplishments/verify/J9MESKNB539R"
+  "verification_url": "https://coursera.org/verify/J9MESKNB539R"
 }
