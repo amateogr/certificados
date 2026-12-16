@@ -12,6 +12,9 @@ import urllib.request
 from .schema import CATEGORIES
 
 
+USER_AGENT = "certfolio/1.0 (+https://github.com/amateogr/certificados)"
+
+
 class LLMError(RuntimeError):
     pass
 
@@ -90,13 +93,15 @@ def _describe_non_json(resp, raw: bytes) -> str:
     except Exception:
         host = "?"
     snippet = " ".join(raw[:300].decode("utf-8", "replace").split())[:160]
-    return f"HTTP {getattr(resp, 'status', '?')} non-JSON reply ({ctype}) from {host}: {snippet}"
+    h = getattr(resp, "headers", {})
+    extra = " ".join(f"{k}={str(h.get(k))[:40]}" for k in ("Server", "X-GitHub-Request-Id") if h.get(k))
+    return f"HTTP {getattr(resp, 'status', '?')} non-JSON reply ({ctype}) from {host}: {snippet}" + (f" [{extra}]" if extra else "")
 
 
 def _post_json(url: str, headers: dict, body: dict, timeout: float) -> tuple[int, dict]:
     req = urllib.request.Request(
         url, data=json.dumps(body).encode(), method="POST",
-        headers={**headers, "Content-Type": "application/json"},
+        headers={"User-Agent": USER_AGENT, **headers, "Content-Type": "application/json"},
     )
     try:
         with _open(req, timeout) as resp:
@@ -119,16 +124,23 @@ def _post_json(url: str, headers: dict, body: dict, timeout: float) -> tuple[int
 
 class _Base:
     RETRY = {429, 500, 502, 503, 504}
+    BACKOFF_429 = (5, 20, 60)   # la capa gratuita limita por minuto: esperar de verdad
 
-    def __init__(self, post=_post_json, sleep=time.sleep, timeout: float = 90.0):
+    def __init__(self, post=_post_json, sleep=time.sleep, timeout: float = 90.0, interval: float = 0.0):
         self._post, self._sleep, self._timeout = post, sleep, timeout
+        self._interval = max(0.0, float(interval or 0))
 
     def _call(self, url: str, headers: dict, body: dict) -> dict:
-        for attempt in range(3):
+        for attempt in range(4):
             status, payload = self._post(url, headers, body, self._timeout)
             if status == 200:
+                if self._interval:
+                    self._sleep(self._interval)  # pausa para no exceder las peticiones/minuto
                 return payload
-            if status in self.RETRY and attempt < 2:
+            if status == 429 and attempt < len(self.BACKOFF_429):
+                self._sleep(self.BACKOFF_429[attempt])
+                continue
+            if status in self.RETRY and status != 429 and attempt < 2:
                 self._sleep(2 * 2**attempt)
                 continue
             err = payload.get("error") if isinstance(payload, dict) else None
@@ -189,6 +201,7 @@ class Gemini(_Base):
 
 
 def make_provider(cfg: dict, env: dict, **kw):
+    kw.setdefault("interval", cfg.get("min_interval_seconds", 0))
     name = env.get("CERTFOLIO_PROVIDER") or cfg.get("provider")
     if name == "github-models":
         token = env.get("GITHUB_TOKEN")

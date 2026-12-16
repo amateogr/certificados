@@ -94,3 +94,7 @@ Conecta el repo, *build command* `pip install -r requirements.txt && python -m c
 2. Reintento: mueve el archivo de `inbox/failed/` a `inbox/`, borra su `.error.txt` y haz push (prueba primero con UNO).
 3. Alternativa a GitHub Models: crea una clave gratuita en https://aistudio.google.com/apikey, guárdala como secreto
    `GEMINI_API_KEY` (*Settings → Secrets and variables → Actions*) y pon `"provider": "gemini"` en `config.json → llm`.
+
+* Límites de la capa gratuita: `llm.min_interval_seconds` (7 s por defecto) espacia las llamadas y un 429 espera 5/20/60 s antes de rendirse.
+  Sube lotes de ~25 archivos; lo que no entre en el run se queda en `inbox/` y se procesa en el siguiente.
+* Si el run falla en segundos con `GEMINI_API_KEY is not set`, el secreto no existe o no es de tipo *Repository secret* con ese nombre exacto.

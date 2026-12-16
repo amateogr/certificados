@@ -54,12 +54,14 @@ jobs:
 
       - name: Ingest inbox
         if: github.event_name != 'issues'
+        timeout-minutes: 11   # con la pausa entre llamadas caben ~60 archivos; el resto se reintenta
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
         run: python -m certfolio ingest-inbox --report report.json
 
       - name: Commit results
+        if: always()   # guarda lo ya procesado aunque el paso anterior se corte por tiempo
         run: |
           git config user.name "certfolio-bot"
           git config user.email "certfolio-bot@users.noreply.github.com"

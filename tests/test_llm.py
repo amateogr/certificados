@@ -184,3 +184,55 @@ def test_redirects_are_not_followed_and_are_reported(monkeypatch):
 def test_opener_refuses_to_follow_redirects():
     from certfolio import llm
     assert llm._NoRedirect().redirect_request(None, None, 302, "Found", {}, "https://x.example/") is None
+
+
+def test_requests_carry_a_user_agent_and_diagnostics_include_server_headers(monkeypatch):
+    from certfolio import llm
+    seen = {}
+
+    def fake(req, timeout=0):
+        seen.update({k.lower(): v for k, v in req.header_items()})
+        r = _FakeResp(b"OK", ctype="text/plain", url="https://models.example/x")
+        r.headers = {"Content-Type": "text/plain", "Server": "GitHub.com", "X-GitHub-Request-Id": "AB12:CD34"}
+        return r
+    monkeypatch.setattr(llm, "_open", fake)
+    with pytest.raises(llm.LLMError) as e:
+        llm._post_json("https://models.example/x", {"Authorization": "Bearer SECRET"}, {}, 5)
+    assert seen["user-agent"].startswith("certfolio/")
+    assert "AB12:CD34" in str(e.value) and "SECRET" not in str(e.value)
+
+
+# ---------- límites de la capa gratuita: pausa entre llamadas y reintento largo en 429 ----------
+
+def test_interval_pause_after_each_successful_call():
+    sleeps = []
+    p = GitHubModels("t", "m", post=Recorder([gh_ok(), gh_ok()]), sleep=sleeps.append, interval=7.0)
+    p.complete("S", "U")
+    p.complete("S", "U")
+    assert sleeps == [7.0, 7.0]
+
+
+def test_no_pause_when_interval_is_zero():
+    sleeps = []
+    GitHubModels("t", "m", post=Recorder([gh_ok()]), sleep=sleeps.append).complete("S", "U")
+    assert sleeps == []
+
+
+def test_429_backs_off_long_and_tries_four_times():
+    sleeps = []
+    rec = Recorder([(429, {}), (429, {}), (429, {}), gh_ok()])
+    GitHubModels("t", "m", post=rec, sleep=sleeps.append).complete("S", "U")
+    assert sleeps == [5, 20, 60] and len(rec.requests) == 4
+
+
+def test_429_gives_up_after_four_attempts():
+    from certfolio.llm import LLMError
+    with pytest.raises(LLMError, match="429"):
+        GitHubModels("t", "m", post=Recorder([(429, {})] * 4), sleep=lambda s: None).complete("S", "U")
+
+
+def test_make_provider_passes_interval_from_config():
+    from certfolio.llm import make_provider
+    p = make_provider({"provider": "gemini", "gemini_model": "gemini-x", "min_interval_seconds": 7},
+                      {"GEMINI_API_KEY": "k"})
+    assert p._interval == 7.0
