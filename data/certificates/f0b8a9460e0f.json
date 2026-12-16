@@ -1,0 +1,37 @@
+{
+  "added_at": "2026-12-16",
+  "category": "Ciberseguridad",
+  "confidence": {
+    "category": 1.0,
+    "expiry_date": 1.0,
+    "issue_date": 1.0,
+    "issuer": 1.0,
+    "skills": 0.9,
+    "title": 1.0
+  },
+  "credential_id": "5GAURZ4X1UA6",
+  "expiry_date": null,
+  "id": "f0b8a9460e0f",
+  "issue_date": "2026-12-16",
+  "issuer": "Johns Hopkins University",
+  "issues": [],
+  "kind": "certificate",
+  "language": "en",
+  "original": "originals/f0b8a9460e0f.pdf",
+  "parents": [],
+  "skills": [
+    "Artificial Intelligence",
+    "Cybersecurity"
+  ],
+  "source": {
+    "name": "Coursera 5GAURZ4X1UA6.pdf",
+    "sha256": "f0b8a9460e0f26bdabeabe1ec1fc050b58ed6af60952f457fce017493dcf89be",
+    "type": "file",
+    "url": null
+  },
+  "status": "ok",
+  "summary": "Certificado del curso en línea \"Introduction to AI for Cybersecurity\" ofrecido por Johns Hopkins University a través de Coursera y completado por Ángel Mateo G. R.",
+  "thumbnail": "thumbs/f0b8a9460e0f.webp",
+  "title": "Introduction to AI for Cybersecurity",
+  "verification_url": "https://coursera.org/verify/5GAURZ4X1UA6"
+}

@@ -1,0 +1,34 @@
+{
+  "added_at": "2026-12-16",
+  "category": "Negocios",
+  "confidence": {
+    "category": 0.7,
+    "expiry_date": 0.0,
+    "issue_date": 0.0,
+    "issuer": 0.9,
+    "skills": 0.9,
+    "title": 0.9
+  },
+  "credential_id": null,
+  "expiry_date": null,
+  "id": "bced36562336",
+  "issue_date": null,
+  "issuer": "McKinsey.org",
+  "issues": [],
+  "kind": "certificate",
+  "language": "en",
+  "original": "originals/bced36562336.png",
+  "parents": [],
+  "skills": [],
+  "source": {
+    "name": "mckinsey-org-forward-program.png",
+    "sha256": "bced365623363ff7bf2108068b4aed9543e7d0e4cc59d9ee4e12d5f7cd8f4ae7",
+    "type": "file",
+    "url": null
+  },
+  "status": "ok",
+  "summary": "Insignia o certificado emitido por McKinsey.org titulado Forward.",
+  "thumbnail": "thumbs/bced36562336.webp",
+  "title": "Forward",
+  "verification_url": null
+}
