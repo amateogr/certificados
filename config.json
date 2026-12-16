@@ -7,7 +7,7 @@
     "linkedin": ""
   },
   "llm": {
-    "provider": "github-models",
+    "provider": "gemini",
     "model": "openai/gpt-4.1-mini",
     "gemini_model": "gemini-2.5-flash"
   },
