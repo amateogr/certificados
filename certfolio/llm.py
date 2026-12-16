@@ -62,6 +62,26 @@ def parse_model_json(text: str) -> dict:
     raise LLMError("model reply is not a JSON object")
 
 
+class _NoRedirect(urllib.request.HTTPRedirectHandler):
+    """Nunca seguir redirecciones: urllib convertiría el POST en GET y la respuesta no sería la del modelo."""
+    def redirect_request(self, *a, **kw):
+        return None
+
+
+_OPENER = urllib.request.build_opener(_NoRedirect)
+
+
+def _open(req, timeout):
+    return _OPENER.open(req, timeout=timeout)
+
+
+def _describe_redirect(exc) -> str:
+    loc = exc.headers.get("Location", "") if getattr(exc, "headers", None) else ""
+    parts = urllib.parse.urlsplit(loc)
+    where = f"{parts.hostname or '?'}{parts.path[:80]}" if loc else "?"
+    return f"HTTP {exc.code} redirect (not followed) to {where}"
+
+
 def _describe_non_json(resp, raw: bytes) -> str:
     """Mensaje de diagnóstico: estado, tipo de contenido, host final y un fragmento (una línea, acotado)."""
     ctype = str(getattr(resp, "headers", {}).get("Content-Type", "?"))[:60]
@@ -79,13 +99,15 @@ def _post_json(url: str, headers: dict, body: dict, timeout: float) -> tuple[int
         headers={**headers, "Content-Type": "application/json"},
     )
     try:
-        with urllib.request.urlopen(req, timeout=timeout) as resp:
+        with _open(req, timeout) as resp:
             raw = resp.read(5_000_000)
             try:
                 return resp.status, json.loads(raw)
             except json.JSONDecodeError as exc:
                 raise LLMError(_describe_non_json(resp, raw)) from exc
     except urllib.error.HTTPError as exc:
+        if 300 <= exc.code < 400:
+            raise LLMError(_describe_redirect(exc)) from exc
         try:
             payload = json.loads(exc.read(100_000))
         except Exception:

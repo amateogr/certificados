@@ -148,7 +148,7 @@ class _FakeResp:
 
 def test_non_json_200_reports_status_type_and_snippet(monkeypatch):
     from certfolio import llm
-    monkeypatch.setattr(llm.urllib.request, "urlopen",
+    monkeypatch.setattr(llm, "_open",
                         lambda req, timeout=0: _FakeResp(b"<html>Sign in to GitHub</html>", url="https://github.com/login"))
     with pytest.raises(llm.LLMError) as e:
         llm._post_json("https://models.example/inference", {}, {}, 5)
@@ -159,7 +159,28 @@ def test_non_json_200_reports_status_type_and_snippet(monkeypatch):
 
 def test_snippet_is_single_line_and_capped(monkeypatch):
     from certfolio import llm
-    monkeypatch.setattr(llm.urllib.request, "urlopen", lambda req, timeout=0: _FakeResp(b"a\n\n" + b"x" * 5000))
+    monkeypatch.setattr(llm, "_open", lambda req, timeout=0: _FakeResp(b"a\n\n" + b"x" * 5000))
     with pytest.raises(llm.LLMError) as e:
         llm._post_json("https://models.example/inference", {}, {}, 5)
     assert "\n" not in str(e.value) and len(str(e.value)) < 400
+
+
+def test_redirects_are_not_followed_and_are_reported(monkeypatch):
+    import email.message
+    import urllib.error
+    from certfolio import llm
+    hdrs = email.message.Message()
+    hdrs["Location"] = "https://other.example/health?x=1"
+
+    def boom(req, timeout=0):
+        raise urllib.error.HTTPError(req.full_url, 302, "Found", hdrs, None)
+    monkeypatch.setattr(llm, "_open", boom)
+    with pytest.raises(llm.LLMError) as e:
+        llm._post_json("https://models.example/inference", {"Authorization": "Bearer SECRET"}, {}, 5)
+    assert "302" in str(e.value) and "other.example/health" in str(e.value) and "SECRET" not in str(e.value)
+    assert "x=1" not in str(e.value)
+
+
+def test_opener_refuses_to_follow_redirects():
+    from certfolio import llm
+    assert llm._NoRedirect().redirect_request(None, None, 302, "Found", {}, "https://x.example/") is None
