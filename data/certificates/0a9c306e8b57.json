@@ -3,13 +3,13 @@
   "category": "Ingeniería de software",
   "confidence": {
     "category": 0.8,
-    "expiry_date": 0.9,
-    "issue_date": 0.95,
-    "issuer": 0.95,
-    "skills": 0.5,
-    "title": 0.95
+    "expiry_date": 1.0,
+    "issue_date": 1.0,
+    "issuer": 1.0,
+    "skills": 1.0,
+    "title": 1.0
   },
-  "credential_id": "e5ec7c05a8bc",
+  "credential_id": "E5EC7C05A8BC",
   "expiry_date": null,
   "id": "0a9c306e8b57",
   "issue_date": "2026-08-01",
@@ -17,11 +17,11 @@
   "issues": [],
   "kind": "certificate",
   "language": "en",
-  "original": null,
+  "original": "originals/0a9c306e8b57.pdf",
   "parents": [],
   "skills": [
     "SQL",
-    "Bases de datos"
+    "SQL (Basic)"
   ],
   "source": {
     "name": null,
@@ -30,8 +30,8 @@
     "url": "https://www.hackerrank.com/certificates/e5ec7c05a8bc"
   },
   "status": "ok",
-  "summary": "Certificado de HackerRank en HackerRank.",
-  "thumbnail": null,
+  "summary": "Certificado de aprovechamiento otorgado por HackerRank a Angel Mateo G. R. por aprobar la prueba de certificación de habilidades en SQL (Basic) el 01 de agosto de 2026.",
+  "thumbnail": "thumbs/0a9c306e8b57.webp",
   "title": "SQL (Basic)",
   "verification_url": "https://www.hackerrank.com/certificates/e5ec7c05a8bc"
 }

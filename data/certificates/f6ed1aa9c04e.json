@@ -2,14 +2,14 @@
   "added_at": "2026-12-15",
   "category": "Ingeniería de software",
   "confidence": {
-    "category": 0.8,
-    "expiry_date": 0.9,
-    "issue_date": 0.95,
-    "issuer": 0.95,
-    "skills": 0.5,
-    "title": 0.95
+    "category": 0.9,
+    "expiry_date": 1.0,
+    "issue_date": 1.0,
+    "issuer": 1.0,
+    "skills": 1.0,
+    "title": 1.0
   },
-  "credential_id": "20b69f8f3d50",
+  "credential_id": "20B69F8F3D50",
   "expiry_date": null,
   "id": "f6ed1aa9c04e",
   "issue_date": "2026-08-03",
@@ -17,11 +17,11 @@
   "issues": [],
   "kind": "certificate",
   "language": "en",
-  "original": null,
+  "original": "originals/f6ed1aa9c04e.pdf",
   "parents": [],
   "skills": [
     "SQL",
-    "Bases de datos"
+    "SQL (Advanced)"
   ],
   "source": {
     "name": null,
@@ -30,8 +30,8 @@
     "url": "https://www.hackerrank.com/certificates/20b69f8f3d50"
   },
   "status": "ok",
-  "summary": "Certificado de HackerRank en HackerRank.",
-  "thumbnail": null,
+  "summary": "Certificado de aprobación otorgado a Angel Mateo G. R. por HackerRank tras superar la prueba de certificación de habilidades en SQL (Advanced).",
+  "thumbnail": "thumbs/f6ed1aa9c04e.webp",
   "title": "SQL (Advanced)",
   "verification_url": "https://www.hackerrank.com/certificates/20b69f8f3d50"
 }
