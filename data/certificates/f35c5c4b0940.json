@@ -2,26 +2,33 @@
   "added_at": "2026-12-15",
   "category": "Ingeniería de software",
   "confidence": {
-    "category": 0.8,
-    "expiry_date": 0.9,
-    "issue_date": 0.95,
-    "issuer": 0.95,
-    "skills": 0.5,
-    "title": 0.95
+    "category": 1.0,
+    "expiry_date": 1.0,
+    "issue_date": 1.0,
+    "issuer": 0.9,
+    "skills": 1.0,
+    "title": 1.0
   },
   "credential_id": "21FE3ROY7Q2I",
   "expiry_date": null,
   "id": "f35c5c4b0940",
   "issue_date": "2026-09-29",
-  "issuer": "Duke University",
+  "issuer": "Coursera",
   "issues": [],
   "kind": "specialization",
   "language": "en",
-  "original": null,
+  "original": "originals/f35c5c4b0940.pdf",
   "parents": [],
   "skills": [
+    "JavaScript",
+    "HTML",
+    "CSS",
     "Java",
-    "Ingeniería de software"
+    "Software Development",
+    "Problem Solving",
+    "Algorithm Development",
+    "Data Representation",
+    "Debugging"
   ],
   "source": {
     "name": null,
@@ -30,8 +37,8 @@
     "url": "https://www.coursera.org/account/accomplishments/specialization/21FE3ROY7Q2I"
   },
   "status": "ok",
-  "summary": "Especialización de 5 cursos de Duke University en Coursera.",
-  "thumbnail": null,
+  "summary": "Certificado de la especialización en Java Programming and Software Engineering Fundamentals otorgado a Ángel Mateo G. R. tras completar 5 cursos sobre desarrollo de software.",
+  "thumbnail": "thumbs/f35c5c4b0940.webp",
   "title": "Java Programming and Software Engineering Fundamentals",
-  "verification_url": "https://www.coursera.org/account/accomplishments/specialization/21FE3ROY7Q2I"
+  "verification_url": "https://coursera.org/verify/specialization/21FE3ROY7Q2I"
 }

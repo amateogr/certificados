@@ -2,12 +2,12 @@
   "added_at": "2026-12-15",
   "category": "Idiomas",
   "confidence": {
-    "category": 0.8,
-    "expiry_date": 0.9,
-    "issue_date": 0.95,
-    "issuer": 0.95,
-    "skills": 0.5,
-    "title": 0.95
+    "category": 1.0,
+    "expiry_date": 1.0,
+    "issue_date": 1.0,
+    "issuer": 1.0,
+    "skills": 0.9,
+    "title": 1.0
   },
   "credential_id": "346ZBP6CBRNX",
   "expiry_date": null,
@@ -17,13 +17,13 @@
   "issues": [],
   "kind": "course",
   "language": "en",
-  "original": null,
+  "original": "originals/2f6e539151ef.pdf",
   "parents": [
     "0f2c9a9be143"
   ],
   "skills": [
     "TOEFL",
-    "Inglés académico"
+    "Test-Taking Strategies"
   ],
   "source": {
     "name": null,
@@ -32,8 +32,8 @@
     "url": "https://www.coursera.org/account/accomplishments/verify/346ZBP6CBRNX"
   },
   "status": "ok",
-  "summary": "Curso de University of California, Irvine en Coursera.",
-  "thumbnail": null,
+  "summary": "Certificado de finalización del curso en línea \"TOEFL Test-Taking Strategies\", autorizado por la University of California, Irvine a través de Coursera.",
+  "thumbnail": "thumbs/2f6e539151ef.webp",
   "title": "TOEFL Test-Taking Strategies",
-  "verification_url": "https://www.coursera.org/account/accomplishments/verify/346ZBP6CBRNX"
+  "verification_url": "https://coursera.org/verify/346ZBP6CBRNX"
 }

@@ -2,12 +2,12 @@
   "added_at": "2026-12-15",
   "category": "Negocios",
   "confidence": {
-    "category": 0.8,
-    "expiry_date": 0.9,
-    "issue_date": 0.95,
-    "issuer": 0.95,
-    "skills": 0.5,
-    "title": 0.95
+    "category": 0.9,
+    "expiry_date": 1.0,
+    "issue_date": 1.0,
+    "issuer": 1.0,
+    "skills": 0.9,
+    "title": 1.0
   },
   "credential_id": "634S582LA03P",
   "expiry_date": null,
@@ -17,12 +17,13 @@
   "issues": [],
   "kind": "course",
   "language": "en",
-  "original": null,
+  "original": "originals/6eb670b4581e.pdf",
   "parents": [
     "6a521a3b3153"
   ],
   "skills": [
-    "Valor para el cliente"
+    "Customer Value",
+    "Business"
   ],
   "source": {
     "name": null,
@@ -31,8 +32,8 @@
     "url": "https://www.coursera.org/account/accomplishments/verify/634S582LA03P"
   },
   "status": "ok",
-  "summary": "Curso de Harvard Business School Online en Coursera.",
-  "thumbnail": null,
+  "summary": "Certificado del curso en línea \"Creating Customer Value\" ofrecido por Harvard Business School Online a través de Coursera y completado por Ángel Mateo G. R.",
+  "thumbnail": "thumbs/6eb670b4581e.webp",
   "title": "Creating Customer Value",
-  "verification_url": "https://www.coursera.org/account/accomplishments/verify/634S582LA03P"
+  "verification_url": "https://coursera.org/verify/634S582LA03P"
 }

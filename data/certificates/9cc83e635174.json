@@ -2,12 +2,12 @@
   "added_at": "2026-12-15",
   "category": "Ciencias",
   "confidence": {
-    "category": 0.8,
-    "expiry_date": 0.9,
-    "issue_date": 0.95,
-    "issuer": 0.95,
-    "skills": 0.5,
-    "title": 0.95
+    "category": 1.0,
+    "expiry_date": 1.0,
+    "issue_date": 1.0,
+    "issuer": 1.0,
+    "skills": 0.9,
+    "title": 1.0
   },
   "credential_id": "5TAYRRU8SZUY",
   "expiry_date": null,
@@ -17,10 +17,15 @@
   "issues": [],
   "kind": "specialization",
   "language": "en",
-  "original": null,
+  "original": "originals/9cc83e635174.pdf",
   "parents": [],
   "skills": [
-    "Biología"
+    "Biology",
+    "Energy",
+    "Cells",
+    "Genetics",
+    "Evolution",
+    "Ecology"
   ],
   "source": {
     "name": null,
@@ -29,8 +34,8 @@
     "url": "https://www.coursera.org/account/accomplishments/specialization/5TAYRRU8SZUY"
   },
   "status": "ok",
-  "summary": "Especialización de 4 cursos de University of Colorado Boulder en Coursera.",
-  "thumbnail": null,
+  "summary": "Certificado de finalización de la especialización online 'Biology Everywhere' impartida por University of Colorado Boulder.",
+  "thumbnail": "thumbs/9cc83e635174.webp",
   "title": "Biology Everywhere",
-  "verification_url": "https://www.coursera.org/account/accomplishments/specialization/5TAYRRU8SZUY"
+  "verification_url": "https://coursera.org/verify/specialization/5TAYRRU8SZUY"
 }

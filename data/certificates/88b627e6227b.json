@@ -2,25 +2,31 @@
   "added_at": "2026-12-15",
   "category": "Finanzas y economía",
   "confidence": {
-    "category": 0.8,
-    "expiry_date": 0.9,
-    "issue_date": 0.95,
-    "issuer": 0.95,
-    "skills": 0.5,
-    "title": 0.95
+    "category": 1.0,
+    "expiry_date": 1.0,
+    "issue_date": 1.0,
+    "issuer": 0.9,
+    "skills": 0.9,
+    "title": 1.0
   },
   "credential_id": "3P9LEJUV3LPB",
   "expiry_date": null,
   "id": "88b627e6227b",
   "issue_date": "2026-10-08",
-  "issuer": "University of Michigan",
+  "issuer": "Coursera",
   "issues": [],
   "kind": "specialization",
   "language": "en",
-  "original": null,
+  "original": "originals/88b627e6227b.pdf",
   "parents": [],
   "skills": [
-    "FinTech"
+    "Payment Technologies",
+    "Blockchain",
+    "Cryptocurrency",
+    "Credit Tech",
+    "Crowdfunding",
+    "Artificial Intelligence",
+    "Investment Technology"
   ],
   "source": {
     "name": null,
@@ -29,8 +35,8 @@
     "url": "https://www.coursera.org/account/accomplishments/specialization/3P9LEJUV3LPB"
   },
   "status": "ok",
-  "summary": "Especialización de 4 cursos de University of Michigan en Coursera.",
-  "thumbnail": null,
-  "title": "Financial Technology",
-  "verification_url": "https://www.coursera.org/account/accomplishments/specialization/3P9LEJUV3LPB"
+  "summary": "Ángel Mateo G. R. completó la especialización online Financial Technology (Fintech) Innovations, abarcando tecnologías de pago, criptomonedas, blockchain, inversión y más.",
+  "thumbnail": "thumbs/88b627e6227b.webp",
+  "title": "Financial Technology (Fintech) Innovations",
+  "verification_url": "https://coursera.org/verify/specialization/3P9LEJUV3LPB"
 }

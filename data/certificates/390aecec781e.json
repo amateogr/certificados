@@ -2,12 +2,12 @@
   "added_at": "2026-12-15",
   "category": "Idiomas",
   "confidence": {
-    "category": 0.8,
-    "expiry_date": 0.9,
-    "issue_date": 0.95,
-    "issuer": 0.95,
-    "skills": 0.5,
-    "title": 0.95
+    "category": 1.0,
+    "expiry_date": 1.0,
+    "issue_date": 1.0,
+    "issuer": 1.0,
+    "skills": 1.0,
+    "title": 1.0
   },
   "credential_id": "ALMMH4R9HSLM",
   "expiry_date": null,
@@ -17,13 +17,14 @@
   "issues": [],
   "kind": "course",
   "language": "en",
-  "original": null,
+  "original": "originals/390aecec781e.pdf",
   "parents": [
     "0f2c9a9be143"
   ],
   "skills": [
     "TOEFL",
-    "Inglés académico"
+    "Speaking",
+    "Writing"
   ],
   "source": {
     "name": null,
@@ -32,8 +33,8 @@
     "url": "https://www.coursera.org/account/accomplishments/verify/ALMMH4R9HSLM"
   },
   "status": "ok",
-  "summary": "Curso de University of California, Irvine en Coursera.",
-  "thumbnail": null,
+  "summary": "Certificado de finalización del curso en línea \"TOEFL Speaking and Writing Sections Skills Mastery\", ofrecido por la University of California, Irvine a través de Coursera.",
+  "thumbnail": "thumbs/390aecec781e.webp",
   "title": "TOEFL Speaking and Writing Sections Skills Mastery",
-  "verification_url": "https://www.coursera.org/account/accomplishments/verify/ALMMH4R9HSLM"
+  "verification_url": "https://coursera.org/verify/ALMMH4R9HSLM"
 }

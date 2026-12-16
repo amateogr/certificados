@@ -2,12 +2,12 @@
   "added_at": "2026-12-15",
   "category": "Ciencias",
   "confidence": {
-    "category": 0.8,
-    "expiry_date": 0.9,
-    "issue_date": 0.95,
-    "issuer": 0.95,
-    "skills": 0.5,
-    "title": 0.95
+    "category": 0.9,
+    "expiry_date": 1.0,
+    "issue_date": 1.0,
+    "issuer": 1.0,
+    "skills": 1.0,
+    "title": 1.0
   },
   "credential_id": "GT6RNV1CPSMG",
   "expiry_date": null,
@@ -17,13 +17,13 @@
   "issues": [],
   "kind": "course",
   "language": "en",
-  "original": null,
+  "original": "originals/147d523069b3.pdf",
   "parents": [
     "9cc83e635174"
   ],
   "skills": [
-    "Evolución",
-    "Ecología"
+    "Evolution",
+    "Ecology"
   ],
   "source": {
     "name": null,
@@ -32,8 +32,8 @@
     "url": "https://www.coursera.org/account/accomplishments/verify/GT6RNV1CPSMG"
   },
   "status": "ok",
-  "summary": "Curso de University of Colorado Boulder en Coursera.",
-  "thumbnail": null,
+  "summary": "Certificado del curso en línea 'The Big Stuff: Evolution and Ecology', ofrecido por la University of Colorado Boulder a través de Coursera y completado por Ángel Mateo G. R.",
+  "thumbnail": "thumbs/147d523069b3.webp",
   "title": "The Big Stuff: Evolution and Ecology",
-  "verification_url": "https://www.coursera.org/account/accomplishments/verify/GT6RNV1CPSMG"
+  "verification_url": "https://coursera.org/verify/GT6RNV1CPSMG"
 }

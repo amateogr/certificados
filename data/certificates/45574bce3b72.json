@@ -2,12 +2,12 @@
   "added_at": "2026-12-15",
   "category": "Idiomas",
   "confidence": {
-    "category": 0.8,
-    "expiry_date": 0.9,
-    "issue_date": 0.95,
-    "issuer": 0.95,
-    "skills": 0.5,
-    "title": 0.95
+    "category": 1.0,
+    "expiry_date": 1.0,
+    "issue_date": 1.0,
+    "issuer": 1.0,
+    "skills": 1.0,
+    "title": 1.0
   },
   "credential_id": "3SXP9US168OL",
   "expiry_date": null,
@@ -17,13 +17,14 @@
   "issues": [],
   "kind": "course",
   "language": "en",
-  "original": null,
+  "original": "originals/45574bce3b72.pdf",
   "parents": [
     "0f2c9a9be143"
   ],
   "skills": [
     "TOEFL",
-    "Inglés académico"
+    "Reading",
+    "Listening"
   ],
   "source": {
     "name": null,
@@ -32,8 +33,8 @@
     "url": "https://www.coursera.org/account/accomplishments/verify/3SXP9US168OL"
   },
   "status": "ok",
-  "summary": "Curso de University of California, Irvine en Coursera.",
-  "thumbnail": null,
+  "summary": "Certificado del curso en línea TOEFL Reading and Listening Sections Skills Mastery autorizado por University of California, Irvine y ofrecido a través de Coursera.",
+  "thumbnail": "thumbs/45574bce3b72.webp",
   "title": "TOEFL Reading and Listening Sections Skills Mastery",
-  "verification_url": "https://www.coursera.org/account/accomplishments/verify/3SXP9US168OL"
+  "verification_url": "https://coursera.org/verify/3SXP9US168OL"
 }

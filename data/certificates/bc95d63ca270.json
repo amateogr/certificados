@@ -2,12 +2,12 @@
   "added_at": "2026-12-15",
   "category": "Negocios",
   "confidence": {
-    "category": 0.8,
-    "expiry_date": 0.9,
-    "issue_date": 0.95,
-    "issuer": 0.95,
-    "skills": 0.5,
-    "title": 0.95
+    "category": 1.0,
+    "expiry_date": 1.0,
+    "issue_date": 1.0,
+    "issuer": 1.0,
+    "skills": 1.0,
+    "title": 1.0
   },
   "credential_id": "1ANTWGRM9K5X",
   "expiry_date": null,
@@ -17,10 +17,12 @@
   "issues": [],
   "kind": "specialization",
   "language": "en",
-  "original": null,
+  "original": "originals/bc95d63ca270.pdf",
   "parents": [],
   "skills": [
-    "Trabajo en equipo"
+    "Building Psychological Safety in Teams",
+    "Developing Inclusive Leadership Practices",
+    "Dynamic Teaming"
   ],
   "source": {
     "name": null,
@@ -29,8 +31,8 @@
     "url": "https://www.coursera.org/account/accomplishments/specialization/1ANTWGRM9K5X"
   },
   "status": "ok",
-  "summary": "Especialización de 2 cursos de Harvard Business School Online en Coursera.",
-  "thumbnail": null,
+  "summary": "Certificado de finalización de la especialización en línea 'Introduction to Dynamic Teaming' otorgado por Harvard Business School Online a través de Coursera.",
+  "thumbnail": "thumbs/bc95d63ca270.webp",
   "title": "Introduction to Dynamic Teaming",
-  "verification_url": "https://www.coursera.org/account/accomplishments/specialization/1ANTWGRM9K5X"
+  "verification_url": "https://coursera.org/verify/specialization/1ANTWGRM9K5X"
 }

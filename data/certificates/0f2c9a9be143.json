@@ -2,26 +2,28 @@
   "added_at": "2026-12-15",
   "category": "Idiomas",
   "confidence": {
-    "category": 0.8,
-    "expiry_date": 0.9,
-    "issue_date": 0.95,
-    "issuer": 0.95,
-    "skills": 0.5,
-    "title": 0.95
+    "category": 1.0,
+    "expiry_date": 1.0,
+    "issue_date": 1.0,
+    "issuer": 0.9,
+    "skills": 0.9,
+    "title": 1.0
   },
   "credential_id": "JEXXFRF51Z9J",
   "expiry_date": null,
   "id": "0f2c9a9be143",
   "issue_date": "2026-10-15",
-  "issuer": "University of California, Irvine",
+  "issuer": "Coursera",
   "issues": [],
   "kind": "specialization",
   "language": "en",
-  "original": null,
+  "original": "originals/0f2c9a9be143.pdf",
   "parents": [],
   "skills": [
-    "TOEFL",
-    "Inglés académico"
+    "TOEFL Reading and Listening Sections Skills Mastery",
+    "TOEFL Speaking and Writing Sections Skills Mastery",
+    "TOEFL Test-Taking Strategies",
+    "TOEFL iBT preparation"
   ],
   "source": {
     "name": null,
@@ -30,8 +32,8 @@
     "url": "https://www.coursera.org/account/accomplishments/specialization/JEXXFRF51Z9J"
   },
   "status": "ok",
-  "summary": "Especialización de 3 cursos de University of California, Irvine en Coursera.",
-  "thumbnail": null,
+  "summary": "Ángel Mateo G. R. completó con éxito la especialización en línea TOEFL Preparation, enfocada en estrategias y práctica para el examen TOEFL iBT.",
+  "thumbnail": "thumbs/0f2c9a9be143.webp",
   "title": "TOEFL Preparation",
-  "verification_url": "https://www.coursera.org/account/accomplishments/specialization/JEXXFRF51Z9J"
+  "verification_url": "https://coursera.org/verify/specialization/JEXXFRF51Z9J"
 }
