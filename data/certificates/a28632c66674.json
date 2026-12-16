@@ -2,25 +2,27 @@
   "added_at": "2026-12-15",
   "category": "Negocios",
   "confidence": {
-    "category": 0.8,
-    "expiry_date": 0.9,
-    "issue_date": 0.95,
-    "issuer": 0.95,
-    "skills": 0.5,
-    "title": 0.95
+    "category": 1.0,
+    "expiry_date": 1.0,
+    "issue_date": 1.0,
+    "issuer": 1.0,
+    "skills": 0.9,
+    "title": 1.0
   },
   "credential_id": "V2475W7IJCMI",
   "expiry_date": null,
   "id": "a28632c66674",
   "issue_date": "2026-03-12",
-  "issuer": "Wharton (Univ. of Pennsylvania)",
+  "issuer": "University of Pennsylvania",
   "issues": [],
   "kind": "course",
   "language": "en",
-  "original": null,
+  "original": "originals/a28632c66674.pdf",
   "parents": [],
   "skills": [
-    "Capital humano"
+    "Social Capital",
+    "Human Capital",
+    "Management"
   ],
   "source": {
     "name": null,
@@ -29,8 +31,8 @@
     "url": "https://www.coursera.org/account/accomplishments/verify/V2475W7IJCMI"
   },
   "status": "ok",
-  "summary": "Curso de Wharton (Univ. of Pennsylvania) en Coursera.",
-  "thumbnail": null,
+  "summary": "Certificado de la Universidad de Pennsylvania a través de Coursera por completar el curso en línea Managing Social and Human Capital.",
+  "thumbnail": "thumbs/a28632c66674.webp",
   "title": "Managing Social and Human Capital",
-  "verification_url": "https://www.coursera.org/account/accomplishments/verify/V2475W7IJCMI"
+  "verification_url": "https://coursera.org/verify/V2475W7IJCMI"
 }

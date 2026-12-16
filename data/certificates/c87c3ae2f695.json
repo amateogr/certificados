@@ -2,26 +2,26 @@
   "added_at": "2026-12-15",
   "category": "Ingeniería de software",
   "confidence": {
-    "category": 0.8,
-    "expiry_date": 0.9,
-    "issue_date": 0.95,
-    "issuer": 0.95,
-    "skills": 0.5,
-    "title": 0.95
+    "category": 1.0,
+    "expiry_date": 1.0,
+    "issue_date": 1.0,
+    "issuer": 1.0,
+    "skills": 0.9,
+    "title": 1.0
   },
   "credential_id": "OMPO0CBKQEDZ",
   "expiry_date": null,
   "id": "c87c3ae2f695",
   "issue_date": "2026-07-01",
-  "issuer": "UC Santa Cruz",
+  "issuer": "Coursera",
   "issues": [],
   "kind": "course",
   "language": "en",
-  "original": null,
+  "original": "originals/c87c3ae2f695.pdf",
   "parents": [],
   "skills": [
-    "C",
-    "Programación estructurada"
+    "C programming",
+    "Programming Fundamentals"
   ],
   "source": {
     "name": null,
@@ -30,8 +30,8 @@
     "url": "https://www.coursera.org/account/accomplishments/verify/OMPO0CBKQEDZ"
   },
   "status": "ok",
-  "summary": "Curso de UC Santa Cruz en Coursera.",
-  "thumbnail": null,
+  "summary": "Certificado de finalización del curso en línea 'C for Everyone, Part 1: Programming Fundamentals' emitido a través de Coursera y ofrecido por la University of California, Santa Cruz.",
+  "thumbnail": "thumbs/c87c3ae2f695.webp",
   "title": "C for Everyone, Part 1: Programming Fundamentals",
-  "verification_url": "https://www.coursera.org/account/accomplishments/verify/OMPO0CBKQEDZ"
+  "verification_url": "https://coursera.org/verify/OMPO0CBKQEDZ"
 }

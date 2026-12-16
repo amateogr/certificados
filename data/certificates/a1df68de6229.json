@@ -1,28 +1,28 @@
 {
   "added_at": "2026-12-15",
-  "category": "Finanzas y economía",
+  "category": "Negocios",
   "confidence": {
     "category": 0.8,
-    "expiry_date": 0.9,
-    "issue_date": 0.95,
-    "issuer": 0.95,
-    "skills": 0.5,
-    "title": 0.95
+    "expiry_date": 1.0,
+    "issue_date": 1.0,
+    "issuer": 1.0,
+    "skills": 1.0,
+    "title": 1.0
   },
   "credential_id": "M7BFPQRIACCO",
   "expiry_date": null,
   "id": "a1df68de6229",
   "issue_date": "2026-07-10",
-  "issuer": "Stanford University / UBC",
+  "issuer": "Stanford University and The University of British Columbia",
   "issues": [],
   "kind": "course",
   "language": "en",
-  "original": null,
+  "original": "originals/a1df68de6229.pdf",
   "parents": [
     "4e776d268df8"
   ],
   "skills": [
-    "Teoría de juegos"
+    "Game Theory"
   ],
   "source": {
     "name": null,
@@ -31,8 +31,8 @@
     "url": "https://www.coursera.org/account/accomplishments/verify/M7BFPQRIACCO"
   },
   "status": "ok",
-  "summary": "Curso de Stanford University / UBC en Coursera.",
-  "thumbnail": null,
+  "summary": "Certificado del curso en línea 'Game Theory' ofrecido a través de Coursera y autorizado por Stanford University y The University of British Columbia.",
+  "thumbnail": "thumbs/a1df68de6229.webp",
   "title": "Game Theory",
-  "verification_url": "https://www.coursera.org/account/accomplishments/verify/M7BFPQRIACCO"
+  "verification_url": "https://coursera.org/verify/M7BFPQRIACCO"
 }

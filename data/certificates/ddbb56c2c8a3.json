@@ -2,12 +2,12 @@
   "added_at": "2026-12-15",
   "category": "Matemáticas y estadística",
   "confidence": {
-    "category": 0.8,
-    "expiry_date": 0.9,
-    "issue_date": 0.95,
-    "issuer": 0.95,
-    "skills": 0.5,
-    "title": 0.95
+    "category": 0.9,
+    "expiry_date": 1.0,
+    "issue_date": 1.0,
+    "issuer": 1.0,
+    "skills": 0.9,
+    "title": 1.0
   },
   "credential_id": "RXFSNB7GXO1U",
   "expiry_date": null,
@@ -17,10 +17,14 @@
   "issues": [],
   "kind": "course",
   "language": "en",
-  "original": null,
+  "original": "originals/ddbb56c2c8a3.pdf",
   "parents": [],
   "skills": [
-    "Cálculo"
+    "Calculus",
+    "Data",
+    "Modeling",
+    "Limits",
+    "Derivatives"
   ],
   "source": {
     "name": null,
@@ -29,8 +33,8 @@
     "url": "https://www.coursera.org/account/accomplishments/verify/RXFSNB7GXO1U"
   },
   "status": "ok",
-  "summary": "Curso de Johns Hopkins University en Coursera.",
-  "thumbnail": null,
+  "summary": "Certificado del curso en línea Calculus through Data & Modeling: Limits & Derivatives, autorizado por Johns Hopkins University y ofrecido a través de Coursera.",
+  "thumbnail": "thumbs/ddbb56c2c8a3.webp",
   "title": "Calculus through Data & Modeling: Limits & Derivatives",
-  "verification_url": "https://www.coursera.org/account/accomplishments/verify/RXFSNB7GXO1U"
+  "verification_url": "https://coursera.org/verify/RXFSNB7GXO1U"
 }

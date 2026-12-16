@@ -2,12 +2,12 @@
   "added_at": "2026-12-15",
   "category": "Ingeniería de software",
   "confidence": {
-    "category": 0.8,
-    "expiry_date": 0.9,
-    "issue_date": 0.95,
-    "issuer": 0.95,
-    "skills": 0.5,
-    "title": 0.95
+    "category": 0.9,
+    "expiry_date": 1.0,
+    "issue_date": 1.0,
+    "issuer": 1.0,
+    "skills": 1.0,
+    "title": 1.0
   },
   "credential_id": "KVXO0OE5D249",
   "expiry_date": null,
@@ -17,13 +17,14 @@
   "issues": [],
   "kind": "course",
   "language": "en",
-  "original": null,
+  "original": "originals/61eb74eee25b.pdf",
   "parents": [
     "89a866db65bd"
   ],
   "skills": [
-    "Algoritmos",
-    "Estructuras de datos"
+    "Graph Search",
+    "Shortest Paths",
+    "Data Structures"
   ],
   "source": {
     "name": null,
@@ -32,8 +33,8 @@
     "url": "https://www.coursera.org/account/accomplishments/verify/KVXO0OE5D249"
   },
   "status": "ok",
-  "summary": "Curso de Stanford University en Coursera.",
-  "thumbnail": null,
+  "summary": "Ángel Mateo G. R. completó el curso en línea \"Graph Search, Shortest Paths, and Data Structures\" autorizado por la Universidad de Stanford a través de Coursera.",
+  "thumbnail": "thumbs/61eb74eee25b.webp",
   "title": "Graph Search, Shortest Paths, and Data Structures",
-  "verification_url": "https://www.coursera.org/account/accomplishments/verify/KVXO0OE5D249"
+  "verification_url": "https://coursera.org/verify/KVXO0OE5D249"
 }

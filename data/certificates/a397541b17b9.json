@@ -2,12 +2,12 @@
   "added_at": "2026-12-15",
   "category": "Negocios",
   "confidence": {
-    "category": 0.8,
-    "expiry_date": 0.9,
-    "issue_date": 0.95,
-    "issuer": 0.95,
-    "skills": 0.5,
-    "title": 0.95
+    "category": 0.9,
+    "expiry_date": 1.0,
+    "issue_date": 1.0,
+    "issuer": 1.0,
+    "skills": 0.9,
+    "title": 1.0
   },
   "credential_id": "LZQCJ8X6VX96",
   "expiry_date": null,
@@ -17,12 +17,13 @@
   "issues": [],
   "kind": "course",
   "language": "en",
-  "original": null,
+  "original": "originals/a397541b17b9.pdf",
   "parents": [
     "ff12df909d4b"
   ],
   "skills": [
-    "Gestión de proyectos"
+    "Project Initiation",
+    "Project Management"
   ],
   "source": {
     "name": null,
@@ -31,8 +32,8 @@
     "url": "https://www.coursera.org/account/accomplishments/verify/LZQCJ8X6VX96"
   },
   "status": "ok",
-  "summary": "Curso de Google en Coursera.",
-  "thumbnail": null,
+  "summary": "Ángel Mateo G. R. completó el curso en línea \"Project Initiation: Starting a Successful Project\" autorizado por Google y ofrecido a través de Coursera.",
+  "thumbnail": "thumbs/a397541b17b9.webp",
   "title": "Project Initiation: Starting a Successful Project",
-  "verification_url": "https://www.coursera.org/account/accomplishments/verify/LZQCJ8X6VX96"
+  "verification_url": "https://coursera.org/verify/LZQCJ8X6VX96"
 }

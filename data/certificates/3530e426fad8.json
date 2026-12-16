@@ -2,12 +2,12 @@
   "added_at": "2026-12-15",
   "category": "Negocios",
   "confidence": {
-    "category": 0.8,
-    "expiry_date": 0.9,
-    "issue_date": 0.95,
-    "issuer": 0.95,
-    "skills": 0.5,
-    "title": 0.95
+    "category": 0.9,
+    "expiry_date": 1.0,
+    "issue_date": 1.0,
+    "issuer": 1.0,
+    "skills": 1.0,
+    "title": 1.0
   },
   "credential_id": "JT9W9BAWDYT3",
   "expiry_date": null,
@@ -17,12 +17,12 @@
   "issues": [],
   "kind": "course",
   "language": "en",
-  "original": null,
+  "original": "originals/3530e426fad8.pdf",
   "parents": [
     "ff12df909d4b"
   ],
   "skills": [
-    "Gestión de proyectos"
+    "Project Management"
   ],
   "source": {
     "name": null,
@@ -31,8 +31,8 @@
     "url": "https://www.coursera.org/account/accomplishments/verify/JT9W9BAWDYT3"
   },
   "status": "ok",
-  "summary": "Curso de Google en Coursera.",
-  "thumbnail": null,
+  "summary": "Certificado del curso en línea \"Capstone: Applying Project Management in the Real World\", ofrecido por Google a través de Coursera y completado por Ángel Mateo G. R.",
+  "thumbnail": "thumbs/3530e426fad8.webp",
   "title": "Capstone: Applying Project Management in the Real World",
-  "verification_url": "https://www.coursera.org/account/accomplishments/verify/JT9W9BAWDYT3"
+  "verification_url": "https://coursera.org/verify/JT9W9BAWDYT3"
 }

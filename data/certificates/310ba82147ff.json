@@ -2,28 +2,28 @@
   "added_at": "2026-12-15",
   "category": "Matemáticas y estadística",
   "confidence": {
-    "category": 0.8,
-    "expiry_date": 0.9,
-    "issue_date": 0.95,
-    "issuer": 0.95,
-    "skills": 0.5,
-    "title": 0.95
+    "category": 0.9,
+    "expiry_date": 1.0,
+    "issue_date": 1.0,
+    "issuer": 1.0,
+    "skills": 0.9,
+    "title": 1.0
   },
   "credential_id": "SXKBSPQQM0N8",
   "expiry_date": null,
   "id": "310ba82147ff",
   "issue_date": "2026-06-21",
-  "issuer": "UC San Diego",
+  "issuer": "University of California San Diego",
   "issues": [],
   "kind": "course",
   "language": "en",
-  "original": null,
+  "original": "originals/310ba82147ff.pdf",
   "parents": [
     "623e1829848a"
   ],
   "skills": [
-    "Matemática discreta",
-    "Razonamiento matemático"
+    "Mathematical Thinking",
+    "Computer Science"
   ],
   "source": {
     "name": null,
@@ -32,8 +32,8 @@
     "url": "https://www.coursera.org/account/accomplishments/verify/SXKBSPQQM0N8"
   },
   "status": "ok",
-  "summary": "Curso de UC San Diego en Coursera.",
-  "thumbnail": null,
+  "summary": "Certificado de la Universidad de California San Diego en Mathematical Thinking in Computer Science a través de Coursera para Ángel Mateo G. R.",
+  "thumbnail": "thumbs/310ba82147ff.webp",
   "title": "Mathematical Thinking in Computer Science",
-  "verification_url": "https://www.coursera.org/account/accomplishments/verify/SXKBSPQQM0N8"
+  "verification_url": "https://coursera.org/verify/SXKBSPQQM0N8"
 }

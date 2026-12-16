@@ -2,12 +2,12 @@
   "added_at": "2026-12-15",
   "category": "Ciencia de datos e IA",
   "confidence": {
-    "category": 0.8,
-    "expiry_date": 0.9,
-    "issue_date": 0.95,
-    "issuer": 0.95,
-    "skills": 0.5,
-    "title": 0.95
+    "category": 0.9,
+    "expiry_date": 1.0,
+    "issue_date": 1.0,
+    "issuer": 1.0,
+    "skills": 0.8,
+    "title": 1.0
   },
   "credential_id": "RHTK609K43GK",
   "expiry_date": null,
@@ -17,13 +17,13 @@
   "issues": [],
   "kind": "course",
   "language": "en",
-  "original": null,
+  "original": "originals/6cd226f09f88.pdf",
   "parents": [
     "4f2cad54d747"
   ],
   "skills": [
-    "IA responsable",
-    "Inteligencia artificial"
+    "AI",
+    "Responsible AI"
   ],
   "source": {
     "name": null,
@@ -32,8 +32,8 @@
     "url": "https://www.coursera.org/account/accomplishments/verify/RHTK609K43GK"
   },
   "status": "ok",
-  "summary": "Curso de Google en Coursera.",
-  "thumbnail": null,
+  "summary": "Certificado de la realización del curso en línea \"Use AI Responsibly\", autorizado por Google y ofrecido a través de Coursera.",
+  "thumbnail": "thumbs/6cd226f09f88.webp",
   "title": "Use AI Responsibly",
-  "verification_url": "https://www.coursera.org/account/accomplishments/verify/RHTK609K43GK"
+  "verification_url": "https://coursera.org/verify/RHTK609K43GK"
 }

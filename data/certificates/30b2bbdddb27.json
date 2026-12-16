@@ -1,28 +1,29 @@
 {
   "added_at": "2026-12-15",
-  "category": "Finanzas y economía",
+  "category": "Negocios",
   "confidence": {
     "category": 0.8,
-    "expiry_date": 0.9,
-    "issue_date": 0.95,
-    "issuer": 0.95,
-    "skills": 0.5,
-    "title": 0.95
+    "expiry_date": 1.0,
+    "issue_date": 1.0,
+    "issuer": 0.9,
+    "skills": 0.9,
+    "title": 1.0
   },
   "credential_id": "QLMMG1J02ZUA",
   "expiry_date": null,
   "id": "30b2bbdddb27",
   "issue_date": "2026-07-12",
-  "issuer": "Stanford University / UBC",
+  "issuer": "Coursera",
   "issues": [],
   "kind": "course",
   "language": "en",
-  "original": null,
+  "original": "originals/30b2bbdddb27.pdf",
   "parents": [
     "4e776d268df8"
   ],
   "skills": [
-    "Teoría de juegos"
+    "Game Theory",
+    "Advanced Applications"
   ],
   "source": {
     "name": null,
@@ -31,8 +32,8 @@
     "url": "https://www.coursera.org/account/accomplishments/verify/QLMMG1J02ZUA"
   },
   "status": "ok",
-  "summary": "Curso de Stanford University / UBC en Coursera.",
-  "thumbnail": null,
+  "summary": "Certificado de completado del curso en línea 'Game Theory II: Advanced Applications', autorizado por Stanford University y The University of British Columbia a través de Coursera.",
+  "thumbnail": "thumbs/30b2bbdddb27.webp",
   "title": "Game Theory II: Advanced Applications",
-  "verification_url": "https://www.coursera.org/account/accomplishments/verify/QLMMG1J02ZUA"
+  "verification_url": "https://coursera.org/verify/QLMMG1J02ZUA"
 }

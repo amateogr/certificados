@@ -2,12 +2,12 @@
   "added_at": "2026-12-15",
   "category": "Finanzas y economía",
   "confidence": {
-    "category": 0.8,
-    "expiry_date": 0.9,
-    "issue_date": 0.95,
-    "issuer": 0.95,
-    "skills": 0.5,
-    "title": 0.95
+    "category": 1.0,
+    "expiry_date": 1.0,
+    "issue_date": 1.0,
+    "issuer": 1.0,
+    "skills": 0.9,
+    "title": 1.0
   },
   "credential_id": "UN2ABW76SSJL",
   "expiry_date": null,
@@ -17,10 +17,10 @@
   "issues": [],
   "kind": "course",
   "language": "en",
-  "original": null,
+  "original": "originals/59bbb89f2ec9.pdf",
   "parents": [],
   "skills": [
-    "Economía narrativa"
+    "Narrative Economics"
   ],
   "source": {
     "name": null,
@@ -29,8 +29,8 @@
     "url": "https://www.coursera.org/account/accomplishments/verify/UN2ABW76SSJL"
   },
   "status": "ok",
-  "summary": "Curso de Yale University en Coursera.",
-  "thumbnail": null,
+  "summary": "Certificado del curso en línea \"Narrative Economics\" impartido por la Universidad de Yale a través de Coursera y completado por Ángel Mateo G. R.",
+  "thumbnail": "thumbs/59bbb89f2ec9.webp",
   "title": "Narrative Economics",
-  "verification_url": "https://www.coursera.org/account/accomplishments/verify/UN2ABW76SSJL"
+  "verification_url": "https://coursera.org/verify/UN2ABW76SSJL"
 }

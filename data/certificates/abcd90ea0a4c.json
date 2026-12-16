@@ -2,12 +2,12 @@
   "added_at": "2026-12-15",
   "category": "Matemáticas y estadística",
   "confidence": {
-    "category": 0.8,
-    "expiry_date": 0.9,
-    "issue_date": 0.95,
-    "issuer": 0.95,
-    "skills": 0.5,
-    "title": 0.95
+    "category": 1.0,
+    "expiry_date": 1.0,
+    "issue_date": 1.0,
+    "issuer": 1.0,
+    "skills": 1.0,
+    "title": 1.0
   },
   "credential_id": "S79PJN32HTK2",
   "expiry_date": null,
@@ -17,10 +17,13 @@
   "issues": [],
   "kind": "course",
   "language": "en",
-  "original": null,
+  "original": "originals/abcd90ea0a4c.pdf",
   "parents": [],
   "skills": [
-    "Cálculo"
+    "Calculus",
+    "Data",
+    "Modeling",
+    "Precalculus"
   ],
   "source": {
     "name": null,
@@ -29,8 +32,8 @@
     "url": "https://www.coursera.org/account/accomplishments/verify/S79PJN32HTK2"
   },
   "status": "ok",
-  "summary": "Curso de Johns Hopkins University en Coursera.",
-  "thumbnail": null,
+  "summary": "Certificado del curso en línea 'Calculus through Data & Modeling: Precalculus Review' emitido por Johns Hopkins University a través de Coursera.",
+  "thumbnail": "thumbs/abcd90ea0a4c.webp",
   "title": "Calculus through Data & Modeling: Precalculus Review",
-  "verification_url": "https://www.coursera.org/account/accomplishments/verify/S79PJN32HTK2"
+  "verification_url": "https://coursera.org/verify/S79PJN32HTK2"
 }

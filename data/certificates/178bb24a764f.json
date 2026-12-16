@@ -2,12 +2,12 @@
   "added_at": "2026-12-15",
   "category": "Negocios",
   "confidence": {
-    "category": 0.8,
-    "expiry_date": 0.9,
-    "issue_date": 0.95,
-    "issuer": 0.95,
-    "skills": 0.5,
-    "title": 0.95
+    "category": 1.0,
+    "expiry_date": 1.0,
+    "issue_date": 0.9,
+    "issuer": 1.0,
+    "skills": 0.9,
+    "title": 1.0
   },
   "credential_id": "RYB7PYOC97FX",
   "expiry_date": null,
@@ -17,10 +17,12 @@
   "issues": [],
   "kind": "course",
   "language": "en",
-  "original": null,
+  "original": "originals/178bb24a764f.pdf",
   "parents": [],
   "skills": [
-    "Negociación"
+    "Negotiation",
+    "Strategic Playbook",
+    "Persuasion"
   ],
   "source": {
     "name": null,
@@ -29,8 +31,8 @@
     "url": "https://www.coursera.org/account/accomplishments/verify/RYB7PYOC97FX"
   },
   "status": "ok",
-  "summary": "Curso de Yale University en Coursera.",
-  "thumbnail": null,
+  "summary": "Certificado de la Universidad de Yale a través de Coursera por completar el curso Introduction to Negotiation: A Strategic Playbook for Becoming a Principled and Persuasive Negotiator.",
+  "thumbnail": "thumbs/178bb24a764f.webp",
   "title": "Introduction to Negotiation: A Strategic Playbook for Becoming a Principled and Persuasive Negotiator",
-  "verification_url": "https://www.coursera.org/account/accomplishments/verify/RYB7PYOC97FX"
+  "verification_url": "https://coursera.org/verify/RYB7PYOC97FX"
 }

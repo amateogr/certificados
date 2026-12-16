@@ -2,28 +2,28 @@
   "added_at": "2026-12-15",
   "category": "Matemáticas y estadística",
   "confidence": {
-    "category": 0.8,
-    "expiry_date": 0.9,
-    "issue_date": 0.95,
-    "issuer": 0.95,
-    "skills": 0.5,
-    "title": 0.95
+    "category": 1.0,
+    "expiry_date": 1.0,
+    "issue_date": 1.0,
+    "issuer": 1.0,
+    "skills": 1.0,
+    "title": 1.0
   },
   "credential_id": "IO2J2JDBBS4M",
   "expiry_date": null,
   "id": "e633085c9133",
   "issue_date": "2026-06-23",
-  "issuer": "UC San Diego",
+  "issuer": "University of California San Diego",
   "issues": [],
   "kind": "course",
   "language": "en",
-  "original": null,
+  "original": "originals/e633085c9133.pdf",
   "parents": [
     "623e1829848a"
   ],
   "skills": [
-    "Combinatoria",
-    "Probabilidad"
+    "Combinatorics",
+    "Probability"
   ],
   "source": {
     "name": null,
@@ -32,8 +32,8 @@
     "url": "https://www.coursera.org/account/accomplishments/verify/IO2J2JDBBS4M"
   },
   "status": "ok",
-  "summary": "Curso de UC San Diego en Coursera.",
-  "thumbnail": null,
+  "summary": "Certificado de la Universidad de California San Diego a través de Coursera por completar el curso en línea Combinatorics and Probability.",
+  "thumbnail": "thumbs/e633085c9133.webp",
   "title": "Combinatorics and Probability",
-  "verification_url": "https://www.coursera.org/account/accomplishments/verify/IO2J2JDBBS4M"
+  "verification_url": "https://coursera.org/verify/IO2J2JDBBS4M"
 }

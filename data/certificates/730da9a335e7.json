@@ -2,12 +2,12 @@
   "added_at": "2026-12-15",
   "category": "Matemáticas y estadística",
   "confidence": {
-    "category": 0.8,
-    "expiry_date": 0.9,
-    "issue_date": 0.95,
-    "issuer": 0.95,
-    "skills": 0.5,
-    "title": 0.95
+    "category": 1.0,
+    "expiry_date": 1.0,
+    "issue_date": 1.0,
+    "issuer": 1.0,
+    "skills": 1.0,
+    "title": 1.0
   },
   "credential_id": "N9GSNDMHYYE0",
   "expiry_date": null,
@@ -17,12 +17,14 @@
   "issues": [],
   "kind": "course",
   "language": "en",
-  "original": null,
+  "original": "originals/730da9a335e7.pdf",
   "parents": [
     "b324bc1cf5a0"
   ],
   "skills": [
-    "Álgebra"
+    "Algebra",
+    "Polynomials",
+    "Roots"
   ],
   "source": {
     "name": null,
@@ -31,8 +33,8 @@
     "url": "https://www.coursera.org/account/accomplishments/verify/N9GSNDMHYYE0"
   },
   "status": "ok",
-  "summary": "Curso de Johns Hopkins University en Coursera.",
-  "thumbnail": null,
-  "title": "Algebra: Polynomials and Roots",
-  "verification_url": "https://www.coursera.org/account/accomplishments/verify/N9GSNDMHYYE0"
+  "summary": "Certificado de finalización del curso en línea \"Algebra: Elementary to Advanced - Polynomials and Roots\", ofrecido por Johns Hopkins University a través de Coursera.",
+  "thumbnail": "thumbs/730da9a335e7.webp",
+  "title": "Algebra: Elementary to Advanced - Polynomials and Roots",
+  "verification_url": "https://coursera.org/verify/N9GSNDMHYYE0"
 }
