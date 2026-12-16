@@ -1,13 +1,13 @@
 {
   "added_at": "2026-12-15",
-  "category": "Humanidades y derecho",
+  "category": "Negocios",
   "confidence": {
     "category": 0.8,
-    "expiry_date": 0.9,
-    "issue_date": 0.95,
-    "issuer": 0.95,
-    "skills": 0.5,
-    "title": 0.95
+    "expiry_date": 1.0,
+    "issue_date": 1.0,
+    "issuer": 1.0,
+    "skills": 0.9,
+    "title": 1.0
   },
   "credential_id": "UIRUT6G04RGZ",
   "expiry_date": null,
@@ -17,12 +17,12 @@
   "issues": [],
   "kind": "course",
   "language": "en",
-  "original": null,
+  "original": "originals/e9ca22956fee.pdf",
   "parents": [
     "6fb2ed859024"
   ],
   "skills": [
-    "Pensamiento crítico"
+    "Critical Thinking"
   ],
   "source": {
     "name": null,
@@ -31,8 +31,8 @@
     "url": "https://www.coursera.org/account/accomplishments/verify/UIRUT6G04RGZ"
   },
   "status": "ok",
-  "summary": "Curso de Arizona State University en Coursera.",
-  "thumbnail": null,
+  "summary": "Ángel Mateo G. R. completó exitosamente el curso en línea autorizado por Arizona State University a través de Coursera.",
+  "thumbnail": "thumbs/e9ca22956fee.webp",
   "title": "Foundations in Critical Thinking",
-  "verification_url": "https://www.coursera.org/account/accomplishments/verify/UIRUT6G04RGZ"
+  "verification_url": "https://coursera.org/verify/UIRUT6G04RGZ"
 }

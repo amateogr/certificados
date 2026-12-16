@@ -2,12 +2,12 @@
   "added_at": "2026-12-15",
   "category": "Ingeniería de software",
   "confidence": {
-    "category": 0.8,
-    "expiry_date": 0.9,
-    "issue_date": 0.95,
-    "issuer": 0.95,
-    "skills": 0.5,
-    "title": 0.95
+    "category": 0.9,
+    "expiry_date": 1.0,
+    "issue_date": 0.9,
+    "issuer": 1.0,
+    "skills": 0.9,
+    "title": 1.0
   },
   "credential_id": "ARY49MIXUUV0",
   "expiry_date": null,
@@ -17,13 +17,13 @@
   "issues": [],
   "kind": "course",
   "language": "en",
-  "original": null,
+  "original": "originals/450cfcaf163f.pdf",
   "parents": [
     "f35c5c4b0940"
   ],
   "skills": [
-    "Java",
-    "Ingeniería de software"
+    "Java Programming",
+    "Software Design"
   ],
   "source": {
     "name": null,
@@ -32,8 +32,8 @@
     "url": "https://www.coursera.org/account/accomplishments/verify/ARY49MIXUUV0"
   },
   "status": "ok",
-  "summary": "Curso de Duke University en Coursera.",
-  "thumbnail": null,
+  "summary": "Certificado de finalización del curso en línea \"Java Programming: Principles of Software Design\", autorizado por Duke University y ofrecido a través de Coursera.",
+  "thumbnail": "thumbs/450cfcaf163f.webp",
   "title": "Java Programming: Principles of Software Design",
-  "verification_url": "https://www.coursera.org/account/accomplishments/verify/ARY49MIXUUV0"
+  "verification_url": "https://coursera.org/verify/ARY49MIXUUV0"
 }

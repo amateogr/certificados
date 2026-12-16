@@ -3,11 +3,11 @@
   "category": "Humanidades y derecho",
   "confidence": {
     "category": 0.8,
-    "expiry_date": 0.9,
-    "issue_date": 0.95,
-    "issuer": 0.95,
-    "skills": 0.5,
-    "title": 0.95
+    "expiry_date": 1.0,
+    "issue_date": 1.0,
+    "issuer": 1.0,
+    "skills": 0.9,
+    "title": 1.0
   },
   "credential_id": "8XQMSY8NQUHO",
   "expiry_date": null,
@@ -17,10 +17,10 @@
   "issues": [],
   "kind": "course",
   "language": "en",
-  "original": null,
+  "original": "originals/2cb4c195fa36.pdf",
   "parents": [],
   "skills": [
-    "Psicología"
+    "Psychology"
   ],
   "source": {
     "name": null,
@@ -29,8 +29,8 @@
     "url": "https://www.coursera.org/account/accomplishments/verify/8XQMSY8NQUHO"
   },
   "status": "ok",
-  "summary": "Curso de Yale University en Coursera.",
-  "thumbnail": null,
+  "summary": "Certificado de finalización del curso en línea \"Introduction to Psychology\", autorizado por Yale University y ofrecido a través de Coursera.",
+  "thumbnail": "thumbs/2cb4c195fa36.webp",
   "title": "Introduction to Psychology",
-  "verification_url": "https://www.coursera.org/account/accomplishments/verify/8XQMSY8NQUHO"
+  "verification_url": "https://coursera.org/verify/8XQMSY8NQUHO"
 }

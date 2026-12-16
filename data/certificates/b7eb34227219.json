@@ -2,25 +2,25 @@
   "added_at": "2026-12-15",
   "category": "Negocios",
   "confidence": {
-    "category": 0.8,
-    "expiry_date": 0.9,
-    "issue_date": 0.95,
-    "issuer": 0.95,
-    "skills": 0.5,
-    "title": 0.95
+    "category": 1.0,
+    "expiry_date": 1.0,
+    "issue_date": 1.0,
+    "issuer": 1.0,
+    "skills": 0.8,
+    "title": 1.0
   },
   "credential_id": "V7JT1FCJC6XV",
   "expiry_date": null,
   "id": "b7eb34227219",
   "issue_date": "2026-08-15",
-  "issuer": "Wharton (Univ. of Pennsylvania)",
+  "issuer": "University of Pennsylvania",
   "issues": [],
   "kind": "course",
   "language": "en",
-  "original": null,
+  "original": "originals/b7eb34227219.pdf",
   "parents": [],
   "skills": [
-    "Gestión de operaciones"
+    "Operations Management"
   ],
   "source": {
     "name": null,
@@ -29,8 +29,8 @@
     "url": "https://www.coursera.org/account/accomplishments/verify/V7JT1FCJC6XV"
   },
   "status": "ok",
-  "summary": "Curso de Wharton (Univ. of Pennsylvania) en Coursera.",
-  "thumbnail": null,
+  "summary": "Certificado del curso en línea Introduction to Operations Management, ofrecido por University of Pennsylvania a través de Coursera y completado por Ángel Mateo G. R.",
+  "thumbnail": "thumbs/b7eb34227219.webp",
   "title": "Introduction to Operations Management",
-  "verification_url": "https://www.coursera.org/account/accomplishments/verify/V7JT1FCJC6XV"
+  "verification_url": "https://coursera.org/verify/V7JT1FCJC6XV"
 }

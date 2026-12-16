@@ -2,12 +2,12 @@
   "added_at": "2026-12-15",
   "category": "Ciencias",
   "confidence": {
-    "category": 0.8,
-    "expiry_date": 0.9,
-    "issue_date": 0.95,
-    "issuer": 0.95,
-    "skills": 0.5,
-    "title": 0.95
+    "category": 0.9,
+    "expiry_date": 1.0,
+    "issue_date": 1.0,
+    "issuer": 1.0,
+    "skills": 0.9,
+    "title": 1.0
   },
   "credential_id": "W6R2ZA5IY3PK",
   "expiry_date": null,
@@ -17,10 +17,13 @@
   "issues": [],
   "kind": "course",
   "language": "en",
-  "original": null,
+  "original": "originals/a42e8ff6eb1f.pdf",
   "parents": [],
   "skills": [
-    "Termodinámica"
+    "Thermodynamics",
+    "Macroscopic Thermodynamics",
+    "Microscopic Thermodynamics",
+    "Mechanical Engineering"
   ],
   "source": {
     "name": null,
@@ -29,8 +32,8 @@
     "url": "https://www.coursera.org/account/accomplishments/verify/W6R2ZA5IY3PK"
   },
   "status": "ok",
-  "summary": "Curso de University of Colorado Boulder en Coursera.",
-  "thumbnail": null,
+  "summary": "Certificado de aprobación del curso en línea 'Fundamentals of Macroscopic and Microscopic Thermodynamics' ofrecido por University of Colorado Boulder a través de Coursera.",
+  "thumbnail": "thumbs/a42e8ff6eb1f.webp",
   "title": "Fundamentals of Macroscopic and Microscopic Thermodynamics",
-  "verification_url": "https://www.coursera.org/account/accomplishments/verify/W6R2ZA5IY3PK"
+  "verification_url": "https://coursera.org/verify/W6R2ZA5IY3PK"
 }

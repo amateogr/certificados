@@ -2,25 +2,25 @@
   "added_at": "2026-12-15",
   "category": "Finanzas y economía",
   "confidence": {
-    "category": 0.8,
-    "expiry_date": 0.9,
-    "issue_date": 0.95,
-    "issuer": 0.95,
-    "skills": 0.5,
-    "title": 0.95
+    "category": 1.0,
+    "expiry_date": 1.0,
+    "issue_date": 1.0,
+    "issuer": 1.0,
+    "skills": 0.9,
+    "title": 1.0
   },
   "credential_id": "MYO68W6YBQZ4",
   "expiry_date": null,
   "id": "d0e747e18a26",
   "issue_date": "2026-08-14",
-  "issuer": "Wharton (Univ. of Pennsylvania)",
+  "issuer": "University of Pennsylvania",
   "issues": [],
   "kind": "course",
   "language": "en",
-  "original": null,
+  "original": "originals/d0e747e18a26.pdf",
   "parents": [],
   "skills": [
-    "Finanzas corporativas"
+    "Corporate Finance"
   ],
   "source": {
     "name": null,
@@ -29,8 +29,8 @@
     "url": "https://www.coursera.org/account/accomplishments/verify/MYO68W6YBQZ4"
   },
   "status": "ok",
-  "summary": "Curso de Wharton (Univ. of Pennsylvania) en Coursera.",
-  "thumbnail": null,
+  "summary": "Certificado del curso en línea 'Introduction to Corporate Finance' ofrecido por la Universidad de Pensilvania a través de Coursera.",
+  "thumbnail": "thumbs/d0e747e18a26.webp",
   "title": "Introduction to Corporate Finance",
-  "verification_url": "https://www.coursera.org/account/accomplishments/verify/MYO68W6YBQZ4"
+  "verification_url": "https://coursera.org/verify/MYO68W6YBQZ4"
 }

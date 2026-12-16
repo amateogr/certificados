@@ -2,12 +2,12 @@
   "added_at": "2026-12-15",
   "category": "Idiomas",
   "confidence": {
-    "category": 0.8,
-    "expiry_date": 0.9,
-    "issue_date": 0.95,
-    "issuer": 0.95,
-    "skills": 0.5,
-    "title": 0.95
+    "category": 1.0,
+    "expiry_date": 1.0,
+    "issue_date": 1.0,
+    "issuer": 1.0,
+    "skills": 0.9,
+    "title": 1.0
   },
   "credential_id": "O15F91DCXCZL",
   "expiry_date": null,
@@ -17,11 +17,21 @@
   "issues": [],
   "kind": "specialization",
   "language": "en",
-  "original": null,
+  "original": "originals/6fb2ed859024.pdf",
   "parents": [],
   "skills": [
-    "Inglés académico",
-    "Pensamiento crítico"
+    "Critical Thinking",
+    "Problem-Solving",
+    "Predictions",
+    "English skills",
+    "Vocabulary",
+    "Reading",
+    "Note-taking",
+    "Cause-effect reasoning",
+    "Inferences",
+    "Tone",
+    "Purpose",
+    "Clear communication"
   ],
   "source": {
     "name": null,
@@ -30,8 +40,8 @@
     "url": "https://www.coursera.org/account/accomplishments/specialization/O15F91DCXCZL"
   },
   "status": "ok",
-  "summary": "Especialización de 3 cursos de Arizona State University en Coursera.",
-  "thumbnail": null,
+  "summary": "Certificado de finalización de la especialización en línea 'Learn English Now: Academic and Professional Thinking' emitido por Arizona State University a través de Coursera.",
+  "thumbnail": "thumbs/6fb2ed859024.webp",
   "title": "Learn English Now: Academic and Professional Thinking",
-  "verification_url": "https://www.coursera.org/account/accomplishments/specialization/O15F91DCXCZL"
+  "verification_url": "https://coursera.org/verify/specializat"
 }

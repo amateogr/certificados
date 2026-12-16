@@ -3,11 +3,11 @@
   "category": "Negocios",
   "confidence": {
     "category": 0.8,
-    "expiry_date": 0.9,
-    "issue_date": 0.95,
-    "issuer": 0.95,
-    "skills": 0.5,
-    "title": 0.95
+    "expiry_date": 1.0,
+    "issue_date": 1.0,
+    "issuer": 1.0,
+    "skills": 1.0,
+    "title": 1.0
   },
   "credential_id": "RF7AFBSEADPU",
   "expiry_date": null,
@@ -17,13 +17,13 @@
   "issues": [],
   "kind": "course",
   "language": "en",
-  "original": null,
+  "original": "originals/6c89be6918ce.pdf",
   "parents": [
     "6fb2ed859024"
   ],
   "skills": [
-    "Resolución de problemas",
-    "Predicción"
+    "Problem-Solving",
+    "Predictions"
   ],
   "source": {
     "name": null,
@@ -32,8 +32,8 @@
     "url": "https://www.coursera.org/account/accomplishments/verify/RF7AFBSEADPU"
   },
   "status": "ok",
-  "summary": "Curso de Arizona State University en Coursera.",
-  "thumbnail": null,
+  "summary": "Certificado de finalización del curso en línea \"Problem-Solving and Predictions\" ofrecido por Arizona State University a través de Coursera.",
+  "thumbnail": "thumbs/6c89be6918ce.webp",
   "title": "Problem-Solving and Predictions",
-  "verification_url": "https://www.coursera.org/account/accomplishments/verify/RF7AFBSEADPU"
+  "verification_url": "https://coursera.org/verify/RF7AFBSEADPU"
 }
