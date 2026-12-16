@@ -1,0 +1,37 @@
+{
+  "added_at": "2026-12-15",
+  "category": "Ciencia de datos e IA",
+  "confidence": {
+    "category": 0.8,
+    "expiry_date": 0.9,
+    "issue_date": 0.95,
+    "issuer": 0.95,
+    "skills": 0.5,
+    "title": 0.95
+  },
+  "credential_id": null,
+  "expiry_date": null,
+  "id": "941bb21b4061",
+  "issue_date": null,
+  "issuer": "Anthropic",
+  "issues": [],
+  "kind": "certificate",
+  "language": "en",
+  "original": "originals/941bb21b4061.pdf",
+  "parents": [],
+  "skills": [
+    "Claude",
+    "IA generativa"
+  ],
+  "source": {
+    "name": "Anexo-02.pdf",
+    "sha256": "941bb21b40612ce0c651303a6654e317cd36ff8fb3e0ae81fadd3338b755d829",
+    "type": "file",
+    "url": null
+  },
+  "status": "ok",
+  "summary": "Certificado del curso de Anthropic.",
+  "thumbnail": "thumbs/941bb21b4061.webp",
+  "title": "Claude 101",
+  "verification_url": null
+}

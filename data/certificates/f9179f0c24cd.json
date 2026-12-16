@@ -1,0 +1,37 @@
+{
+  "added_at": "2026-12-15",
+  "category": "Ingeniería de software",
+  "confidence": {
+    "category": 0.8,
+    "expiry_date": 0.9,
+    "issue_date": 0.95,
+    "issuer": 0.95,
+    "skills": 0.5,
+    "title": 0.95
+  },
+  "credential_id": "JPW0DIF4925L",
+  "expiry_date": null,
+  "id": "f9179f0c24cd",
+  "issue_date": "2026-11-20",
+  "issuer": "Northeastern University",
+  "issues": [],
+  "kind": "course",
+  "language": "en",
+  "original": null,
+  "parents": [],
+  "skills": [
+    "Diseño web",
+    "UX"
+  ],
+  "source": {
+    "name": null,
+    "sha256": "f9179f0c24cd6891cc22bade547d681162fd99aba10b74244f299ad71ef8a8a7",
+    "type": "url",
+    "url": "https://www.coursera.org/account/accomplishments/verify/JPW0DIF4925L"
+  },
+  "status": "ok",
+  "summary": "Curso de Northeastern University en Coursera.",
+  "thumbnail": null,
+  "title": "Web Design and User Experience Engineering: Assessment",
+  "verification_url": "https://www.coursera.org/account/accomplishments/verify/JPW0DIF4925L"
+}

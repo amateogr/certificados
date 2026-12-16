@@ -1,0 +1,39 @@
+{
+  "added_at": "2026-12-15",
+  "category": "Negocios",
+  "confidence": {
+    "category": 0.8,
+    "expiry_date": 0.9,
+    "issue_date": 0.95,
+    "issuer": 0.95,
+    "skills": 0.5,
+    "title": 0.95
+  },
+  "credential_id": "ZMBTWHZRDM1N",
+  "expiry_date": null,
+  "id": "6c27f8ddfdcf",
+  "issue_date": "2026-09-12",
+  "issuer": "University of Colorado Boulder",
+  "issues": [],
+  "kind": "course",
+  "language": "en",
+  "original": null,
+  "parents": [
+    "0222979a1409"
+  ],
+  "skills": [
+    "Negocios internacionales",
+    "Estrategia empresarial"
+  ],
+  "source": {
+    "name": null,
+    "sha256": "6c27f8ddfdcf20e692cf498a5e051a68d55d6487c996f0e0a61e5dad368116d1",
+    "type": "url",
+    "url": "https://www.coursera.org/account/accomplishments/verify/ZMBTWHZRDM1N"
+  },
+  "status": "ok",
+  "summary": "Curso de University of Colorado Boulder en Coursera.",
+  "thumbnail": null,
+  "title": "International Business Context",
+  "verification_url": "https://www.coursera.org/account/accomplishments/verify/ZMBTWHZRDM1N"
+}

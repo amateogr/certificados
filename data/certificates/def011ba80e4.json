@@ -1,0 +1,38 @@
+{
+  "added_at": "2026-12-15",
+  "category": "Ciencia de datos e IA",
+  "confidence": {
+    "category": 0.8,
+    "expiry_date": 0.9,
+    "issue_date": 0.95,
+    "issuer": 0.95,
+    "skills": 0.5,
+    "title": 0.95
+  },
+  "credential_id": "FKZYRCK1L2T7",
+  "expiry_date": null,
+  "id": "def011ba80e4",
+  "issue_date": "2026-11-20",
+  "issuer": "IBM",
+  "issues": [],
+  "kind": "course",
+  "language": "en",
+  "original": null,
+  "parents": [],
+  "skills": [
+    "Ingeniería de prompts",
+    "IA generativa",
+    "Inteligencia artificial"
+  ],
+  "source": {
+    "name": null,
+    "sha256": "def011ba80e452eda6725a4135096f6734aae40d0cfa7e8adc96f4bafd4d9aff",
+    "type": "url",
+    "url": "https://www.coursera.org/account/accomplishments/verify/FKZYRCK1L2T7"
+  },
+  "status": "ok",
+  "summary": "Curso de IBM en Coursera.",
+  "thumbnail": null,
+  "title": "Prompt Engineering for Generative AI: Build Better AI Prompts",
+  "verification_url": "https://www.coursera.org/account/accomplishments/verify/FKZYRCK1L2T7"
+}

@@ -1,0 +1,38 @@
+{
+  "added_at": "2026-12-15",
+  "category": "Ciberseguridad",
+  "confidence": {
+    "category": 0.8,
+    "expiry_date": 0.9,
+    "issue_date": 0.95,
+    "issuer": 0.95,
+    "skills": 0.5,
+    "title": 0.95
+  },
+  "credential_id": "22VW23UWZ2LN",
+  "expiry_date": null,
+  "id": "d7940b1c8393",
+  "issue_date": "2026-11-16",
+  "issuer": "IBM",
+  "issues": [],
+  "kind": "course",
+  "language": "en",
+  "original": null,
+  "parents": [],
+  "skills": [
+    "Hacking ético",
+    "Kali Linux",
+    "Linux"
+  ],
+  "source": {
+    "name": null,
+    "sha256": "d7940b1c83931f40ecda8622ece53df908facae26db4085329159b8ded326aee",
+    "type": "url",
+    "url": "https://www.coursera.org/account/accomplishments/verify/22VW23UWZ2LN"
+  },
+  "status": "ok",
+  "summary": "Curso de IBM en Coursera.",
+  "thumbnail": null,
+  "title": "Ethical Hacking with Kali Linux",
+  "verification_url": "https://www.coursera.org/account/accomplishments/verify/22VW23UWZ2LN"
+}

@@ -1,0 +1,38 @@
+{
+  "added_at": "2026-12-15",
+  "category": "Matemáticas y estadística",
+  "confidence": {
+    "category": 0.8,
+    "expiry_date": 0.9,
+    "issue_date": 0.95,
+    "issuer": 0.95,
+    "skills": 0.5,
+    "title": 0.95
+  },
+  "credential_id": "PRAQZOIICOTF",
+  "expiry_date": null,
+  "id": "4a5a2f7143e2",
+  "issue_date": "2026-06-29",
+  "issuer": "Johns Hopkins University",
+  "issues": [],
+  "kind": "course",
+  "language": "en",
+  "original": null,
+  "parents": [
+    "b324bc1cf5a0"
+  ],
+  "skills": [
+    "Álgebra"
+  ],
+  "source": {
+    "name": null,
+    "sha256": "4a5a2f7143e28d6e6ffa767c0307547da98438f8c1fc3c19d81803a5286706d9",
+    "type": "url",
+    "url": "https://www.coursera.org/account/accomplishments/verify/PRAQZOIICOTF"
+  },
+  "status": "ok",
+  "summary": "Curso de Johns Hopkins University en Coursera.",
+  "thumbnail": null,
+  "title": "Algebra: Functions & Applications",
+  "verification_url": "https://www.coursera.org/account/accomplishments/verify/PRAQZOIICOTF"
+}

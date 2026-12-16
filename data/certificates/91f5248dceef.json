@@ -1,0 +1,37 @@
+{
+  "added_at": "2026-12-15",
+  "category": "Ciencia de datos e IA",
+  "confidence": {
+    "category": 0.8,
+    "expiry_date": 0.9,
+    "issue_date": 0.95,
+    "issuer": 0.95,
+    "skills": 0.5,
+    "title": 0.95
+  },
+  "credential_id": "KDD3B0NR5895",
+  "expiry_date": null,
+  "id": "91f5248dceef",
+  "issue_date": "2026-11-20",
+  "issuer": "IBM",
+  "issues": [],
+  "kind": "course",
+  "language": "en",
+  "original": null,
+  "parents": [],
+  "skills": [
+    "IA generativa",
+    "Inteligencia artificial"
+  ],
+  "source": {
+    "name": null,
+    "sha256": "91f5248dceef7d5114d5b7e5b3d9f9d0d5189dbc95ae733a52940b8e7986ee70",
+    "type": "url",
+    "url": "https://www.coursera.org/account/accomplishments/verify/KDD3B0NR5895"
+  },
+  "status": "ok",
+  "summary": "Curso de IBM en Coursera.",
+  "thumbnail": null,
+  "title": "Generative AI Essentials: From Fundamentals to Real-World Applications",
+  "verification_url": "https://www.coursera.org/account/accomplishments/verify/KDD3B0NR5895"
+}

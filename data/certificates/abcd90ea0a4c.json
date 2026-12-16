@@ -1,0 +1,36 @@
+{
+  "added_at": "2026-12-15",
+  "category": "Matemáticas y estadística",
+  "confidence": {
+    "category": 0.8,
+    "expiry_date": 0.9,
+    "issue_date": 0.95,
+    "issuer": 0.95,
+    "skills": 0.5,
+    "title": 0.95
+  },
+  "credential_id": "S79PJN32HTK2",
+  "expiry_date": null,
+  "id": "abcd90ea0a4c",
+  "issue_date": "2026-07-09",
+  "issuer": "Johns Hopkins University",
+  "issues": [],
+  "kind": "course",
+  "language": "en",
+  "original": null,
+  "parents": [],
+  "skills": [
+    "Cálculo"
+  ],
+  "source": {
+    "name": null,
+    "sha256": "abcd90ea0a4c99f487bed2f2c01a920249758f4aeee697409888b43769f555d1",
+    "type": "url",
+    "url": "https://www.coursera.org/account/accomplishments/verify/S79PJN32HTK2"
+  },
+  "status": "ok",
+  "summary": "Curso de Johns Hopkins University en Coursera.",
+  "thumbnail": null,
+  "title": "Calculus through Data & Modeling: Precalculus Review",
+  "verification_url": "https://www.coursera.org/account/accomplishments/verify/S79PJN32HTK2"
+}

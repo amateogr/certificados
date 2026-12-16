@@ -1,0 +1,39 @@
+{
+  "added_at": "2026-12-15",
+  "category": "Negocios",
+  "confidence": {
+    "category": 0.8,
+    "expiry_date": 0.9,
+    "issue_date": 0.95,
+    "issuer": 0.95,
+    "skills": 0.5,
+    "title": 0.95
+  },
+  "credential_id": "3K6N4A9AAR8W",
+  "expiry_date": null,
+  "id": "196a507b1d91",
+  "issue_date": "2026-11-04",
+  "issuer": "Univ. of Illinois Urbana-Champaign",
+  "issues": [],
+  "kind": "course",
+  "language": "en",
+  "original": null,
+  "parents": [
+    "4a38d7cbed20"
+  ],
+  "skills": [
+    "Liderazgo",
+    "Estrategia empresarial"
+  ],
+  "source": {
+    "name": null,
+    "sha256": "196a507b1d9128e6cb20e29696da1c86017fe9533a5f2faeef0275da49a8f895",
+    "type": "url",
+    "url": "https://www.coursera.org/account/accomplishments/verify/3K6N4A9AAR8W"
+  },
+  "status": "ok",
+  "summary": "Curso de Univ. of Illinois Urbana-Champaign en Coursera.",
+  "thumbnail": null,
+  "title": "Strategic Leadership and Management Capstone",
+  "verification_url": "https://www.coursera.org/account/accomplishments/verify/3K6N4A9AAR8W"
+}

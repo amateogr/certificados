@@ -1,0 +1,36 @@
+{
+  "added_at": "2026-12-15",
+  "category": "Ingeniería de software",
+  "confidence": {
+    "category": 0.8,
+    "expiry_date": 0.9,
+    "issue_date": 0.95,
+    "issuer": 0.95,
+    "skills": 0.5,
+    "title": 0.95
+  },
+  "credential_id": "86115196ce40",
+  "expiry_date": null,
+  "id": "704b5d362457",
+  "issue_date": "2026-08-01",
+  "issuer": "HackerRank",
+  "issues": [],
+  "kind": "certificate",
+  "language": "en",
+  "original": null,
+  "parents": [],
+  "skills": [
+    "CSS"
+  ],
+  "source": {
+    "name": null,
+    "sha256": "704b5d36245772ec0608c2bccbaa82025ffff108393f2955b6d8d7edceabeccf",
+    "type": "url",
+    "url": "https://www.hackerrank.com/certificates/86115196ce40"
+  },
+  "status": "ok",
+  "summary": "Certificado de HackerRank en HackerRank.",
+  "thumbnail": null,
+  "title": "CSS (Basic)",
+  "verification_url": "https://www.hackerrank.com/certificates/86115196ce40"
+}

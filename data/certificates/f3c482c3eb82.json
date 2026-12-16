@@ -1,0 +1,36 @@
+{
+  "added_at": "2026-12-15",
+  "category": "Humanidades y derecho",
+  "confidence": {
+    "category": 0.8,
+    "expiry_date": 0.9,
+    "issue_date": 0.95,
+    "issuer": 0.95,
+    "skills": 0.5,
+    "title": 0.95
+  },
+  "credential_id": "171GZOBNKHPQ",
+  "expiry_date": null,
+  "id": "f3c482c3eb82",
+  "issue_date": "2026-12-04",
+  "issuer": "Technion – Israel Institute of Technology",
+  "issues": [],
+  "kind": "course",
+  "language": "en",
+  "original": null,
+  "parents": [],
+  "skills": [
+    "Creatividad"
+  ],
+  "source": {
+    "name": null,
+    "sha256": "f3c482c3eb8200142f7982cb3e861a98f8df94939d78ca8b204583cd973d0e12",
+    "type": "url",
+    "url": "https://www.coursera.org/account/accomplishments/verify/171GZOBNKHPQ"
+  },
+  "status": "ok",
+  "summary": "Curso de Technion – Israel Institute of Technology en Coursera.",
+  "thumbnail": null,
+  "title": "Cracking the Creativity Code: Discovering Ideas",
+  "verification_url": "https://www.coursera.org/account/accomplishments/verify/171GZOBNKHPQ"
+}

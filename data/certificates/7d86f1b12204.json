@@ -1,0 +1,36 @@
+{
+  "added_at": "2026-12-15",
+  "category": "Finanzas cuantitativas",
+  "confidence": {
+    "category": 0.8,
+    "expiry_date": 0.9,
+    "issue_date": 0.95,
+    "issuer": 0.95,
+    "skills": 0.5,
+    "title": 0.95
+  },
+  "credential_id": "8QU4CBCGRG0C",
+  "expiry_date": null,
+  "id": "7d86f1b12204",
+  "issue_date": "2026-06-10",
+  "issuer": "Wharton (Univ. of Pennsylvania)",
+  "issues": [],
+  "kind": "course",
+  "language": "en",
+  "original": null,
+  "parents": [],
+  "skills": [
+    "Modelado cuantitativo"
+  ],
+  "source": {
+    "name": null,
+    "sha256": "7d86f1b12204e78f7d82ffa4acc9563e30ad4383da75b3bb481d23b95dbb51bb",
+    "type": "url",
+    "url": "https://www.coursera.org/account/accomplishments/verify/8QU4CBCGRG0C"
+  },
+  "status": "ok",
+  "summary": "Curso de Wharton (Univ. of Pennsylvania) en Coursera.",
+  "thumbnail": null,
+  "title": "Fundamentals of Quantitative Modeling",
+  "verification_url": "https://www.coursera.org/account/accomplishments/verify/8QU4CBCGRG0C"
+}

@@ -1,0 +1,39 @@
+{
+  "added_at": "2026-12-15",
+  "category": "Matemáticas y estadística",
+  "confidence": {
+    "category": 0.8,
+    "expiry_date": 0.9,
+    "issue_date": 0.95,
+    "issuer": 0.95,
+    "skills": 0.5,
+    "title": 0.95
+  },
+  "credential_id": "IO2J2JDBBS4M",
+  "expiry_date": null,
+  "id": "e633085c9133",
+  "issue_date": "2026-06-23",
+  "issuer": "UC San Diego",
+  "issues": [],
+  "kind": "course",
+  "language": "en",
+  "original": null,
+  "parents": [
+    "623e1829848a"
+  ],
+  "skills": [
+    "Combinatoria",
+    "Probabilidad"
+  ],
+  "source": {
+    "name": null,
+    "sha256": "e633085c9133a838b0cae55a5aac1d02086d50fd9ea763524ada394695c09301",
+    "type": "url",
+    "url": "https://www.coursera.org/account/accomplishments/verify/IO2J2JDBBS4M"
+  },
+  "status": "ok",
+  "summary": "Curso de UC San Diego en Coursera.",
+  "thumbnail": null,
+  "title": "Combinatorics and Probability",
+  "verification_url": "https://www.coursera.org/account/accomplishments/verify/IO2J2JDBBS4M"
+}

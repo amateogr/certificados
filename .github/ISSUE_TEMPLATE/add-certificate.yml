@@ -1,0 +1,17 @@
+name: Añadir certificado (enlace)
+description: Pega la URL pública de un certificado o insignia y se procesa solo.
+title: "Certificado: "
+labels: ["certificado"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Pega un enlace **https** público (Coursera, Credly, edX, HackerRank…). El sitio debe estar en la lista
+        `url_allowlist` de `config.json`. Para PDF o imágenes, súbelos mejor a la carpeta `inbox/`.
+  - type: input
+    id: url
+    attributes:
+      label: Enlace del certificado
+      placeholder: https://www.credly.com/badges/...
+    validations:
+      required: true

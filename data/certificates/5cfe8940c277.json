@@ -1,0 +1,36 @@
+{
+  "added_at": "2026-12-15",
+  "category": "Finanzas y economía",
+  "confidence": {
+    "category": 0.8,
+    "expiry_date": 0.9,
+    "issue_date": 0.95,
+    "issuer": 0.95,
+    "skills": 0.5,
+    "title": 0.95
+  },
+  "credential_id": "VZLAUYYFVVXW",
+  "expiry_date": null,
+  "id": "5cfe8940c277",
+  "issue_date": "2026-05-31",
+  "issuer": "University of Cambridge",
+  "issues": [],
+  "kind": "course",
+  "language": "en",
+  "original": null,
+  "parents": [],
+  "skills": [
+    "Finanzas corporativas"
+  ],
+  "source": {
+    "name": null,
+    "sha256": "5cfe8940c277a51259a1e78513c9d9c372cdf1ce4c5ae8ef72fff6d1ba4e7c87",
+    "type": "url",
+    "url": "https://www.coursera.org/account/accomplishments/verify/VZLAUYYFVVXW"
+  },
+  "status": "ok",
+  "summary": "Curso de University of Cambridge en Coursera.",
+  "thumbnail": null,
+  "title": "Foundations of Finance",
+  "verification_url": "https://www.coursera.org/account/accomplishments/verify/VZLAUYYFVVXW"
+}

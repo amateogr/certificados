@@ -1,0 +1,36 @@
+{
+  "added_at": "2026-12-15",
+  "category": "Matemáticas y estadística",
+  "confidence": {
+    "category": 0.8,
+    "expiry_date": 0.9,
+    "issue_date": 0.95,
+    "issuer": 0.95,
+    "skills": 0.5,
+    "title": 0.95
+  },
+  "credential_id": null,
+  "expiry_date": null,
+  "id": "ec9867178e4b",
+  "issue_date": "2023",
+  "issuer": "mateAMtica",
+  "issues": [],
+  "kind": "course",
+  "language": "es",
+  "original": null,
+  "parents": [],
+  "skills": [
+    "Demostración matemática"
+  ],
+  "source": {
+    "name": "CV-reconocimiento",
+    "sha256": "ec9867178e4b2d3f2164449530e32d4e32c162a3c22a0860ff21eca2e9815d76",
+    "type": "file",
+    "url": null
+  },
+  "status": "ok",
+  "summary": "Curso de verano de 24 horas.",
+  "thumbnail": null,
+  "title": "Matemáticas de Verano: técnicas de demostración matemática (24 h)",
+  "verification_url": null
+}

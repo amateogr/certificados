@@ -1,0 +1,87 @@
+# certfolio
+
+Sitio web de certificados **100 % automático**: subes un PDF/imagen o pegas un enlace, y una IA extrae
+título, institución, fechas, área y habilidades; el sitio se redespliega solo. Sin servidor propio, sin costes.
+
+```
+ inbox/*.pdf|png|jpg  ─┐                                   ┌─ data/certificates/<id>.json
+ issue con enlace https ┴─► GitHub Actions ─► extracción ──┤─ data/thumbs/<id>.webp
+                          (pipeline.yml)      con IA        └─ data/originals/<id>.pdf
+                                 │
+                                 └─► python -m certfolio build ─► public/ ─► GitHub Pages
+```
+
+## Puesta en marcha (≈10 min)
+
+| # | Paso |
+|---|------|
+| 1 | Crea un repo en GitHub (público para Pages gratis) y sube el contenido de esta carpeta a `main`. |
+| 2 | *Settings → Pages → Source:* **GitHub Actions**. |
+| 3 | *Settings → Actions → General → Workflow permissions:* **Read and write**. |
+| 4 | Edita `config.json` (título, nombre, enlaces). Lista de dominios permitidos para enlaces en `url_allowlist`. |
+| 5 | Sube un certificado a `inbox/` (web de GitHub: *Add file → Upload files*) **o** abre un issue con la plantilla "Añadir certificado". |
+| 6 | Espera 2–4 min. El sitio queda en `https://<usuario>.github.io/<repo>/`. |
+
+La IA por defecto es **GitHub Models** con el `GITHUB_TOKEN` del propio workflow: no necesitas crear claves.
+Alternativa: Gemini (`CERTFOLIO_PROVIDER=gemini` + secret `GEMINI_API_KEY`, y añadir esa variable al job).
+
+## Qué extrae
+
+`título · institución · fecha de emisión · vencimiento · área (13 categorías) · tipo (certificado, curso, especialización, certificado profesional, insignia, reconocimiento) · habilidades · ID de credencial ·
+URL de verificación · idioma · resumen` + una **confianza por campo**.
+
+* Si algún campo clave tiene confianza < `min_confidence` (0.7), falta, o no aparece en el texto fuente, el registro
+  se guarda como `needs-review` y **no se publica**. Revisa `data/certificates/<id>.json`, corrígelo y ejecuta
+  `python -m certfolio approve <id>` (o edita `"status": "ok"`).
+* Lo que no está en el documento queda `null`: nunca se inventa.
+* Los duplicados se detectan por hash del archivo (o de la URL).
+
+## Importar tu CV (cursos, especializaciones, anexos, reconocimientos)
+
+```bash
+python scripts/import_cv.py CV_ES.md CV_ES.pdf     # idempotente; mismo camino de validación que el resto
+```
+
+* Tablas del CV → un registro por fila. Los cursos `↳` quedan dentro de su especialización/certificado profesional (`parents`); un curso compartido por dos programas tiene ambos padres.
+* Anexos del PDF (páginas 8–20) → un registro por anexo con miniatura y original. "Olimpiadas y Reconocimientos" → registros de tipo reconocimiento/curso.
+* Sin red ni LLM: título, institución y fecha salen **textualmente del CV**; el área y las habilidades de las filas con URL se **derivan del título** (confianza 0.5). No se visitaron las URLs de Coursera/HackerRank/Credly: esas filas no tienen miniatura ni verificación independiente; "Verificar credencial" apunta al enlace de tu CV.
+* El taller "Ciencia Viva" no indica institución en el CV: queda sin emisor (publicado a propósito); complétalo en `data/certificates/<id>.json`.
+* En el sitio los cursos de especializaciones se ocultan por defecto (casilla "Mostrar cursos dentro de especializaciones"); búsqueda y filtros sí los incluyen.
+
+## Comandos locales
+
+```bash
+pip install -r requirements-dev.txt && python -m pytest && npm test   # 166 tests Python + 15 JS
+python scripts/make_demo.py && python -m http.server -d dist-demo      # demo con datos FICTICIOS
+python -m certfolio list | validate | approve <id>
+GITHUB_TOKEN=... python -m certfolio ingest-url https://www.credly.com/badges/...
+```
+
+## Seguridad (resumen; detalle en `docs/DESIGN.md`)
+
+| Amenaza | Mitigación |
+|---|---|
+| Prompt injection en el PDF/página | Contenido delimitado como no confiable; salida solo JSON validado por esquema; heurística de inyección fuerza revisión; los campos `status`/`id` nunca vienen del modelo |
+| Alucinaciones | `title`/`issuer`/`verification_url` deben aparecer en el texto fuente o se marcan/anulan |
+| SSRF vía enlace | https + puerto 443 + allowlist de dominios + sin IP literales + todas las IPs resueltas públicas + conexión fijada a la IP validada + redirecciones revalidadas + límite de tamaño/tipo |
+| XSS | El front solo usa `textContent`; CSP estricta (`script-src 'self'`, sin inline); rutas de imagen validadas por regex |
+| Archivos maliciosos | Extensión = magic bytes, límite 10 MB, PDFs cifrados rechazados, imágenes re-codificadas (sin EXIF) y límite de píxeles |
+| Abuso de issues | Solo `author_association == OWNER` dispara ingesta; el cuerpo del issue va por variable de entorno (sin inyección en shell) |
+| Secretos | Ninguno en el repo; solo el `GITHUB_TOKEN` efímero con permisos mínimos por job |
+
+## Privacidad y límites
+
+* **Repo público = tus archivos originales son públicos** (`data/originals/`). Los certificados pueden contener datos
+  personales. Usa un repo privado + Cloudflare Pages si no quieres eso, o sube solo enlaces. El sitio **no** publica los
+  originales salvo `"publish_originals": true`.
+* Los límites de cuota de GitHub Models / Gemini / Actions / Pages **no están verificados aquí** y cambian: revísalos
+  en la documentación oficial. Con un uso personal (decenas de certificados) deberían bastar holgadamente [no verificado].
+* Los nombres/IDs de modelo (`openai/gpt-4.1-mini`, `gemini-2.5-flash`) y los endpoints se escribieron sin acceso a la red
+  de producción: si el primer run falla con HTTP 4xx, ajusta `config.json → llm.model` según el catálogo vigente.
+* Escaneos sin texto (PDF imagen) y fotos dependen del modelo de visión; por eso la revisión humana es la red de seguridad.
+* Hardening recomendado: fija las `uses:` de las Actions por SHA de commit y activa Dependabot.
+
+## Cloudflare Pages (alternativa)
+
+Conecta el repo, *build command* `pip install -r requirements.txt && python -m certfolio build --out public`,
+*output* `public`. `site/_headers` ya incluye cabeceras de seguridad. Con repo privado, las originales no se exponen.

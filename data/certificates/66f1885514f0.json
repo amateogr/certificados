@@ -1,0 +1,36 @@
+{
+  "added_at": "2026-12-15",
+  "category": "Ciencia de datos e IA",
+  "confidence": {
+    "category": 0.8,
+    "expiry_date": 0.9,
+    "issue_date": 0.95,
+    "issuer": 0.95,
+    "skills": 0.5,
+    "title": 0.95
+  },
+  "credential_id": "J9MESKNB539R",
+  "expiry_date": null,
+  "id": "66f1885514f0",
+  "issue_date": "2026-10-19",
+  "issuer": "UC San Diego",
+  "issues": [],
+  "kind": "course",
+  "language": "en",
+  "original": null,
+  "parents": [],
+  "skills": [
+    "Big Data"
+  ],
+  "source": {
+    "name": null,
+    "sha256": "66f1885514f08ac23f60650a9c78a139a773a316a9b325ab73ecfb72738cfcfe",
+    "type": "url",
+    "url": "https://www.coursera.org/account/accomplishments/verify/J9MESKNB539R"
+  },
+  "status": "ok",
+  "summary": "Curso de UC San Diego en Coursera.",
+  "thumbnail": null,
+  "title": "Introduction to Big Data",
+  "verification_url": "https://www.coursera.org/account/accomplishments/verify/J9MESKNB539R"
+}

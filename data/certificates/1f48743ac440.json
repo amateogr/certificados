@@ -1,0 +1,36 @@
+{
+  "added_at": "2026-12-15",
+  "category": "Finanzas y economía",
+  "confidence": {
+    "category": 0.8,
+    "expiry_date": 0.9,
+    "issue_date": 0.95,
+    "issuer": 0.95,
+    "skills": 0.5,
+    "title": 0.95
+  },
+  "credential_id": "W9567UX079YM",
+  "expiry_date": null,
+  "id": "1f48743ac440",
+  "issue_date": "2026-06-10",
+  "issuer": "The University of Tokyo",
+  "issues": [],
+  "kind": "course",
+  "language": "en",
+  "original": null,
+  "parents": [],
+  "skills": [
+    "Teoría de juegos"
+  ],
+  "source": {
+    "name": null,
+    "sha256": "1f48743ac4407011fd11f9d2bfcf922e1b061feb705b3b4a24440dc1e1481716",
+    "type": "url",
+    "url": "https://www.coursera.org/account/accomplishments/verify/W9567UX079YM"
+  },
+  "status": "ok",
+  "summary": "Curso de The University of Tokyo en Coursera.",
+  "thumbnail": null,
+  "title": "Welcome to Game Theory",
+  "verification_url": "https://www.coursera.org/account/accomplishments/verify/W9567UX079YM"
+}

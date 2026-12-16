@@ -1,0 +1,39 @@
+{
+  "added_at": "2026-12-15",
+  "category": "Matemáticas y estadística",
+  "confidence": {
+    "category": 0.8,
+    "expiry_date": 0.9,
+    "issue_date": 0.95,
+    "issuer": 0.95,
+    "skills": 0.5,
+    "title": 0.95
+  },
+  "credential_id": "KXA0DSIF8X0Y",
+  "expiry_date": null,
+  "id": "43a71067ddb4",
+  "issue_date": "2026-06-27",
+  "issuer": "UC San Diego",
+  "issues": [],
+  "kind": "course",
+  "language": "en",
+  "original": null,
+  "parents": [
+    "623e1829848a"
+  ],
+  "skills": [
+    "Teoría de números",
+    "Criptografía"
+  ],
+  "source": {
+    "name": null,
+    "sha256": "43a71067ddb4bce9d8dfd6a8c7db7a1974936b316df34a8c0fb1636ed9493e79",
+    "type": "url",
+    "url": "https://www.coursera.org/account/accomplishments/verify/KXA0DSIF8X0Y"
+  },
+  "status": "ok",
+  "summary": "Curso de UC San Diego en Coursera.",
+  "thumbnail": null,
+  "title": "Number Theory and Cryptography",
+  "verification_url": "https://www.coursera.org/account/accomplishments/verify/KXA0DSIF8X0Y"
+}

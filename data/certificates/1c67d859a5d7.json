@@ -1,0 +1,39 @@
+{
+  "added_at": "2026-12-15",
+  "category": "Ciencia de datos e IA",
+  "confidence": {
+    "category": 0.8,
+    "expiry_date": 0.9,
+    "issue_date": 0.95,
+    "issuer": 0.95,
+    "skills": 0.5,
+    "title": 0.95
+  },
+  "credential_id": "R87ZGU4UMVI0",
+  "expiry_date": null,
+  "id": "1c67d859a5d7",
+  "issue_date": "2026-07-26",
+  "issuer": "Google",
+  "issues": [],
+  "kind": "course",
+  "language": "en",
+  "original": null,
+  "parents": [
+    "4f2cad54d747"
+  ],
+  "skills": [
+    "Productividad con IA",
+    "Inteligencia artificial"
+  ],
+  "source": {
+    "name": null,
+    "sha256": "1c67d859a5d7aae4e3fe459f2a41143d58275159ddb78b215c0c282e5125d7cb",
+    "type": "url",
+    "url": "https://www.coursera.org/account/accomplishments/verify/R87ZGU4UMVI0"
+  },
+  "status": "ok",
+  "summary": "Curso de Google en Coursera.",
+  "thumbnail": null,
+  "title": "Maximize Productivity With AI Tools",
+  "verification_url": "https://www.coursera.org/account/accomplishments/verify/R87ZGU4UMVI0"
+}

@@ -1,0 +1,36 @@
+{
+  "added_at": "2026-12-15",
+  "category": "Finanzas y economía",
+  "confidence": {
+    "category": 0.8,
+    "expiry_date": 0.9,
+    "issue_date": 0.95,
+    "issuer": 0.95,
+    "skills": 0.5,
+    "title": 0.95
+  },
+  "credential_id": "OIEC9L42DARN",
+  "expiry_date": null,
+  "id": "b6e977e176bc",
+  "issue_date": "2026-05-20",
+  "issuer": "Yale University",
+  "issues": [],
+  "kind": "course",
+  "language": "en",
+  "original": null,
+  "parents": [],
+  "skills": [
+    "Mercados financieros"
+  ],
+  "source": {
+    "name": null,
+    "sha256": "b6e977e176bceef9fe819b75bca0a45d88a5e6bd10644eef408183d07a84d8e1",
+    "type": "url",
+    "url": "https://www.coursera.org/account/accomplishments/verify/OIEC9L42DARN"
+  },
+  "status": "ok",
+  "summary": "Curso de Yale University en Coursera.",
+  "thumbnail": null,
+  "title": "Financial Markets",
+  "verification_url": "https://www.coursera.org/account/accomplishments/verify/OIEC9L42DARN"
+}

@@ -1,0 +1,38 @@
+{
+  "added_at": "2026-12-15",
+  "category": "Negocios",
+  "confidence": {
+    "category": 0.8,
+    "expiry_date": 0.9,
+    "issue_date": 0.95,
+    "issuer": 0.95,
+    "skills": 0.5,
+    "title": 0.95
+  },
+  "credential_id": "96KWS5SRI1C8",
+  "expiry_date": null,
+  "id": "18ebdd38dee2",
+  "issue_date": "2026-09-26",
+  "issuer": "Univ. of Illinois Urbana-Champaign",
+  "issues": [],
+  "kind": "course",
+  "language": "en",
+  "original": null,
+  "parents": [
+    "4a38d7cbed20"
+  ],
+  "skills": [
+    "Trabajo en equipo"
+  ],
+  "source": {
+    "name": null,
+    "sha256": "18ebdd38dee22eecd8f48b67e5b1dea8d2c05af4af52a14231083829f6e51a26",
+    "type": "url",
+    "url": "https://www.coursera.org/account/accomplishments/verify/96KWS5SRI1C8"
+  },
+  "status": "ok",
+  "summary": "Curso de Univ. of Illinois Urbana-Champaign en Coursera.",
+  "thumbnail": null,
+  "title": "Leading Teams: Building Effective Team Cultures",
+  "verification_url": "https://www.coursera.org/account/accomplishments/verify/96KWS5SRI1C8"
+}

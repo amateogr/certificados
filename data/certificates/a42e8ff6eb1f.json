@@ -1,0 +1,36 @@
+{
+  "added_at": "2026-12-15",
+  "category": "Ciencias",
+  "confidence": {
+    "category": 0.8,
+    "expiry_date": 0.9,
+    "issue_date": 0.95,
+    "issuer": 0.95,
+    "skills": 0.5,
+    "title": 0.95
+  },
+  "credential_id": "W6R2ZA5IY3PK",
+  "expiry_date": null,
+  "id": "a42e8ff6eb1f",
+  "issue_date": "2026-08-27",
+  "issuer": "University of Colorado Boulder",
+  "issues": [],
+  "kind": "course",
+  "language": "en",
+  "original": null,
+  "parents": [],
+  "skills": [
+    "Termodinámica"
+  ],
+  "source": {
+    "name": null,
+    "sha256": "a42e8ff6eb1fe16b76a22b7c6fb62d11c03652a2abe405cb39541170b8cf23ae",
+    "type": "url",
+    "url": "https://www.coursera.org/account/accomplishments/verify/W6R2ZA5IY3PK"
+  },
+  "status": "ok",
+  "summary": "Curso de University of Colorado Boulder en Coursera.",
+  "thumbnail": null,
+  "title": "Fundamentals of Macroscopic and Microscopic Thermodynamics",
+  "verification_url": "https://www.coursera.org/account/accomplishments/verify/W6R2ZA5IY3PK"
+}

@@ -1,0 +1,39 @@
+{
+  "added_at": "2026-12-15",
+  "category": "Ciberseguridad",
+  "confidence": {
+    "category": 0.8,
+    "expiry_date": 0.9,
+    "issue_date": 0.95,
+    "issuer": 0.95,
+    "skills": 0.5,
+    "title": 0.95
+  },
+  "credential_id": "8JQIGXG1Z76K",
+  "expiry_date": null,
+  "id": "442d49d5afcb",
+  "issue_date": "2026-05-05",
+  "issuer": "Google",
+  "issues": [],
+  "kind": "course",
+  "language": "en",
+  "original": null,
+  "parents": [
+    "3f3bd445bd39"
+  ],
+  "skills": [
+    "Gestión de riesgos de seguridad",
+    "Ciberseguridad"
+  ],
+  "source": {
+    "name": null,
+    "sha256": "442d49d5afcb25ca1988ab0eb3d0635eacdf24d583939f4b0efb820ef6131c30",
+    "type": "url",
+    "url": "https://www.coursera.org/account/accomplishments/verify/8JQIGXG1Z76K"
+  },
+  "status": "ok",
+  "summary": "Curso de Google en Coursera.",
+  "thumbnail": null,
+  "title": "Play It Safe: Manage Security Risks",
+  "verification_url": "https://www.coursera.org/account/accomplishments/verify/8JQIGXG1Z76K"
+}

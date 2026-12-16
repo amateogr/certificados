@@ -1,0 +1,37 @@
+{
+  "added_at": "2026-12-15",
+  "category": "Ingeniería de software",
+  "confidence": {
+    "category": 0.8,
+    "expiry_date": 0.9,
+    "issue_date": 0.95,
+    "issuer": 0.95,
+    "skills": 0.5,
+    "title": 0.95
+  },
+  "credential_id": "088QGSP230SK",
+  "expiry_date": null,
+  "id": "89a866db65bd",
+  "issue_date": "2026-07-31",
+  "issuer": "Stanford University",
+  "issues": [],
+  "kind": "specialization",
+  "language": "en",
+  "original": null,
+  "parents": [],
+  "skills": [
+    "Algoritmos",
+    "Estructuras de datos"
+  ],
+  "source": {
+    "name": null,
+    "sha256": "89a866db65bd44e4bcdd4dd060ff7ee67aa09c34af1c363667cca376b1826ffd",
+    "type": "url",
+    "url": "https://www.coursera.org/account/accomplishments/specialization/088QGSP230SK"
+  },
+  "status": "ok",
+  "summary": "Especialización de 4 cursos de Stanford University en Coursera.",
+  "thumbnail": null,
+  "title": "Algorithms",
+  "verification_url": "https://www.coursera.org/account/accomplishments/specialization/088QGSP230SK"
+}

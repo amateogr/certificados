@@ -1,0 +1,38 @@
+{
+  "added_at": "2026-12-15",
+  "category": "Ciberseguridad",
+  "confidence": {
+    "category": 0.8,
+    "expiry_date": 0.9,
+    "issue_date": 0.95,
+    "issuer": 0.95,
+    "skills": 0.5,
+    "title": 0.95
+  },
+  "credential_id": "HA285YHJBQ82",
+  "expiry_date": null,
+  "id": "825522678923",
+  "issue_date": "2026-11-09",
+  "issuer": "Google",
+  "issues": [],
+  "kind": "course",
+  "language": "en",
+  "original": null,
+  "parents": [
+    "3f3bd445bd39"
+  ],
+  "skills": [
+    "Gestión de vulnerabilidades"
+  ],
+  "source": {
+    "name": null,
+    "sha256": "825522678923c3d4ad180196c20e1d780667e0a777b3bcd46ec54599b57ffcfe",
+    "type": "url",
+    "url": "https://www.coursera.org/account/accomplishments/verify/HA285YHJBQ82"
+  },
+  "status": "ok",
+  "summary": "Curso de Google en Coursera.",
+  "thumbnail": null,
+  "title": "Assets, Threats, and Vulnerabilities",
+  "verification_url": "https://www.coursera.org/account/accomplishments/verify/HA285YHJBQ82"
+}

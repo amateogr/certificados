@@ -1,0 +1,38 @@
+{
+  "added_at": "2026-12-15",
+  "category": "Ciencias",
+  "confidence": {
+    "category": 0.8,
+    "expiry_date": 0.9,
+    "issue_date": 0.95,
+    "issuer": 0.95,
+    "skills": 0.5,
+    "title": 0.95
+  },
+  "credential_id": "EMRWMSVJ9BXI",
+  "expiry_date": null,
+  "id": "12a0ddeedc7b",
+  "issue_date": "2026-09-09",
+  "issuer": "University of Colorado Boulder",
+  "issues": [],
+  "kind": "course",
+  "language": "en",
+  "original": null,
+  "parents": [
+    "9cc83e635174"
+  ],
+  "skills": [
+    "Biología"
+  ],
+  "source": {
+    "name": null,
+    "sha256": "12a0ddeedc7b550bd51d02ba13bdde59d2989f72640c3912646319ec4ad81025",
+    "type": "url",
+    "url": "https://www.coursera.org/account/accomplishments/verify/EMRWMSVJ9BXI"
+  },
+  "status": "ok",
+  "summary": "Curso de University of Colorado Boulder en Coursera.",
+  "thumbnail": null,
+  "title": "Biology Everywhere Foundations",
+  "verification_url": "https://www.coursera.org/account/accomplishments/verify/EMRWMSVJ9BXI"
+}

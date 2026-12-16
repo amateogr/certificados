@@ -1,0 +1,36 @@
+{
+  "added_at": "2026-12-15",
+  "category": "Idiomas",
+  "confidence": {
+    "category": 0.8,
+    "expiry_date": 0.9,
+    "issue_date": 0.95,
+    "issuer": 0.95,
+    "skills": 0.5,
+    "title": 0.95
+  },
+  "credential_id": null,
+  "expiry_date": null,
+  "id": "77d2030a6bba",
+  "issue_date": "2026-08-05",
+  "issuer": "Busuu",
+  "issues": [],
+  "kind": "certificate",
+  "language": "en",
+  "original": "originals/77d2030a6bba.pdf",
+  "parents": [],
+  "skills": [
+    "Portugués"
+  ],
+  "source": {
+    "name": "Anexo-06.pdf",
+    "sha256": "77d2030a6bba7c0b7872b67f96b1d2e5561898896f8dfd92533cfeb504adb92d",
+    "type": "file",
+    "url": null
+  },
+  "status": "ok",
+  "summary": "Certificado de nivel A2 de portugués, nota A+ (100%).",
+  "thumbnail": "thumbs/77d2030a6bba.webp",
+  "title": "Busuu: Portugués A2",
+  "verification_url": null
+}

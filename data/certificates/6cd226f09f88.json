@@ -1,0 +1,39 @@
+{
+  "added_at": "2026-12-15",
+  "category": "Ciencia de datos e IA",
+  "confidence": {
+    "category": 0.8,
+    "expiry_date": 0.9,
+    "issue_date": 0.95,
+    "issuer": 0.95,
+    "skills": 0.5,
+    "title": 0.95
+  },
+  "credential_id": "RHTK609K43GK",
+  "expiry_date": null,
+  "id": "6cd226f09f88",
+  "issue_date": "2026-07-27",
+  "issuer": "Google",
+  "issues": [],
+  "kind": "course",
+  "language": "en",
+  "original": null,
+  "parents": [
+    "4f2cad54d747"
+  ],
+  "skills": [
+    "IA responsable",
+    "Inteligencia artificial"
+  ],
+  "source": {
+    "name": null,
+    "sha256": "6cd226f09f8885a1a933959c2e571aabd65731bb9b58e8f4da4642eea0bba4c7",
+    "type": "url",
+    "url": "https://www.coursera.org/account/accomplishments/verify/RHTK609K43GK"
+  },
+  "status": "ok",
+  "summary": "Curso de Google en Coursera.",
+  "thumbnail": null,
+  "title": "Use AI Responsibly",
+  "verification_url": "https://www.coursera.org/account/accomplishments/verify/RHTK609K43GK"
+}

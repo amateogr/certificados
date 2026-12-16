@@ -1,0 +1,39 @@
+{
+  "added_at": "2026-12-15",
+  "category": "Ciencia de datos e IA",
+  "confidence": {
+    "category": 0.8,
+    "expiry_date": 0.9,
+    "issue_date": 0.95,
+    "issuer": 0.95,
+    "skills": 0.5,
+    "title": 0.95
+  },
+  "credential_id": "KHWQ567BGX90",
+  "expiry_date": null,
+  "id": "bbd5815121bc",
+  "issue_date": "2026-07-27",
+  "issuer": "Google",
+  "issues": [],
+  "kind": "course",
+  "language": "en",
+  "original": null,
+  "parents": [
+    "4f2cad54d747"
+  ],
+  "skills": [
+    "Ingeniería de prompts",
+    "IA generativa"
+  ],
+  "source": {
+    "name": null,
+    "sha256": "bbd5815121bc135d37855e4e41cca85a4c5283d4aaf92901cb8b8ad5926a1fcb",
+    "type": "url",
+    "url": "https://www.coursera.org/account/accomplishments/verify/KHWQ567BGX90"
+  },
+  "status": "ok",
+  "summary": "Curso de Google en Coursera.",
+  "thumbnail": null,
+  "title": "Discover the Art of Prompting",
+  "verification_url": "https://www.coursera.org/account/accomplishments/verify/KHWQ567BGX90"
+}

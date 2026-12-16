@@ -1,0 +1,39 @@
+{
+  "added_at": "2026-12-15",
+  "category": "Negocios",
+  "confidence": {
+    "category": 0.8,
+    "expiry_date": 0.9,
+    "issue_date": 0.95,
+    "issuer": 0.95,
+    "skills": 0.5,
+    "title": 0.95
+  },
+  "credential_id": "QDMJ9NL48MH4",
+  "expiry_date": null,
+  "id": "e9f5f518a9cb",
+  "issue_date": "2026-02-25",
+  "issuer": "Google",
+  "issues": [],
+  "kind": "course",
+  "language": "en",
+  "original": null,
+  "parents": [
+    "ff12df909d4b"
+  ],
+  "skills": [
+    "Agile",
+    "Gestión de proyectos"
+  ],
+  "source": {
+    "name": null,
+    "sha256": "e9f5f518a9cbb24c4be7fd225dd59c572ddeec6da780de45c76cdc28b8d8508b",
+    "type": "url",
+    "url": "https://www.coursera.org/account/accomplishments/verify/QDMJ9NL48MH4"
+  },
+  "status": "ok",
+  "summary": "Curso de Google en Coursera.",
+  "thumbnail": null,
+  "title": "Agile Project Management",
+  "verification_url": "https://www.coursera.org/account/accomplishments/verify/QDMJ9NL48MH4"
+}

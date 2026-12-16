@@ -1,0 +1,36 @@
+{
+  "added_at": "2026-12-15",
+  "category": "Humanidades y derecho",
+  "confidence": {
+    "category": 0.8,
+    "expiry_date": 0.9,
+    "issue_date": 0.95,
+    "issuer": 0.95,
+    "skills": 0.5,
+    "title": 0.95
+  },
+  "credential_id": "LL7VYV7EZNEJ",
+  "expiry_date": null,
+  "id": "8040c9ffdd54",
+  "issue_date": "2026-10-02",
+  "issuer": "Northwestern University",
+  "issues": [],
+  "kind": "course",
+  "language": "en",
+  "original": null,
+  "parents": [],
+  "skills": [
+    "Estudios talmúdicos"
+  ],
+  "source": {
+    "name": null,
+    "sha256": "8040c9ffdd543e7c170f810297bea6f814ecad02fbf00c927ec72e111626a1cf",
+    "type": "url",
+    "url": "https://www.coursera.org/account/accomplishments/verify/LL7VYV7EZNEJ"
+  },
+  "status": "ok",
+  "summary": "Curso de Northwestern University en Coursera.",
+  "thumbnail": null,
+  "title": "The Talmud: A Methodological Introduction",
+  "verification_url": "https://www.coursera.org/account/accomplishments/verify/LL7VYV7EZNEJ"
+}

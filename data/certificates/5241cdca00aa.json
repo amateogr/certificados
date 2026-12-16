@@ -1,0 +1,36 @@
+{
+  "added_at": "2026-12-15",
+  "category": "Ciencia de datos e IA",
+  "confidence": {
+    "category": 0.8,
+    "expiry_date": 0.9,
+    "issue_date": 0.95,
+    "issuer": 0.95,
+    "skills": 0.5,
+    "title": 0.95
+  },
+  "credential_id": "2A7IGH0QQ8HR",
+  "expiry_date": null,
+  "id": "5241cdca00aa",
+  "issue_date": "2026-11-19",
+  "issuer": "IBM",
+  "issues": [],
+  "kind": "course",
+  "language": "en",
+  "original": null,
+  "parents": [],
+  "skills": [
+    "Inteligencia artificial"
+  ],
+  "source": {
+    "name": null,
+    "sha256": "5241cdca00aa390b934d453fd1ae7b1f7664c464d903ef1af8b8c547b4f37ada",
+    "type": "url",
+    "url": "https://www.coursera.org/account/accomplishments/verify/2A7IGH0QQ8HR"
+  },
+  "status": "ok",
+  "summary": "Curso de IBM en Coursera.",
+  "thumbnail": null,
+  "title": "AI Foundations: How Artificial Intelligence Works",
+  "verification_url": "https://www.coursera.org/account/accomplishments/verify/2A7IGH0QQ8HR"
+}

@@ -1,0 +1,40 @@
+{
+  "added_at": "2026-12-15",
+  "category": "Ciencia de datos e IA",
+  "confidence": {
+    "category": 0.8,
+    "expiry_date": 0.9,
+    "issue_date": 0.95,
+    "issuer": 0.95,
+    "skills": 0.5,
+    "title": 0.95
+  },
+  "credential_id": "T5J41LNORLWZ",
+  "expiry_date": null,
+  "id": "9718dcc0dbf9",
+  "issue_date": "2026-10-08",
+  "issuer": "University of Michigan",
+  "issues": [],
+  "kind": "course",
+  "language": "en",
+  "original": null,
+  "parents": [
+    "88b627e6227b"
+  ],
+  "skills": [
+    "Inversión",
+    "IA",
+    "Inteligencia artificial"
+  ],
+  "source": {
+    "name": null,
+    "sha256": "9718dcc0dbf921db6581e85157aa3f7f1f91d2f16ef23b34add58be5966d518d",
+    "type": "url",
+    "url": "https://www.coursera.org/account/accomplishments/verify/T5J41LNORLWZ"
+  },
+  "status": "ok",
+  "summary": "Curso de University of Michigan en Coursera.",
+  "thumbnail": null,
+  "title": "Innovations in Investment Technology: Artificial Intelligence",
+  "verification_url": "https://www.coursera.org/account/accomplishments/verify/T5J41LNORLWZ"
+}

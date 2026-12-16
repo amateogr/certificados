@@ -1,0 +1,38 @@
+{
+  "added_at": "2026-12-15",
+  "category": "Finanzas y economía",
+  "confidence": {
+    "category": 0.8,
+    "expiry_date": 0.9,
+    "issue_date": 0.95,
+    "issuer": 0.95,
+    "skills": 0.5,
+    "title": 0.95
+  },
+  "credential_id": "M7BFPQRIACCO",
+  "expiry_date": null,
+  "id": "a1df68de6229",
+  "issue_date": "2026-07-10",
+  "issuer": "Stanford University / UBC",
+  "issues": [],
+  "kind": "course",
+  "language": "en",
+  "original": null,
+  "parents": [
+    "4e776d268df8"
+  ],
+  "skills": [
+    "Teoría de juegos"
+  ],
+  "source": {
+    "name": null,
+    "sha256": "a1df68de6229e54ef4de38bbefc1b48926cb4974ec9cae28f72b644dbd90dedc",
+    "type": "url",
+    "url": "https://www.coursera.org/account/accomplishments/verify/M7BFPQRIACCO"
+  },
+  "status": "ok",
+  "summary": "Curso de Stanford University / UBC en Coursera.",
+  "thumbnail": null,
+  "title": "Game Theory",
+  "verification_url": "https://www.coursera.org/account/accomplishments/verify/M7BFPQRIACCO"
+}

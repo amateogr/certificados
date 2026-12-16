@@ -1,0 +1,36 @@
+{
+  "added_at": "2026-12-15",
+  "category": "Idiomas",
+  "confidence": {
+    "category": 0.8,
+    "expiry_date": 0.9,
+    "issue_date": 0.95,
+    "issuer": 0.95,
+    "skills": 0.5,
+    "title": 0.95
+  },
+  "credential_id": "9PN32JJFPAFV",
+  "expiry_date": null,
+  "id": "8d4f79d65e3a",
+  "issue_date": "2026-07-21",
+  "issuer": "Università di Napoli Federico II",
+  "issues": [],
+  "kind": "course",
+  "language": "fr",
+  "original": null,
+  "parents": [],
+  "skills": [
+    "Francés"
+  ],
+  "source": {
+    "name": null,
+    "sha256": "8d4f79d65e3acc9b3556d10fd4893ed67b65e813cfb23a70320a5682a24c1b56",
+    "type": "url",
+    "url": "https://www.coursera.org/account/accomplishments/verify/9PN32JJFPAFV"
+  },
+  "status": "ok",
+  "summary": "Curso de Università di Napoli Federico II en Coursera.",
+  "thumbnail": null,
+  "title": "Français Élémentaire A2",
+  "verification_url": "https://www.coursera.org/account/accomplishments/verify/9PN32JJFPAFV"
+}

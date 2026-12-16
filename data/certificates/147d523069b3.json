@@ -1,0 +1,39 @@
+{
+  "added_at": "2026-12-15",
+  "category": "Ciencias",
+  "confidence": {
+    "category": 0.8,
+    "expiry_date": 0.9,
+    "issue_date": 0.95,
+    "issuer": 0.95,
+    "skills": 0.5,
+    "title": 0.95
+  },
+  "credential_id": "GT6RNV1CPSMG",
+  "expiry_date": null,
+  "id": "147d523069b3",
+  "issue_date": "2026-09-11",
+  "issuer": "University of Colorado Boulder",
+  "issues": [],
+  "kind": "course",
+  "language": "en",
+  "original": null,
+  "parents": [
+    "9cc83e635174"
+  ],
+  "skills": [
+    "Evolución",
+    "Ecología"
+  ],
+  "source": {
+    "name": null,
+    "sha256": "147d523069b38f9366a9cd202f05e07b599533a7d3173f911d17fa962100cbf7",
+    "type": "url",
+    "url": "https://www.coursera.org/account/accomplishments/verify/GT6RNV1CPSMG"
+  },
+  "status": "ok",
+  "summary": "Curso de University of Colorado Boulder en Coursera.",
+  "thumbnail": null,
+  "title": "The Big Stuff: Evolution and Ecology",
+  "verification_url": "https://www.coursera.org/account/accomplishments/verify/GT6RNV1CPSMG"
+}

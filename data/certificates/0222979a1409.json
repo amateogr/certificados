@@ -1,0 +1,37 @@
+{
+  "added_at": "2026-12-15",
+  "category": "Negocios",
+  "confidence": {
+    "category": 0.8,
+    "expiry_date": 0.9,
+    "issue_date": 0.95,
+    "issuer": 0.95,
+    "skills": 0.5,
+    "title": 0.95
+  },
+  "credential_id": "MWV3M4UXX763",
+  "expiry_date": null,
+  "id": "0222979a1409",
+  "issue_date": "2026-09-22",
+  "issuer": "University of Colorado Boulder",
+  "issues": [],
+  "kind": "specialization",
+  "language": "en",
+  "original": null,
+  "parents": [],
+  "skills": [
+    "Negocios internacionales",
+    "Estrategia empresarial"
+  ],
+  "source": {
+    "name": null,
+    "sha256": "0222979a140904eda6b9ba17b1a6c88d37cd02e0337746888fead0b33c08c3e9",
+    "type": "url",
+    "url": "https://www.coursera.org/account/accomplishments/specialization/MWV3M4UXX763"
+  },
+  "status": "ok",
+  "summary": "Especialización de 5 cursos de University of Colorado Boulder en Coursera.",
+  "thumbnail": null,
+  "title": "International Business",
+  "verification_url": "https://www.coursera.org/account/accomplishments/specialization/MWV3M4UXX763"
+}

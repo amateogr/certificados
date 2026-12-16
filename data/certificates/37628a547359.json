@@ -1,0 +1,36 @@
+{
+  "added_at": "2026-12-15",
+  "category": "Ciencia de datos e IA",
+  "confidence": {
+    "category": 0.8,
+    "expiry_date": 0.9,
+    "issue_date": 0.95,
+    "issuer": 0.95,
+    "skills": 0.5,
+    "title": 0.95
+  },
+  "credential_id": null,
+  "expiry_date": null,
+  "id": "37628a547359",
+  "issue_date": null,
+  "issuer": "Anthropic",
+  "issues": [],
+  "kind": "certificate",
+  "language": "en",
+  "original": "originals/37628a547359.pdf",
+  "parents": [],
+  "skills": [
+    "Fluidez en IA"
+  ],
+  "source": {
+    "name": "Anexo-01.pdf",
+    "sha256": "37628a54735968db2a3709af1ff48a44a7df9a8d60316e12862769d2f687a35c",
+    "type": "file",
+    "url": null
+  },
+  "status": "ok",
+  "summary": "Certificado del curso de Anthropic.",
+  "thumbnail": "thumbs/37628a547359.webp",
+  "title": "AI Fluency: Framework & Foundations",
+  "verification_url": null
+}

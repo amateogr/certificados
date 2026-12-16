@@ -1,0 +1,38 @@
+{
+  "added_at": "2026-12-15",
+  "category": "Negocios",
+  "confidence": {
+    "category": 0.8,
+    "expiry_date": 0.9,
+    "issue_date": 0.95,
+    "issuer": 0.95,
+    "skills": 0.5,
+    "title": 0.95
+  },
+  "credential_id": "JT9W9BAWDYT3",
+  "expiry_date": null,
+  "id": "3530e426fad8",
+  "issue_date": "2026-03-07",
+  "issuer": "Google",
+  "issues": [],
+  "kind": "course",
+  "language": "en",
+  "original": null,
+  "parents": [
+    "ff12df909d4b"
+  ],
+  "skills": [
+    "Gestión de proyectos"
+  ],
+  "source": {
+    "name": null,
+    "sha256": "3530e426fad8b4655835180b69cfe9f0a7f6d2cad2e380996bf8d8a7cb3995a1",
+    "type": "url",
+    "url": "https://www.coursera.org/account/accomplishments/verify/JT9W9BAWDYT3"
+  },
+  "status": "ok",
+  "summary": "Curso de Google en Coursera.",
+  "thumbnail": null,
+  "title": "Capstone: Applying Project Management in the Real World",
+  "verification_url": "https://www.coursera.org/account/accomplishments/verify/JT9W9BAWDYT3"
+}

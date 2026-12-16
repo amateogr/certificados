@@ -1,0 +1,36 @@
+{
+  "added_at": "2026-12-15",
+  "category": "Ingeniería de software",
+  "confidence": {
+    "category": 0.8,
+    "expiry_date": 0.9,
+    "issue_date": 0.95,
+    "issuer": 0.95,
+    "skills": 0.5,
+    "title": 0.95
+  },
+  "credential_id": "8TIORLC2OU3D",
+  "expiry_date": null,
+  "id": "be5f70fb4d7c",
+  "issue_date": "2026-07-19",
+  "issuer": "Microsoft",
+  "issues": [],
+  "kind": "course",
+  "language": "en",
+  "original": null,
+  "parents": [],
+  "skills": [
+    "Python"
+  ],
+  "source": {
+    "name": null,
+    "sha256": "be5f70fb4d7c2307bf40d5996615349a926f43e083082b1f0c8bda40cfc3bcd8",
+    "type": "url",
+    "url": "https://www.coursera.org/account/accomplishments/verify/8TIORLC2OU3D"
+  },
+  "status": "ok",
+  "summary": "Curso de Microsoft en Coursera.",
+  "thumbnail": null,
+  "title": "Python Programming Fundamentals",
+  "verification_url": "https://www.coursera.org/account/accomplishments/verify/8TIORLC2OU3D"
+}

@@ -1,0 +1,36 @@
+{
+  "added_at": "2026-12-15",
+  "category": "Negocios",
+  "confidence": {
+    "category": 0.8,
+    "expiry_date": 0.9,
+    "issue_date": 0.95,
+    "issuer": 0.95,
+    "skills": 0.5,
+    "title": 0.95
+  },
+  "credential_id": "RYB7PYOC97FX",
+  "expiry_date": null,
+  "id": "178bb24a764f",
+  "issue_date": "2026-08-04",
+  "issuer": "Yale University",
+  "issues": [],
+  "kind": "course",
+  "language": "en",
+  "original": null,
+  "parents": [],
+  "skills": [
+    "Negociación"
+  ],
+  "source": {
+    "name": null,
+    "sha256": "178bb24a764fcf2622e8806d47a7d1eb7079ad15da77272ac06063f4ecd1494c",
+    "type": "url",
+    "url": "https://www.coursera.org/account/accomplishments/verify/RYB7PYOC97FX"
+  },
+  "status": "ok",
+  "summary": "Curso de Yale University en Coursera.",
+  "thumbnail": null,
+  "title": "Introduction to Negotiation: A Strategic Playbook for Becoming a Principled and Persuasive Negotiator",
+  "verification_url": "https://www.coursera.org/account/accomplishments/verify/RYB7PYOC97FX"
+}

@@ -1,0 +1,38 @@
+{
+  "added_at": "2026-12-15",
+  "category": "Ciencias",
+  "confidence": {
+    "category": 0.8,
+    "expiry_date": 0.9,
+    "issue_date": 0.95,
+    "issuer": 0.95,
+    "skills": 0.5,
+    "title": 0.95
+  },
+  "credential_id": null,
+  "expiry_date": null,
+  "id": "7525b142e33b",
+  "issue_date": "2023",
+  "issuer": null,
+  "issues": [
+    "issuer: missing"
+  ],
+  "kind": "course",
+  "language": "es",
+  "original": null,
+  "parents": [],
+  "skills": [
+    "Divulgación científica"
+  ],
+  "source": {
+    "name": "CV-reconocimiento",
+    "sha256": "7525b142e33b8392abb61ffa5c5c6fee9cc09e8b3af6eff08c78007de1f2a8a5",
+    "type": "file",
+    "url": null
+  },
+  "status": "ok",
+  "summary": "Taller en línea de 6 horas; el CV no indica la institución.",
+  "thumbnail": null,
+  "title": "Taller “Ciencia Viva” en línea (6 h)",
+  "verification_url": null
+}

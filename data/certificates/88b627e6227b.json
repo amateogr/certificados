@@ -1,0 +1,36 @@
+{
+  "added_at": "2026-12-15",
+  "category": "Finanzas y economía",
+  "confidence": {
+    "category": 0.8,
+    "expiry_date": 0.9,
+    "issue_date": 0.95,
+    "issuer": 0.95,
+    "skills": 0.5,
+    "title": 0.95
+  },
+  "credential_id": "3P9LEJUV3LPB",
+  "expiry_date": null,
+  "id": "88b627e6227b",
+  "issue_date": "2026-10-08",
+  "issuer": "University of Michigan",
+  "issues": [],
+  "kind": "specialization",
+  "language": "en",
+  "original": null,
+  "parents": [],
+  "skills": [
+    "FinTech"
+  ],
+  "source": {
+    "name": null,
+    "sha256": "88b627e6227b3e48c9c6eb539aed8b86cb0c4c84974a42682a221783757dee48",
+    "type": "url",
+    "url": "https://www.coursera.org/account/accomplishments/specialization/3P9LEJUV3LPB"
+  },
+  "status": "ok",
+  "summary": "Especialización de 4 cursos de University of Michigan en Coursera.",
+  "thumbnail": null,
+  "title": "Financial Technology",
+  "verification_url": "https://www.coursera.org/account/accomplishments/specialization/3P9LEJUV3LPB"
+}

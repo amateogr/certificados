@@ -1,0 +1,40 @@
+{
+  "added_at": "2026-12-15",
+  "category": "Negocios",
+  "confidence": {
+    "category": 0.8,
+    "expiry_date": 0.9,
+    "issue_date": 0.95,
+    "issuer": 0.95,
+    "skills": 0.5,
+    "title": 0.95
+  },
+  "credential_id": "ATLDCMFHWO4R",
+  "expiry_date": null,
+  "id": "57a993dce90a",
+  "issue_date": "2026-09-22",
+  "issuer": "University of Colorado Boulder",
+  "issues": [],
+  "kind": "course",
+  "language": "en",
+  "original": null,
+  "parents": [
+    "0222979a1409"
+  ],
+  "skills": [
+    "Negocios internacionales",
+    "Estrategia de entrada a mercados",
+    "Estrategia empresarial"
+  ],
+  "source": {
+    "name": null,
+    "sha256": "57a993dce90a0662fe3fbaae2950141261c0a919fb583fea9bb4a06459182e52",
+    "type": "url",
+    "url": "https://www.coursera.org/account/accomplishments/verify/ATLDCMFHWO4R"
+  },
+  "status": "ok",
+  "summary": "Curso de University of Colorado Boulder en Coursera.",
+  "thumbnail": null,
+  "title": "International Business Entry Strategies",
+  "verification_url": "https://www.coursera.org/account/accomplishments/verify/ATLDCMFHWO4R"
+}

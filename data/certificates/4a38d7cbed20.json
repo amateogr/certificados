@@ -1,0 +1,37 @@
+{
+  "added_at": "2026-12-15",
+  "category": "Negocios",
+  "confidence": {
+    "category": 0.8,
+    "expiry_date": 0.9,
+    "issue_date": 0.95,
+    "issuer": 0.95,
+    "skills": 0.5,
+    "title": 0.95
+  },
+  "credential_id": "ZZLEV74ZDVH6",
+  "expiry_date": null,
+  "id": "4a38d7cbed20",
+  "issue_date": "2026-11-04",
+  "issuer": "Univ. of Illinois Urbana-Champaign",
+  "issues": [],
+  "kind": "specialization",
+  "language": "en",
+  "original": null,
+  "parents": [],
+  "skills": [
+    "Liderazgo",
+    "Estrategia empresarial"
+  ],
+  "source": {
+    "name": null,
+    "sha256": "4a38d7cbed2017d4941ac4b2b1a419580c9ba2b05af2e4b56db61cc590625e55",
+    "type": "url",
+    "url": "https://www.coursera.org/account/accomplishments/specialization/ZZLEV74ZDVH6"
+  },
+  "status": "ok",
+  "summary": "Especialización de 7 cursos de Univ. of Illinois Urbana-Champaign en Coursera.",
+  "thumbnail": null,
+  "title": "Strategic Leadership and Management",
+  "verification_url": "https://www.coursera.org/account/accomplishments/specialization/ZZLEV74ZDVH6"
+}

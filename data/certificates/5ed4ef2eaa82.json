@@ -1,0 +1,36 @@
+{
+  "added_at": "2026-12-15",
+  "category": "Ingeniería de software",
+  "confidence": {
+    "category": 0.8,
+    "expiry_date": 0.9,
+    "issue_date": 0.95,
+    "issuer": 0.95,
+    "skills": 0.5,
+    "title": 0.95
+  },
+  "credential_id": "5e7458c38468",
+  "expiry_date": null,
+  "id": "5ed4ef2eaa82",
+  "issue_date": "2026-07-02",
+  "issuer": "HackerRank",
+  "issues": [],
+  "kind": "certificate",
+  "language": "en",
+  "original": null,
+  "parents": [],
+  "skills": [
+    "C#"
+  ],
+  "source": {
+    "name": null,
+    "sha256": "5ed4ef2eaa82cd67adb7a26fb1404e8d61d4b3e35ff14a36b539471c5b32e77d",
+    "type": "url",
+    "url": "https://www.hackerrank.com/certificates/5e7458c38468"
+  },
+  "status": "ok",
+  "summary": "Certificado de HackerRank en HackerRank.",
+  "thumbnail": null,
+  "title": "C# (Basic)",
+  "verification_url": "https://www.hackerrank.com/certificates/5e7458c38468"
+}

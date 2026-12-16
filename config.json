@@ -1,0 +1,16 @@
+{
+  "site": {
+    "title": "Mis certificados",
+    "subtitle": "Formación, cursos y credenciales verificables",
+    "owner": "Ángel Mateo García Ramírez",
+    "github": "https://github.com/amateogr",
+    "linkedin": ""
+  },
+  "llm": {
+    "provider": "github-models",
+    "model": "openai/gpt-4.1-mini",
+    "gemini_model": "gemini-2.5-flash"
+  },
+  "min_confidence": 0.7,
+  "publish_originals": false
+}

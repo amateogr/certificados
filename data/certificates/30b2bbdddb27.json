@@ -1,0 +1,38 @@
+{
+  "added_at": "2026-12-15",
+  "category": "Finanzas y economía",
+  "confidence": {
+    "category": 0.8,
+    "expiry_date": 0.9,
+    "issue_date": 0.95,
+    "issuer": 0.95,
+    "skills": 0.5,
+    "title": 0.95
+  },
+  "credential_id": "QLMMG1J02ZUA",
+  "expiry_date": null,
+  "id": "30b2bbdddb27",
+  "issue_date": "2026-07-12",
+  "issuer": "Stanford University / UBC",
+  "issues": [],
+  "kind": "course",
+  "language": "en",
+  "original": null,
+  "parents": [
+    "4e776d268df8"
+  ],
+  "skills": [
+    "Teoría de juegos"
+  ],
+  "source": {
+    "name": null,
+    "sha256": "30b2bbdddb2735d7a97f35b526c6ea7d6c22bc22b2028f88ed4909decd7194cb",
+    "type": "url",
+    "url": "https://www.coursera.org/account/accomplishments/verify/QLMMG1J02ZUA"
+  },
+  "status": "ok",
+  "summary": "Curso de Stanford University / UBC en Coursera.",
+  "thumbnail": null,
+  "title": "Game Theory II: Advanced Applications",
+  "verification_url": "https://www.coursera.org/account/accomplishments/verify/QLMMG1J02ZUA"
+}

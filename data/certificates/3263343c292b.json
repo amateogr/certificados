@@ -1,0 +1,36 @@
+{
+  "added_at": "2026-12-15",
+  "category": "Ingeniería de software",
+  "confidence": {
+    "category": 0.8,
+    "expiry_date": 0.9,
+    "issue_date": 0.95,
+    "issuer": 0.95,
+    "skills": 0.5,
+    "title": 0.95
+  },
+  "credential_id": "bb1d2cd34a4f",
+  "expiry_date": null,
+  "id": "3263343c292b",
+  "issue_date": null,
+  "issuer": "HackerRank",
+  "issues": [],
+  "kind": "certificate",
+  "language": "en",
+  "original": null,
+  "parents": [],
+  "skills": [
+    "Go"
+  ],
+  "source": {
+    "name": null,
+    "sha256": "3263343c292b89a1ac2d1444299b64856e5ef132e9b8b3622499b4044d0f4ee3",
+    "type": "url",
+    "url": "https://www.hackerrank.com/certificates/bb1d2cd34a4f"
+  },
+  "status": "ok",
+  "summary": "Certificado de HackerRank en HackerRank.",
+  "thumbnail": null,
+  "title": "Go (Basic)",
+  "verification_url": "https://www.hackerrank.com/certificates/bb1d2cd34a4f"
+}

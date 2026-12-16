@@ -1,0 +1,38 @@
+{
+  "added_at": "2026-12-15",
+  "category": "Matemáticas y estadística",
+  "confidence": {
+    "category": 0.8,
+    "expiry_date": 0.9,
+    "issue_date": 0.95,
+    "issuer": 0.95,
+    "skills": 0.5,
+    "title": 0.95
+  },
+  "credential_id": "N9GSNDMHYYE0",
+  "expiry_date": null,
+  "id": "730da9a335e7",
+  "issue_date": "2026-06-30",
+  "issuer": "Johns Hopkins University",
+  "issues": [],
+  "kind": "course",
+  "language": "en",
+  "original": null,
+  "parents": [
+    "b324bc1cf5a0"
+  ],
+  "skills": [
+    "Álgebra"
+  ],
+  "source": {
+    "name": null,
+    "sha256": "730da9a335e773b016a74e710d1b51798ef6a02eca37d4cb5363e2781cc760ca",
+    "type": "url",
+    "url": "https://www.coursera.org/account/accomplishments/verify/N9GSNDMHYYE0"
+  },
+  "status": "ok",
+  "summary": "Curso de Johns Hopkins University en Coursera.",
+  "thumbnail": null,
+  "title": "Algebra: Polynomials and Roots",
+  "verification_url": "https://www.coursera.org/account/accomplishments/verify/N9GSNDMHYYE0"
+}

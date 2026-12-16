@@ -1,0 +1,40 @@
+{
+  "added_at": "2026-12-15",
+  "category": "Ingeniería de software",
+  "confidence": {
+    "category": 0.8,
+    "expiry_date": 0.9,
+    "issue_date": 0.95,
+    "issuer": 0.95,
+    "skills": 0.5,
+    "title": 0.95
+  },
+  "credential_id": "T8E5D28ETDYE",
+  "expiry_date": null,
+  "id": "00451881344f",
+  "issue_date": "2026-07-30",
+  "issuer": "Stanford University",
+  "issues": [],
+  "kind": "course",
+  "language": "en",
+  "original": null,
+  "parents": [
+    "89a866db65bd"
+  ],
+  "skills": [
+    "Programación dinámica",
+    "Algoritmos",
+    "Estructuras de datos"
+  ],
+  "source": {
+    "name": null,
+    "sha256": "00451881344f06885ae1814ac2adba87498dc4bf56d175741591ef1caf1f8c1d",
+    "type": "url",
+    "url": "https://www.coursera.org/account/accomplishments/verify/T8E5D28ETDYE"
+  },
+  "status": "ok",
+  "summary": "Curso de Stanford University en Coursera.",
+  "thumbnail": null,
+  "title": "Greedy Algorithms, Minimum Spanning Trees, and Dynamic Programming",
+  "verification_url": "https://www.coursera.org/account/accomplishments/verify/T8E5D28ETDYE"
+}

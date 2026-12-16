@@ -1,0 +1,39 @@
+{
+  "added_at": "2026-12-15",
+  "category": "Matemáticas y estadística",
+  "confidence": {
+    "category": 0.8,
+    "expiry_date": 0.9,
+    "issue_date": 0.95,
+    "issuer": 0.95,
+    "skills": 0.5,
+    "title": 0.95
+  },
+  "credential_id": "SXKBSPQQM0N8",
+  "expiry_date": null,
+  "id": "310ba82147ff",
+  "issue_date": "2026-06-21",
+  "issuer": "UC San Diego",
+  "issues": [],
+  "kind": "course",
+  "language": "en",
+  "original": null,
+  "parents": [
+    "623e1829848a"
+  ],
+  "skills": [
+    "Matemática discreta",
+    "Razonamiento matemático"
+  ],
+  "source": {
+    "name": null,
+    "sha256": "310ba82147ff03539ec98217a625eb140ec90d1a574171f020e6606a0d3a3a23",
+    "type": "url",
+    "url": "https://www.coursera.org/account/accomplishments/verify/SXKBSPQQM0N8"
+  },
+  "status": "ok",
+  "summary": "Curso de UC San Diego en Coursera.",
+  "thumbnail": null,
+  "title": "Mathematical Thinking in Computer Science",
+  "verification_url": "https://www.coursera.org/account/accomplishments/verify/SXKBSPQQM0N8"
+}

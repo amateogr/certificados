@@ -1,0 +1,40 @@
+{
+  "added_at": "2026-12-15",
+  "category": "Ingeniería de software",
+  "confidence": {
+    "category": 0.8,
+    "expiry_date": 0.9,
+    "issue_date": 0.95,
+    "issuer": 0.95,
+    "skills": 0.5,
+    "title": 0.95
+  },
+  "credential_id": "BR0JPZP2J4XJ",
+  "expiry_date": null,
+  "id": "e947649bba16",
+  "issue_date": "2026-07-31",
+  "issuer": "Stanford University",
+  "issues": [],
+  "kind": "course",
+  "language": "en",
+  "original": null,
+  "parents": [
+    "89a866db65bd"
+  ],
+  "skills": [
+    "NP-completitud",
+    "Algoritmos",
+    "Estructuras de datos"
+  ],
+  "source": {
+    "name": null,
+    "sha256": "e947649bba169b2c9fc27df31bcc00341298f058b357c7d86dc97bcf5aacf011",
+    "type": "url",
+    "url": "https://www.coursera.org/account/accomplishments/verify/BR0JPZP2J4XJ"
+  },
+  "status": "ok",
+  "summary": "Curso de Stanford University en Coursera.",
+  "thumbnail": null,
+  "title": "Shortest Paths Revisited, NP-Complete Problems and What To Do About Them",
+  "verification_url": "https://www.coursera.org/account/accomplishments/verify/BR0JPZP2J4XJ"
+}

@@ -1,0 +1,39 @@
+{
+  "added_at": "2026-12-15",
+  "category": "Ingeniería de software",
+  "confidence": {
+    "category": 0.8,
+    "expiry_date": 0.9,
+    "issue_date": 0.95,
+    "issuer": 0.95,
+    "skills": 0.5,
+    "title": 0.95
+  },
+  "credential_id": "27WUCWEQSYXM",
+  "expiry_date": null,
+  "id": "3028f20b2c07",
+  "issue_date": "2026-07-25",
+  "issuer": "Stanford University",
+  "issues": [],
+  "kind": "course",
+  "language": "en",
+  "original": null,
+  "parents": [
+    "89a866db65bd"
+  ],
+  "skills": [
+    "Algoritmos",
+    "Estructuras de datos"
+  ],
+  "source": {
+    "name": null,
+    "sha256": "3028f20b2c07089dd5ed892d5568afaf565d0ad37024883a9251f2649ae2a0dd",
+    "type": "url",
+    "url": "https://www.coursera.org/account/accomplishments/verify/27WUCWEQSYXM"
+  },
+  "status": "ok",
+  "summary": "Curso de Stanford University en Coursera.",
+  "thumbnail": null,
+  "title": "Divide and Conquer, Sorting and Searching, and Randomized Algorithms",
+  "verification_url": "https://www.coursera.org/account/accomplishments/verify/27WUCWEQSYXM"
+}

@@ -1,0 +1,37 @@
+{
+  "added_at": "2026-12-15",
+  "category": "Ingeniería de software",
+  "confidence": {
+    "category": 0.8,
+    "expiry_date": 0.9,
+    "issue_date": 0.95,
+    "issuer": 0.95,
+    "skills": 0.5,
+    "title": 0.95
+  },
+  "credential_id": "OMPO0CBKQEDZ",
+  "expiry_date": null,
+  "id": "c87c3ae2f695",
+  "issue_date": "2026-07-01",
+  "issuer": "UC Santa Cruz",
+  "issues": [],
+  "kind": "course",
+  "language": "en",
+  "original": null,
+  "parents": [],
+  "skills": [
+    "C",
+    "Programación estructurada"
+  ],
+  "source": {
+    "name": null,
+    "sha256": "c87c3ae2f69500505e8ebd3a8f31c442e7d90fa87fe9cad700f206cde412dbef",
+    "type": "url",
+    "url": "https://www.coursera.org/account/accomplishments/verify/OMPO0CBKQEDZ"
+  },
+  "status": "ok",
+  "summary": "Curso de UC Santa Cruz en Coursera.",
+  "thumbnail": null,
+  "title": "C for Everyone, Part 1: Programming Fundamentals",
+  "verification_url": "https://www.coursera.org/account/accomplishments/verify/OMPO0CBKQEDZ"
+}

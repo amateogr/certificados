@@ -1,0 +1,37 @@
+{
+  "added_at": "2026-12-15",
+  "category": "Ingeniería de software",
+  "confidence": {
+    "category": 0.8,
+    "expiry_date": 0.9,
+    "issue_date": 0.95,
+    "issuer": 0.95,
+    "skills": 0.5,
+    "title": 0.95
+  },
+  "credential_id": "994a9cd9ba3c",
+  "expiry_date": null,
+  "id": "fc9e47dd99ad",
+  "issue_date": "2026-07-31",
+  "issuer": "HackerRank",
+  "issues": [],
+  "kind": "certificate",
+  "language": "en",
+  "original": null,
+  "parents": [],
+  "skills": [
+    "Resolución de problemas",
+    "Algoritmos"
+  ],
+  "source": {
+    "name": null,
+    "sha256": "fc9e47dd99adb0853a4361115662589f7d975db7a72d34389c948eb60963ef6e",
+    "type": "url",
+    "url": "https://www.hackerrank.com/certificates/994a9cd9ba3c"
+  },
+  "status": "ok",
+  "summary": "Certificado de HackerRank en HackerRank.",
+  "thumbnail": null,
+  "title": "Problem Solving (Basic)",
+  "verification_url": "https://www.hackerrank.com/certificates/994a9cd9ba3c"
+}

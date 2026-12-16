@@ -1,0 +1,38 @@
+{
+  "added_at": "2026-12-15",
+  "category": "Negocios",
+  "confidence": {
+    "category": 0.8,
+    "expiry_date": 0.9,
+    "issue_date": 0.95,
+    "issuer": 0.95,
+    "skills": 0.5,
+    "title": 0.95
+  },
+  "credential_id": "F7EJBDPBCZQY",
+  "expiry_date": null,
+  "id": "03aaf8ffba4f",
+  "issue_date": "2026-09-27",
+  "issuer": "Harvard Business School Online",
+  "issues": [],
+  "kind": "course",
+  "language": "en",
+  "original": null,
+  "parents": [
+    "6a521a3b3153"
+  ],
+  "skills": [
+    "Estrategia empresarial"
+  ],
+  "source": {
+    "name": null,
+    "sha256": "03aaf8ffba4f43c2d52e4dad858c47a598629a91c1e42c4f0bb62917bd836b5e",
+    "type": "url",
+    "url": "https://www.coursera.org/account/accomplishments/verify/F7EJBDPBCZQY"
+  },
+  "status": "ok",
+  "summary": "Curso de Harvard Business School Online en Coursera.",
+  "thumbnail": null,
+  "title": "Building Competitive Advantage",
+  "verification_url": "https://www.coursera.org/account/accomplishments/verify/F7EJBDPBCZQY"
+}

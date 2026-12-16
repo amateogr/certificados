@@ -1,0 +1,36 @@
+{
+  "added_at": "2026-12-15",
+  "category": "Idiomas",
+  "confidence": {
+    "category": 0.8,
+    "expiry_date": 0.9,
+    "issue_date": 0.95,
+    "issuer": 0.95,
+    "skills": 0.5,
+    "title": 0.95
+  },
+  "credential_id": "OQS44R9S28KS",
+  "expiry_date": null,
+  "id": "182b14db8767",
+  "issue_date": "2026-02-24",
+  "issuer": "Peking University",
+  "issues": [],
+  "kind": "course",
+  "language": "en",
+  "original": null,
+  "parents": [],
+  "skills": [
+    "Chino mandarín"
+  ],
+  "source": {
+    "name": null,
+    "sha256": "182b14db876781ba3d24a7d4c5bc59402d0935e7bc00505c3afb3b4660b41b03",
+    "type": "url",
+    "url": "https://www.coursera.org/account/accomplishments/verify/OQS44R9S28KS"
+  },
+  "status": "ok",
+  "summary": "Curso de Peking University en Coursera.",
+  "thumbnail": null,
+  "title": "Chinese for Beginners",
+  "verification_url": "https://www.coursera.org/account/accomplishments/verify/OQS44R9S28KS"
+}

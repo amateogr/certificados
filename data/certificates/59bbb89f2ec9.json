@@ -1,0 +1,36 @@
+{
+  "added_at": "2026-12-15",
+  "category": "Finanzas y economía",
+  "confidence": {
+    "category": 0.8,
+    "expiry_date": 0.9,
+    "issue_date": 0.95,
+    "issuer": 0.95,
+    "skills": 0.5,
+    "title": 0.95
+  },
+  "credential_id": "UN2ABW76SSJL",
+  "expiry_date": null,
+  "id": "59bbb89f2ec9",
+  "issue_date": "2026-05-30",
+  "issuer": "Yale University",
+  "issues": [],
+  "kind": "course",
+  "language": "en",
+  "original": null,
+  "parents": [],
+  "skills": [
+    "Economía narrativa"
+  ],
+  "source": {
+    "name": null,
+    "sha256": "59bbb89f2ec9e7145d4d2d713e272c607ef009a8fe686eccfa0b0fcd76da73e8",
+    "type": "url",
+    "url": "https://www.coursera.org/account/accomplishments/verify/UN2ABW76SSJL"
+  },
+  "status": "ok",
+  "summary": "Curso de Yale University en Coursera.",
+  "thumbnail": null,
+  "title": "Narrative Economics",
+  "verification_url": "https://www.coursera.org/account/accomplishments/verify/UN2ABW76SSJL"
+}

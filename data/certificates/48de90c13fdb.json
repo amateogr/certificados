@@ -1,0 +1,36 @@
+{
+  "added_at": "2026-12-15",
+  "category": "Negocios",
+  "confidence": {
+    "category": 0.8,
+    "expiry_date": 0.9,
+    "issue_date": 0.95,
+    "issuer": 0.95,
+    "skills": 0.5,
+    "title": 0.95
+  },
+  "credential_id": "3d490846-cfad-4869-b790-59b3ca328ca7",
+  "expiry_date": null,
+  "id": "48de90c13fdb",
+  "issue_date": null,
+  "issuer": "McKinsey.org",
+  "issues": [],
+  "kind": "badge",
+  "language": "en",
+  "original": null,
+  "parents": [],
+  "skills": [
+    "Desarrollo profesional"
+  ],
+  "source": {
+    "name": null,
+    "sha256": "48de90c13fdbf8eb095e610d49c95276ea2529e1d91f8dadf4d4fc5afac5bc6e",
+    "type": "url",
+    "url": "https://www.credly.com/badges/3d490846-cfad-4869-b790-59b3ca328ca7"
+  },
+  "status": "ok",
+  "summary": "Insignia de McKinsey.org en Credly.",
+  "thumbnail": null,
+  "title": "McKinsey.org Forward Program",
+  "verification_url": "https://www.credly.com/badges/3d490846-cfad-4869-b790-59b3ca328ca7"
+}

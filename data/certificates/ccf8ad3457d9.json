@@ -1,0 +1,36 @@
+{
+  "added_at": "2026-12-15",
+  "category": "Negocios",
+  "confidence": {
+    "category": 0.8,
+    "expiry_date": 0.9,
+    "issue_date": 0.95,
+    "issuer": 0.95,
+    "skills": 0.5,
+    "title": 0.95
+  },
+  "credential_id": "SX-2026-1110000428640",
+  "expiry_date": null,
+  "id": "ccf8ad3457d9",
+  "issue_date": "2026-11-10",
+  "issuer": "Santander X",
+  "issues": [],
+  "kind": "certificate",
+  "language": "es",
+  "original": "originals/ccf8ad3457d9.pdf",
+  "parents": [],
+  "skills": [
+    "Emprendimiento"
+  ],
+  "source": {
+    "name": "Anexo-03.pdf",
+    "sha256": "ccf8ad3457d9dd9898532f181e31cca4e53cd102fa0517d3b2d407b73748746d",
+    "type": "file",
+    "url": null
+  },
+  "status": "ok",
+  "summary": "Curso de 3 horas y 2 módulos; certificado de finalización.",
+  "thumbnail": "thumbs/ccf8ad3457d9.webp",
+  "title": "Cómo crear y lanzar una empresa (Parte I)",
+  "verification_url": null
+}

@@ -1,0 +1,37 @@
+{
+  "added_at": "2026-12-15",
+  "category": "Idiomas",
+  "confidence": {
+    "category": 0.8,
+    "expiry_date": 0.9,
+    "issue_date": 0.95,
+    "issuer": 0.95,
+    "skills": 0.5,
+    "title": 0.95
+  },
+  "credential_id": "O15F91DCXCZL",
+  "expiry_date": null,
+  "id": "6fb2ed859024",
+  "issue_date": "2026-09-03",
+  "issuer": "Arizona State University",
+  "issues": [],
+  "kind": "specialization",
+  "language": "en",
+  "original": null,
+  "parents": [],
+  "skills": [
+    "Inglés académico",
+    "Pensamiento crítico"
+  ],
+  "source": {
+    "name": null,
+    "sha256": "6fb2ed8590240e0d22ba00e0c2f2fca4a489dbf0d1fdfc6d6d4dd2b096a62830",
+    "type": "url",
+    "url": "https://www.coursera.org/account/accomplishments/specialization/O15F91DCXCZL"
+  },
+  "status": "ok",
+  "summary": "Especialización de 3 cursos de Arizona State University en Coursera.",
+  "thumbnail": null,
+  "title": "Learn English Now: Academic and Professional Thinking",
+  "verification_url": "https://www.coursera.org/account/accomplishments/specialization/O15F91DCXCZL"
+}

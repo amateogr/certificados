@@ -1,0 +1,39 @@
+{
+  "added_at": "2026-12-15",
+  "category": "Negocios",
+  "confidence": {
+    "category": 0.8,
+    "expiry_date": 0.9,
+    "issue_date": 0.95,
+    "issuer": 0.95,
+    "skills": 0.5,
+    "title": 0.95
+  },
+  "credential_id": "Q5XXMIZQYPJ4",
+  "expiry_date": null,
+  "id": "b9567e8a6fa6",
+  "issue_date": "2026-09-20",
+  "issuer": "University of Colorado Boulder",
+  "issues": [],
+  "kind": "course",
+  "language": "en",
+  "original": null,
+  "parents": [
+    "0222979a1409"
+  ],
+  "skills": [
+    "Finanzas internacionales",
+    "Contabilidad"
+  ],
+  "source": {
+    "name": null,
+    "sha256": "b9567e8a6fa68d4e9b41ea00e20e27cfa39ecb13e1f7b027d000aa5dcbccbaa2",
+    "type": "url",
+    "url": "https://www.coursera.org/account/accomplishments/verify/Q5XXMIZQYPJ4"
+  },
+  "status": "ok",
+  "summary": "Curso de University of Colorado Boulder en Coursera.",
+  "thumbnail": null,
+  "title": "International Finance and Accounting",
+  "verification_url": "https://www.coursera.org/account/accomplishments/verify/Q5XXMIZQYPJ4"
+}

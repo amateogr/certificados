@@ -1,0 +1,39 @@
+{
+  "added_at": "2026-12-15",
+  "category": "Finanzas y economía",
+  "confidence": {
+    "category": 0.8,
+    "expiry_date": 0.9,
+    "issue_date": 0.95,
+    "issuer": 0.95,
+    "skills": 0.5,
+    "title": 0.95
+  },
+  "credential_id": "6RZJZL77Y15L",
+  "expiry_date": null,
+  "id": "7e752cbd1175",
+  "issue_date": "2026-10-04",
+  "issuer": "University of Michigan",
+  "issues": [],
+  "kind": "course",
+  "language": "en",
+  "original": null,
+  "parents": [
+    "88b627e6227b"
+  ],
+  "skills": [
+    "Blockchain",
+    "Criptomonedas"
+  ],
+  "source": {
+    "name": null,
+    "sha256": "7e752cbd11754f16f0d1179af87316f25dc9f38c384672d6fd1c880ffd9c9369",
+    "type": "url",
+    "url": "https://www.coursera.org/account/accomplishments/verify/6RZJZL77Y15L"
+  },
+  "status": "ok",
+  "summary": "Curso de University of Michigan en Coursera.",
+  "thumbnail": null,
+  "title": "Blockchain and Cryptocurrency Explained",
+  "verification_url": "https://www.coursera.org/account/accomplishments/verify/6RZJZL77Y15L"
+}

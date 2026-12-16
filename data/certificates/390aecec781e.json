@@ -1,0 +1,39 @@
+{
+  "added_at": "2026-12-15",
+  "category": "Idiomas",
+  "confidence": {
+    "category": 0.8,
+    "expiry_date": 0.9,
+    "issue_date": 0.95,
+    "issuer": 0.95,
+    "skills": 0.5,
+    "title": 0.95
+  },
+  "credential_id": "ALMMH4R9HSLM",
+  "expiry_date": null,
+  "id": "390aecec781e",
+  "issue_date": "2026-10-14",
+  "issuer": "University of California, Irvine",
+  "issues": [],
+  "kind": "course",
+  "language": "en",
+  "original": null,
+  "parents": [
+    "0f2c9a9be143"
+  ],
+  "skills": [
+    "TOEFL",
+    "Inglés académico"
+  ],
+  "source": {
+    "name": null,
+    "sha256": "390aecec781ee2a90d8678d8c602499c861ba42d208f41da388e178a3ea9a17e",
+    "type": "url",
+    "url": "https://www.coursera.org/account/accomplishments/verify/ALMMH4R9HSLM"
+  },
+  "status": "ok",
+  "summary": "Curso de University of California, Irvine en Coursera.",
+  "thumbnail": null,
+  "title": "TOEFL Speaking and Writing Sections Skills Mastery",
+  "verification_url": "https://www.coursera.org/account/accomplishments/verify/ALMMH4R9HSLM"
+}

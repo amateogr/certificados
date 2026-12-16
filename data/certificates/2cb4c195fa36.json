@@ -1,0 +1,36 @@
+{
+  "added_at": "2026-12-15",
+  "category": "Humanidades y derecho",
+  "confidence": {
+    "category": 0.8,
+    "expiry_date": 0.9,
+    "issue_date": 0.95,
+    "issuer": 0.95,
+    "skills": 0.5,
+    "title": 0.95
+  },
+  "credential_id": "8XQMSY8NQUHO",
+  "expiry_date": null,
+  "id": "2cb4c195fa36",
+  "issue_date": "2026-09-08",
+  "issuer": "Yale University",
+  "issues": [],
+  "kind": "course",
+  "language": "en",
+  "original": null,
+  "parents": [],
+  "skills": [
+    "Psicología"
+  ],
+  "source": {
+    "name": null,
+    "sha256": "2cb4c195fa36bde5908430728979191d00c4fc0ad0ebc4a33bcd9cdc2aeb07ac",
+    "type": "url",
+    "url": "https://www.coursera.org/account/accomplishments/verify/8XQMSY8NQUHO"
+  },
+  "status": "ok",
+  "summary": "Curso de Yale University en Coursera.",
+  "thumbnail": null,
+  "title": "Introduction to Psychology",
+  "verification_url": "https://www.coursera.org/account/accomplishments/verify/8XQMSY8NQUHO"
+}

@@ -1,0 +1,36 @@
+{
+  "added_at": "2026-12-15",
+  "category": "Competencias y concursos",
+  "confidence": {
+    "category": 0.8,
+    "expiry_date": 0.9,
+    "issue_date": 0.95,
+    "issuer": 0.95,
+    "skills": 0.5,
+    "title": 0.95
+  },
+  "credential_id": null,
+  "expiry_date": null,
+  "id": "664cd4da8c0f",
+  "issue_date": "2024",
+  "issuer": "Copa Nacional de Matemáticas",
+  "issues": [],
+  "kind": "recognition",
+  "language": "es",
+  "original": null,
+  "parents": [],
+  "skills": [
+    "Matemáticas de competencia"
+  ],
+  "source": {
+    "name": "CV-reconocimiento",
+    "sha256": "664cd4da8c0fb82662a6782ab7aae73073266b37e298c6991a3fc8eeacc80c5c",
+    "type": "file",
+    "url": null
+  },
+  "status": "ok",
+  "summary": "Resultado destacado en la Fase I.",
+  "thumbnail": null,
+  "title": "Resultado destacado, 6.ª Copa Nacional de Matemáticas, Fase I",
+  "verification_url": null
+}

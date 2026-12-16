@@ -1,0 +1,39 @@
+{
+  "added_at": "2026-12-15",
+  "category": "Idiomas",
+  "confidence": {
+    "category": 0.8,
+    "expiry_date": 0.9,
+    "issue_date": 0.95,
+    "issuer": 0.95,
+    "skills": 0.5,
+    "title": 0.95
+  },
+  "credential_id": "346ZBP6CBRNX",
+  "expiry_date": null,
+  "id": "2f6e539151ef",
+  "issue_date": "2026-10-15",
+  "issuer": "University of California, Irvine",
+  "issues": [],
+  "kind": "course",
+  "language": "en",
+  "original": null,
+  "parents": [
+    "0f2c9a9be143"
+  ],
+  "skills": [
+    "TOEFL",
+    "Inglés académico"
+  ],
+  "source": {
+    "name": null,
+    "sha256": "2f6e539151ef2e3fbd6782ddffc154822bc793fa92cedc9816cf8811a934c35b",
+    "type": "url",
+    "url": "https://www.coursera.org/account/accomplishments/verify/346ZBP6CBRNX"
+  },
+  "status": "ok",
+  "summary": "Curso de University of California, Irvine en Coursera.",
+  "thumbnail": null,
+  "title": "TOEFL Test-Taking Strategies",
+  "verification_url": "https://www.coursera.org/account/accomplishments/verify/346ZBP6CBRNX"
+}

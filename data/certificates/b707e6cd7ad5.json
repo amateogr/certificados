@@ -1,0 +1,38 @@
+{
+  "added_at": "2026-12-15",
+  "category": "Negocios",
+  "confidence": {
+    "category": 0.8,
+    "expiry_date": 0.9,
+    "issue_date": 0.95,
+    "issuer": 0.95,
+    "skills": 0.5,
+    "title": 0.95
+  },
+  "credential_id": "ULJW3RM91F9S",
+  "expiry_date": null,
+  "id": "b707e6cd7ad5",
+  "issue_date": "2026-02-24",
+  "issuer": "Google",
+  "issues": [],
+  "kind": "course",
+  "language": "en",
+  "original": null,
+  "parents": [
+    "ff12df909d4b"
+  ],
+  "skills": [
+    "Gestión de proyectos"
+  ],
+  "source": {
+    "name": null,
+    "sha256": "b707e6cd7ad5bab73233ed07a07bc64fb6c602a3c123dcb089910c46771e7fb9",
+    "type": "url",
+    "url": "https://www.coursera.org/account/accomplishments/verify/ULJW3RM91F9S"
+  },
+  "status": "ok",
+  "summary": "Curso de Google en Coursera.",
+  "thumbnail": null,
+  "title": "Foundations of Project Management",
+  "verification_url": "https://www.coursera.org/account/accomplishments/verify/ULJW3RM91F9S"
+}

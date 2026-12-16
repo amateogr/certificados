@@ -1,0 +1,40 @@
+{
+  "added_at": "2026-12-15",
+  "category": "Ciberseguridad",
+  "confidence": {
+    "category": 0.8,
+    "expiry_date": 0.9,
+    "issue_date": 0.95,
+    "issuer": 0.95,
+    "skills": 0.5,
+    "title": 0.95
+  },
+  "credential_id": "29D04OLJUEJ4",
+  "expiry_date": null,
+  "id": "588bcc7f806a",
+  "issue_date": "2026-11-05",
+  "issuer": "Google",
+  "issues": [],
+  "kind": "course",
+  "language": "en",
+  "original": null,
+  "parents": [
+    "3f3bd445bd39"
+  ],
+  "skills": [
+    "SQL",
+    "Bases de datos",
+    "Linux"
+  ],
+  "source": {
+    "name": null,
+    "sha256": "588bcc7f806ae5b545219ce9f24077d491209f339dca69dfac7b3de4a0ea4054",
+    "type": "url",
+    "url": "https://www.coursera.org/account/accomplishments/verify/29D04OLJUEJ4"
+  },
+  "status": "ok",
+  "summary": "Curso de Google en Coursera.",
+  "thumbnail": null,
+  "title": "Tools of the Trade: Linux and SQL",
+  "verification_url": "https://www.coursera.org/account/accomplishments/verify/29D04OLJUEJ4"
+}

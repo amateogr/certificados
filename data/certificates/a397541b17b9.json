@@ -1,0 +1,38 @@
+{
+  "added_at": "2026-12-15",
+  "category": "Negocios",
+  "confidence": {
+    "category": 0.8,
+    "expiry_date": 0.9,
+    "issue_date": 0.95,
+    "issuer": 0.95,
+    "skills": 0.5,
+    "title": 0.95
+  },
+  "credential_id": "LZQCJ8X6VX96",
+  "expiry_date": null,
+  "id": "a397541b17b9",
+  "issue_date": "2026-02-24",
+  "issuer": "Google",
+  "issues": [],
+  "kind": "course",
+  "language": "en",
+  "original": null,
+  "parents": [
+    "ff12df909d4b"
+  ],
+  "skills": [
+    "Gestión de proyectos"
+  ],
+  "source": {
+    "name": null,
+    "sha256": "a397541b17b97c96e7c2a899948e688afbb0a4bf8323209238d176816cc9d4b1",
+    "type": "url",
+    "url": "https://www.coursera.org/account/accomplishments/verify/LZQCJ8X6VX96"
+  },
+  "status": "ok",
+  "summary": "Curso de Google en Coursera.",
+  "thumbnail": null,
+  "title": "Project Initiation: Starting a Successful Project",
+  "verification_url": "https://www.coursera.org/account/accomplishments/verify/LZQCJ8X6VX96"
+}

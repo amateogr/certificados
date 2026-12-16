@@ -1,0 +1,39 @@
+{
+  "added_at": "2026-12-15",
+  "category": "Ciencias",
+  "confidence": {
+    "category": 0.8,
+    "expiry_date": 0.9,
+    "issue_date": 0.95,
+    "issuer": 0.95,
+    "skills": 0.5,
+    "title": 0.95
+  },
+  "credential_id": "MFF8B50ZRWTN",
+  "expiry_date": null,
+  "id": "c722044ba7ed",
+  "issue_date": "2026-09-11",
+  "issuer": "University of Colorado Boulder",
+  "issues": [],
+  "kind": "course",
+  "language": "en",
+  "original": null,
+  "parents": [
+    "9cc83e635174"
+  ],
+  "skills": [
+    "Genética",
+    "Biología celular"
+  ],
+  "source": {
+    "name": null,
+    "sha256": "c722044ba7ed5594fec748e2d8a9131594eee65d8255cc73e2e1062e0918bfe9",
+    "type": "url",
+    "url": "https://www.coursera.org/account/accomplishments/verify/MFF8B50ZRWTN"
+  },
+  "status": "ok",
+  "summary": "Curso de University of Colorado Boulder en Coursera.",
+  "thumbnail": null,
+  "title": "The Little Stuff: Energy, Cells, and Genetics",
+  "verification_url": "https://www.coursera.org/account/accomplishments/verify/MFF8B50ZRWTN"
+}

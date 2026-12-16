@@ -1,0 +1,36 @@
+{
+  "added_at": "2026-12-15",
+  "category": "Ciencias",
+  "confidence": {
+    "category": 0.8,
+    "expiry_date": 0.9,
+    "issue_date": 0.95,
+    "issuer": 0.95,
+    "skills": 0.5,
+    "title": 0.95
+  },
+  "credential_id": "T3N5SYVJCTBG",
+  "expiry_date": null,
+  "id": "fe610fc198bc",
+  "issue_date": "2026-08-27",
+  "issuer": "University of Colorado Boulder",
+  "issues": [],
+  "kind": "course",
+  "language": "en",
+  "original": null,
+  "parents": [],
+  "skills": [
+    "Mecánica cuántica"
+  ],
+  "source": {
+    "name": null,
+    "sha256": "fe610fc198bc21315ccf4162189222f9e9f4aa855e9ea1a5fe7f0f916f03dfaf",
+    "type": "url",
+    "url": "https://www.coursera.org/account/accomplishments/verify/T3N5SYVJCTBG"
+  },
+  "status": "ok",
+  "summary": "Curso de University of Colorado Boulder en Coursera.",
+  "thumbnail": null,
+  "title": "Quantum Mechanics",
+  "verification_url": "https://www.coursera.org/account/accomplishments/verify/T3N5SYVJCTBG"
+}

@@ -1,0 +1,36 @@
+{
+  "added_at": "2026-12-15",
+  "category": "Idiomas",
+  "confidence": {
+    "category": 0.8,
+    "expiry_date": 0.9,
+    "issue_date": 0.95,
+    "issuer": 0.95,
+    "skills": 0.5,
+    "title": 0.95
+  },
+  "credential_id": null,
+  "expiry_date": null,
+  "id": "5e1635beb620",
+  "issue_date": "2026-08-05",
+  "issuer": "Busuu",
+  "issues": [],
+  "kind": "certificate",
+  "language": "en",
+  "original": "originals/5e1635beb620.pdf",
+  "parents": [],
+  "skills": [
+    "Portugués"
+  ],
+  "source": {
+    "name": "Anexo-07.pdf",
+    "sha256": "5e1635beb620d1fa0d8303af9e89b87546eafb55de21cafb2a734379b9bc7471",
+    "type": "file",
+    "url": null
+  },
+  "status": "ok",
+  "summary": "Certificado de nivel A1 de portugués, nota A+ (100%).",
+  "thumbnail": "thumbs/5e1635beb620.webp",
+  "title": "Busuu: Portugués A1",
+  "verification_url": null
+}

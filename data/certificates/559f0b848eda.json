@@ -1,0 +1,38 @@
+{
+  "added_at": "2026-12-15",
+  "category": "Negocios",
+  "confidence": {
+    "category": 0.8,
+    "expiry_date": 0.9,
+    "issue_date": 0.95,
+    "issuer": 0.95,
+    "skills": 0.5,
+    "title": 0.95
+  },
+  "credential_id": "OVOOSCZW8XX8",
+  "expiry_date": null,
+  "id": "559f0b848eda",
+  "issue_date": "2026-10-03",
+  "issuer": "Univ. of Illinois Urbana-Champaign",
+  "issues": [],
+  "kind": "course",
+  "language": "en",
+  "original": null,
+  "parents": [
+    "4a38d7cbed20"
+  ],
+  "skills": [
+    "Diseño organizacional"
+  ],
+  "source": {
+    "name": null,
+    "sha256": "559f0b848eda6372437a6db280963f04d6ae1f50a88c69b6075b06648b829d8d",
+    "type": "url",
+    "url": "https://www.coursera.org/account/accomplishments/verify/OVOOSCZW8XX8"
+  },
+  "status": "ok",
+  "summary": "Curso de Univ. of Illinois Urbana-Champaign en Coursera.",
+  "thumbnail": null,
+  "title": "Designing the Organization",
+  "verification_url": "https://www.coursera.org/account/accomplishments/verify/OVOOSCZW8XX8"
+}

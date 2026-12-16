@@ -1,0 +1,38 @@
+{
+  "added_at": "2026-12-15",
+  "category": "Negocios",
+  "confidence": {
+    "category": 0.8,
+    "expiry_date": 0.9,
+    "issue_date": 0.95,
+    "issuer": 0.95,
+    "skills": 0.5,
+    "title": 0.95
+  },
+  "credential_id": "MZGQ2DZ1RBA5",
+  "expiry_date": null,
+  "id": "479908a499b1",
+  "issue_date": "2026-09-29",
+  "issuer": "Harvard Business School Online",
+  "issues": [],
+  "kind": "course",
+  "language": "en",
+  "original": null,
+  "parents": [
+    "bc95d63ca270"
+  ],
+  "skills": [
+    "Trabajo en equipo"
+  ],
+  "source": {
+    "name": null,
+    "sha256": "479908a499b122164f42cee3d162e977c69c33684445c9b8366b8038669ad518",
+    "type": "url",
+    "url": "https://www.coursera.org/account/accomplishments/verify/MZGQ2DZ1RBA5"
+  },
+  "status": "ok",
+  "summary": "Curso de Harvard Business School Online en Coursera.",
+  "thumbnail": null,
+  "title": "Building Psychological Safety in Teams",
+  "verification_url": "https://www.coursera.org/account/accomplishments/verify/MZGQ2DZ1RBA5"
+}

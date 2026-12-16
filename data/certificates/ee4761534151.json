@@ -1,0 +1,36 @@
+{
+  "added_at": "2026-12-15",
+  "category": "Ingeniería de software",
+  "confidence": {
+    "category": 0.8,
+    "expiry_date": 0.9,
+    "issue_date": 0.95,
+    "issuer": 0.95,
+    "skills": 0.5,
+    "title": 0.95
+  },
+  "credential_id": "1HGEPTKP1RIF",
+  "expiry_date": null,
+  "id": "ee4761534151",
+  "issue_date": "2026-06-18",
+  "issuer": "IBM",
+  "issues": [],
+  "kind": "course",
+  "language": "en",
+  "original": null,
+  "parents": [],
+  "skills": [
+    "Ingeniería de software"
+  ],
+  "source": {
+    "name": null,
+    "sha256": "ee4761534151bcd4740355f68ef3155974e0f3b006ccd0756087c991f74c8787",
+    "type": "url",
+    "url": "https://www.coursera.org/account/accomplishments/verify/1HGEPTKP1RIF"
+  },
+  "status": "ok",
+  "summary": "Curso de IBM en Coursera.",
+  "thumbnail": null,
+  "title": "Introduction to Software Engineering",
+  "verification_url": "https://www.coursera.org/account/accomplishments/verify/1HGEPTKP1RIF"
+}

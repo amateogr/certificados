@@ -1,0 +1,36 @@
+{
+  "added_at": "2026-12-15",
+  "category": "Ingeniería de software",
+  "confidence": {
+    "category": 0.8,
+    "expiry_date": 0.9,
+    "issue_date": 0.95,
+    "issuer": 0.95,
+    "skills": 0.5,
+    "title": 0.95
+  },
+  "credential_id": "70224efff88f",
+  "expiry_date": null,
+  "id": "8d232a214d02",
+  "issue_date": "2026-08-04",
+  "issuer": "HackerRank",
+  "issues": [],
+  "kind": "certificate",
+  "language": "en",
+  "original": null,
+  "parents": [],
+  "skills": [
+    "Java"
+  ],
+  "source": {
+    "name": null,
+    "sha256": "8d232a214d02c3a8380976feea8137d7665a25c4e7c9ed276fb47828877749c2",
+    "type": "url",
+    "url": "https://www.hackerrank.com/certificates/70224efff88f"
+  },
+  "status": "ok",
+  "summary": "Certificado de HackerRank en HackerRank.",
+  "thumbnail": null,
+  "title": "Java (Basic)",
+  "verification_url": "https://www.hackerrank.com/certificates/70224efff88f"
+}

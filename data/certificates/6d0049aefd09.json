@@ -1,0 +1,36 @@
+{
+  "added_at": "2026-12-15",
+  "category": "Finanzas y economía",
+  "confidence": {
+    "category": 0.8,
+    "expiry_date": 0.9,
+    "issue_date": 0.95,
+    "issuer": 0.95,
+    "skills": 0.5,
+    "title": 0.95
+  },
+  "credential_id": "28OH8IGUF26J",
+  "expiry_date": null,
+  "id": "6d0049aefd09",
+  "issue_date": "2026-11-24",
+  "issuer": "Stanford Online",
+  "issues": [],
+  "kind": "course",
+  "language": "en",
+  "original": null,
+  "parents": [],
+  "skills": [
+    "FinTech"
+  ],
+  "source": {
+    "name": null,
+    "sha256": "6d0049aefd09b689b1344b2453ea0e582821f15f292ed37c2b59b795e4204dea",
+    "type": "url",
+    "url": "https://www.coursera.org/account/accomplishments/verify/28OH8IGUF26J"
+  },
+  "status": "ok",
+  "summary": "Curso de Stanford Online en Coursera.",
+  "thumbnail": null,
+  "title": "How Software Ate Finance",
+  "verification_url": "https://www.coursera.org/account/accomplishments/verify/28OH8IGUF26J"
+}

@@ -1,0 +1,36 @@
+{
+  "added_at": "2026-12-15",
+  "category": "Negocios",
+  "confidence": {
+    "category": 0.8,
+    "expiry_date": 0.9,
+    "issue_date": 0.95,
+    "issuer": 0.95,
+    "skills": 0.5,
+    "title": 0.95
+  },
+  "credential_id": "6I8PLB6YZKB2",
+  "expiry_date": null,
+  "id": "ff12df909d4b",
+  "issue_date": "2026-03-07",
+  "issuer": "Google",
+  "issues": [],
+  "kind": "professional-certificate",
+  "language": "en",
+  "original": null,
+  "parents": [],
+  "skills": [
+    "Gestión de proyectos"
+  ],
+  "source": {
+    "name": null,
+    "sha256": "ff12df909d4b1c559a9774588d52ddafa69a1641b85d52790db8d0def952675c",
+    "type": "url",
+    "url": "https://www.coursera.org/account/accomplishments/professional-cert/6I8PLB6YZKB2"
+  },
+  "status": "ok",
+  "summary": "Certificado profesional de 7 cursos de Google en Coursera.",
+  "thumbnail": null,
+  "title": "Google Project Management",
+  "verification_url": "https://www.coursera.org/account/accomplishments/professional-cert/6I8PLB6YZKB2"
+}

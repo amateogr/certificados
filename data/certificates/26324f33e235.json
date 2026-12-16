@@ -1,0 +1,40 @@
+{
+  "added_at": "2026-12-15",
+  "category": "Ingeniería de software",
+  "confidence": {
+    "category": 0.8,
+    "expiry_date": 0.9,
+    "issue_date": 0.95,
+    "issuer": 0.95,
+    "skills": 0.5,
+    "title": 0.95
+  },
+  "credential_id": "6DSL5YHP40IH",
+  "expiry_date": null,
+  "id": "26324f33e235",
+  "issue_date": "2026-09-29",
+  "issuer": "Duke University",
+  "issues": [],
+  "kind": "course",
+  "language": "en",
+  "original": null,
+  "parents": [
+    "f35c5c4b0940"
+  ],
+  "skills": [
+    "Java",
+    "Ingeniería de software",
+    "Sistemas de recomendación"
+  ],
+  "source": {
+    "name": null,
+    "sha256": "26324f33e23536745f071948f6b7c9e2f187e01b7aec9bd2c0e3b38d37458ace",
+    "type": "url",
+    "url": "https://www.coursera.org/account/accomplishments/verify/6DSL5YHP40IH"
+  },
+  "status": "ok",
+  "summary": "Curso de Duke University en Coursera.",
+  "thumbnail": null,
+  "title": "Java Programming: Build a Recommendation System",
+  "verification_url": "https://www.coursera.org/account/accomplishments/verify/6DSL5YHP40IH"
+}

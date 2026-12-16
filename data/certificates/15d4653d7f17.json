@@ -1,0 +1,36 @@
+{
+  "added_at": "2026-12-15",
+  "category": "Competencias y concursos",
+  "confidence": {
+    "category": 0.8,
+    "expiry_date": 0.9,
+    "issue_date": 0.95,
+    "issuer": 0.95,
+    "skills": 0.5,
+    "title": 0.95
+  },
+  "credential_id": null,
+  "expiry_date": null,
+  "id": "15d4653d7f17",
+  "issue_date": "2024",
+  "issuer": "Olimpiada Mexicana de Matemáticas (Colima)",
+  "issues": [],
+  "kind": "recognition",
+  "language": "es",
+  "original": null,
+  "parents": [],
+  "skills": [
+    "Matemáticas de olimpiada"
+  ],
+  "source": {
+    "name": "CV-reconocimiento",
+    "sha256": "15d4653d7f17d08351942ca533ae21e516e192f33f2f932fc50112f28ef71085",
+    "type": "file",
+    "url": null
+  },
+  "status": "ok",
+  "summary": "Preselección estatal en 2023 y 2024.",
+  "thumbnail": null,
+  "title": "Preselección estatal, Olimpiada Mexicana de Matemáticas",
+  "verification_url": null
+}

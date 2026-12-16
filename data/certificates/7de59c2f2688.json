@@ -1,0 +1,37 @@
+{
+  "added_at": "2026-12-15",
+  "category": "Ciberseguridad",
+  "confidence": {
+    "category": 0.8,
+    "expiry_date": 0.9,
+    "issue_date": 0.9,
+    "issuer": 0.95,
+    "skills": 0.5,
+    "title": 0.98
+  },
+  "credential_id": "VQJ3Y9ORQWYA",
+  "expiry_date": null,
+  "id": "7de59c2f2688",
+  "issue_date": "2026-12-15",
+  "issuer": "IBM",
+  "issues": [],
+  "kind": "course",
+  "language": "en",
+  "original": "originals/7de59c2f2688.pdf",
+  "parents": [],
+  "skills": [
+    "IA generativa",
+    "Ciberseguridad"
+  ],
+  "source": {
+    "name": "Coursera_VQJ3Y9ORQWYA.pdf",
+    "sha256": "7de59c2f26888e25bf282d6ce1cce8f42e48b17172823da1852e357916407cc5",
+    "type": "file",
+    "url": null
+  },
+  "status": "ok",
+  "summary": "Curso en línea autorizado por IBM e impartido a través de Coursera.",
+  "thumbnail": "thumbs/7de59c2f2688.webp",
+  "title": "Generative AI: Boost Your Cybersecurity Career",
+  "verification_url": "https://coursera.org/verify/VQJ3Y9ORQWYA"
+}

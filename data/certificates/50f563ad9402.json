@@ -1,0 +1,36 @@
+{
+  "added_at": "2026-12-15",
+  "category": "Finanzas y economía",
+  "confidence": {
+    "category": 0.8,
+    "expiry_date": 0.9,
+    "issue_date": 0.95,
+    "issuer": 0.95,
+    "skills": 0.5,
+    "title": 0.95
+  },
+  "credential_id": "JP0Q3BUXX032",
+  "expiry_date": null,
+  "id": "50f563ad9402",
+  "issue_date": "2026-05-22",
+  "issuer": "Duke University",
+  "issues": [],
+  "kind": "course",
+  "language": "en",
+  "original": null,
+  "parents": [],
+  "skills": [
+    "Finanzas conductuales"
+  ],
+  "source": {
+    "name": null,
+    "sha256": "50f563ad9402fe26db619513d16facd367c23194926413ddf46560d866fdc84b",
+    "type": "url",
+    "url": "https://www.coursera.org/account/accomplishments/verify/JP0Q3BUXX032"
+  },
+  "status": "ok",
+  "summary": "Curso de Duke University en Coursera.",
+  "thumbnail": null,
+  "title": "Behavioral Finance",
+  "verification_url": "https://www.coursera.org/account/accomplishments/verify/JP0Q3BUXX032"
+}

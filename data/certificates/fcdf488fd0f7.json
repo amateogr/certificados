@@ -1,0 +1,38 @@
+{
+  "added_at": "2026-12-15",
+  "category": "Negocios",
+  "confidence": {
+    "category": 0.8,
+    "expiry_date": 0.9,
+    "issue_date": 0.95,
+    "issuer": 0.95,
+    "skills": 0.5,
+    "title": 0.95
+  },
+  "credential_id": "GNAM7YS9GU7N",
+  "expiry_date": null,
+  "id": "fcdf488fd0f7",
+  "issue_date": "2026-02-24",
+  "issuer": "Google",
+  "issues": [],
+  "kind": "course",
+  "language": "en",
+  "original": null,
+  "parents": [
+    "ff12df909d4b"
+  ],
+  "skills": [
+    "Gestión de proyectos"
+  ],
+  "source": {
+    "name": null,
+    "sha256": "fcdf488fd0f74ca665aa4dfc6cfa70a760790f0452a768bd1ad57d27b7e36f84",
+    "type": "url",
+    "url": "https://www.coursera.org/account/accomplishments/verify/GNAM7YS9GU7N"
+  },
+  "status": "ok",
+  "summary": "Curso de Google en Coursera.",
+  "thumbnail": null,
+  "title": "Project Execution: Running the Project",
+  "verification_url": "https://www.coursera.org/account/accomplishments/verify/GNAM7YS9GU7N"
+}

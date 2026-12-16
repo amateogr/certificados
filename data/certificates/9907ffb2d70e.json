@@ -1,0 +1,38 @@
+{
+  "added_at": "2026-12-15",
+  "category": "Ciberseguridad",
+  "confidence": {
+    "category": 0.8,
+    "expiry_date": 0.9,
+    "issue_date": 0.95,
+    "issuer": 0.95,
+    "skills": 0.5,
+    "title": 0.95
+  },
+  "credential_id": "d4ebf5d0-2537-4e76-b5bb-a3d0a2590531",
+  "expiry_date": null,
+  "id": "9907ffb2d70e",
+  "issue_date": null,
+  "issuer": "Cisco Networking Academy",
+  "issues": [],
+  "kind": "badge",
+  "language": "en",
+  "original": null,
+  "parents": [],
+  "skills": [
+    "Redes",
+    "Seguridad de redes",
+    "Ciberseguridad"
+  ],
+  "source": {
+    "name": null,
+    "sha256": "9907ffb2d70e143d645c7d98a910076c50c844af0ee71fffa9368eac9520efd6",
+    "type": "url",
+    "url": "https://www.credly.com/badges/d4ebf5d0-2537-4e76-b5bb-a3d0a2590531"
+  },
+  "status": "ok",
+  "summary": "Insignia de Cisco Networking Academy en Credly.",
+  "thumbnail": null,
+  "title": "Introduction to Cybersecurity",
+  "verification_url": "https://www.credly.com/badges/d4ebf5d0-2537-4e76-b5bb-a3d0a2590531"
+}

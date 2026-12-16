@@ -1,0 +1,36 @@
+{
+  "added_at": "2026-12-15",
+  "category": "Matemáticas y estadística",
+  "confidence": {
+    "category": 0.8,
+    "expiry_date": 0.9,
+    "issue_date": 0.95,
+    "issuer": 0.95,
+    "skills": 0.5,
+    "title": 0.95
+  },
+  "credential_id": "QO73TE2E7LB4",
+  "expiry_date": null,
+  "id": "b324bc1cf5a0",
+  "issue_date": "2026-06-30",
+  "issuer": "Johns Hopkins University",
+  "issues": [],
+  "kind": "specialization",
+  "language": "en",
+  "original": null,
+  "parents": [],
+  "skills": [
+    "Álgebra"
+  ],
+  "source": {
+    "name": null,
+    "sha256": "b324bc1cf5a0c5a18c8ff4d4ccd7ec3e9b45d6cd2cdebfebbfd2f0ac4a7c2004",
+    "type": "url",
+    "url": "https://www.coursera.org/account/accomplishments/specialization/QO73TE2E7LB4"
+  },
+  "status": "ok",
+  "summary": "Especialización de 3 cursos de Johns Hopkins University en Coursera.",
+  "thumbnail": null,
+  "title": "Algebra: Elementary to Advanced",
+  "verification_url": "https://www.coursera.org/account/accomplishments/specialization/QO73TE2E7LB4"
+}

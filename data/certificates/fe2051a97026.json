@@ -1,0 +1,39 @@
+{
+  "added_at": "2026-12-15",
+  "category": "Matemáticas y estadística",
+  "confidence": {
+    "category": 0.8,
+    "expiry_date": 0.9,
+    "issue_date": 0.95,
+    "issuer": 0.95,
+    "skills": 0.5,
+    "title": 0.95
+  },
+  "credential_id": "56U5Z7TM9FG9",
+  "expiry_date": null,
+  "id": "fe2051a97026",
+  "issue_date": "2026-06-28",
+  "issuer": "UC San Diego",
+  "issues": [],
+  "kind": "course",
+  "language": "en",
+  "original": null,
+  "parents": [
+    "623e1829848a"
+  ],
+  "skills": [
+    "Optimización",
+    "Algoritmos"
+  ],
+  "source": {
+    "name": null,
+    "sha256": "fe2051a970265a39469f5a74279ab2366650fe9a87ea8e24bc700eb9e68fd65d",
+    "type": "url",
+    "url": "https://www.coursera.org/account/accomplishments/verify/56U5Z7TM9FG9"
+  },
+  "status": "ok",
+  "summary": "Curso de UC San Diego en Coursera.",
+  "thumbnail": null,
+  "title": "Delivery Problem",
+  "verification_url": "https://www.coursera.org/account/accomplishments/verify/56U5Z7TM9FG9"
+}

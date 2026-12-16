@@ -1,0 +1,36 @@
+{
+  "added_at": "2026-12-15",
+  "category": "Idiomas",
+  "confidence": {
+    "category": 0.8,
+    "expiry_date": 0.9,
+    "issue_date": 0.95,
+    "issuer": 0.95,
+    "skills": 0.5,
+    "title": 0.95
+  },
+  "credential_id": "FVFRUU923S62",
+  "expiry_date": null,
+  "id": "095c055c64b5",
+  "issue_date": "2026-07-17",
+  "issuer": "Università di Napoli Federico II",
+  "issues": [],
+  "kind": "course",
+  "language": "fr",
+  "original": null,
+  "parents": [],
+  "skills": [
+    "Francés"
+  ],
+  "source": {
+    "name": null,
+    "sha256": "095c055c64b52961611de742c5e412c52f72a28ae8e80534674dff039babca66",
+    "type": "url",
+    "url": "https://www.coursera.org/account/accomplishments/verify/FVFRUU923S62"
+  },
+  "status": "ok",
+  "summary": "Curso de Università di Napoli Federico II en Coursera.",
+  "thumbnail": null,
+  "title": "Français Débutant A1",
+  "verification_url": "https://www.coursera.org/account/accomplishments/verify/FVFRUU923S62"
+}

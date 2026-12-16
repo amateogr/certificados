@@ -1,0 +1,36 @@
+{
+  "added_at": "2026-12-15",
+  "category": "Idiomas",
+  "confidence": {
+    "category": 0.8,
+    "expiry_date": 0.9,
+    "issue_date": 0.95,
+    "issuer": 0.95,
+    "skills": 0.5,
+    "title": 0.95
+  },
+  "credential_id": null,
+  "expiry_date": null,
+  "id": "35711d78bfbd",
+  "issue_date": "2026-08-05",
+  "issuer": "Busuu",
+  "issues": [],
+  "kind": "certificate",
+  "language": "en",
+  "original": "originals/35711d78bfbd.pdf",
+  "parents": [],
+  "skills": [
+    "Francés"
+  ],
+  "source": {
+    "name": "Anexo-09.pdf",
+    "sha256": "35711d78bfbdbd892ec20553b5940fb32cdac5b72bd4a1def7f4e8d2418dc4ab",
+    "type": "file",
+    "url": null
+  },
+  "status": "ok",
+  "summary": "Certificado de nivel A1 de francés, nota A+ (100%).",
+  "thumbnail": "thumbs/35711d78bfbd.webp",
+  "title": "Busuu: Francés A1",
+  "verification_url": null
+}

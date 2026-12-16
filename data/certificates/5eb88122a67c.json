@@ -1,0 +1,36 @@
+{
+  "added_at": "2026-12-15",
+  "category": "Idiomas",
+  "confidence": {
+    "category": 0.8,
+    "expiry_date": 0.9,
+    "issue_date": 0.95,
+    "issuer": 0.95,
+    "skills": 0.5,
+    "title": 0.95
+  },
+  "credential_id": "AXOP4OED7YWE",
+  "expiry_date": null,
+  "id": "5eb88122a67c",
+  "issue_date": "2026-12-10",
+  "issuer": "University of Pennsylvania",
+  "issues": [],
+  "kind": "course",
+  "language": "en",
+  "original": null,
+  "parents": [],
+  "skills": [
+    "Inglés técnico"
+  ],
+  "source": {
+    "name": null,
+    "sha256": "5eb88122a67c968715343cbd3b6a875a5eed63f62aecd0ece22f24197fe76de8",
+    "type": "url",
+    "url": "https://www.coursera.org/account/accomplishments/verify/AXOP4OED7YWE"
+  },
+  "status": "ok",
+  "summary": "Curso de University of Pennsylvania en Coursera.",
+  "thumbnail": null,
+  "title": "English for Science, Technology, Engineering, and Mathematics",
+  "verification_url": "https://www.coursera.org/account/accomplishments/verify/AXOP4OED7YWE"
+}

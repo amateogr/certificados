@@ -1,0 +1,36 @@
+{
+  "added_at": "2026-12-15",
+  "category": "Negocios",
+  "confidence": {
+    "category": 0.8,
+    "expiry_date": 0.9,
+    "issue_date": 0.95,
+    "issuer": 0.95,
+    "skills": 0.5,
+    "title": 0.95
+  },
+  "credential_id": "V2475W7IJCMI",
+  "expiry_date": null,
+  "id": "a28632c66674",
+  "issue_date": "2026-03-12",
+  "issuer": "Wharton (Univ. of Pennsylvania)",
+  "issues": [],
+  "kind": "course",
+  "language": "en",
+  "original": null,
+  "parents": [],
+  "skills": [
+    "Capital humano"
+  ],
+  "source": {
+    "name": null,
+    "sha256": "a28632c666743608dc5f0128fd05bd8141af3763e7122457d63a7816ac5ae941",
+    "type": "url",
+    "url": "https://www.coursera.org/account/accomplishments/verify/V2475W7IJCMI"
+  },
+  "status": "ok",
+  "summary": "Curso de Wharton (Univ. of Pennsylvania) en Coursera.",
+  "thumbnail": null,
+  "title": "Managing Social and Human Capital",
+  "verification_url": "https://www.coursera.org/account/accomplishments/verify/V2475W7IJCMI"
+}

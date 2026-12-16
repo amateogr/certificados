@@ -1,0 +1,37 @@
+{
+  "added_at": "2026-12-15",
+  "category": "Matemáticas y estadística",
+  "confidence": {
+    "category": 0.8,
+    "expiry_date": 0.9,
+    "issue_date": 0.95,
+    "issuer": 0.95,
+    "skills": 0.5,
+    "title": 0.95
+  },
+  "credential_id": "E0K0WL5D7Y9H",
+  "expiry_date": null,
+  "id": "2eee8ae86401",
+  "issue_date": "2026-06-14",
+  "issuer": "Imperial College London",
+  "issues": [],
+  "kind": "course",
+  "language": "en",
+  "original": null,
+  "parents": [],
+  "skills": [
+    "Álgebra lineal",
+    "Álgebra"
+  ],
+  "source": {
+    "name": null,
+    "sha256": "2eee8ae86401a291cecbe57605c57d77303271a450838fe70a2b41bb996b4344",
+    "type": "url",
+    "url": "https://www.coursera.org/account/accomplishments/verify/E0K0WL5D7Y9H"
+  },
+  "status": "ok",
+  "summary": "Curso de Imperial College London en Coursera.",
+  "thumbnail": null,
+  "title": "Mathematics for Machine Learning: Linear Algebra",
+  "verification_url": "https://www.coursera.org/account/accomplishments/verify/E0K0WL5D7Y9H"
+}

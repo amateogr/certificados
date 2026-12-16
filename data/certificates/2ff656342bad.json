@@ -1,0 +1,38 @@
+{
+  "added_at": "2026-12-15",
+  "category": "Matemáticas y estadística",
+  "confidence": {
+    "category": 0.8,
+    "expiry_date": 0.9,
+    "issue_date": 0.95,
+    "issuer": 0.95,
+    "skills": 0.5,
+    "title": 0.95
+  },
+  "credential_id": "2MLWH4Z5NM2M",
+  "expiry_date": null,
+  "id": "2ff656342bad",
+  "issue_date": "2026-06-25",
+  "issuer": "UC San Diego",
+  "issues": [],
+  "kind": "course",
+  "language": "en",
+  "original": null,
+  "parents": [
+    "623e1829848a"
+  ],
+  "skills": [
+    "Teoría de grafos"
+  ],
+  "source": {
+    "name": null,
+    "sha256": "2ff656342badfb1f638a5b370e6ab546324bc87cafdfeef38250813f61422098",
+    "type": "url",
+    "url": "https://www.coursera.org/account/accomplishments/verify/2MLWH4Z5NM2M"
+  },
+  "status": "ok",
+  "summary": "Curso de UC San Diego en Coursera.",
+  "thumbnail": null,
+  "title": "Introduction to Graph Theory",
+  "verification_url": "https://www.coursera.org/account/accomplishments/verify/2MLWH4Z5NM2M"
+}

@@ -1,0 +1,36 @@
+{
+  "added_at": "2026-12-15",
+  "category": "Ingeniería de software",
+  "confidence": {
+    "category": 0.8,
+    "expiry_date": 0.9,
+    "issue_date": 0.95,
+    "issuer": 0.95,
+    "skills": 0.5,
+    "title": 0.95
+  },
+  "credential_id": "26761322fe6f",
+  "expiry_date": null,
+  "id": "8977f78e9e06",
+  "issue_date": "2026-07-31",
+  "issuer": "HackerRank",
+  "issues": [],
+  "kind": "certificate",
+  "language": "en",
+  "original": null,
+  "parents": [],
+  "skills": [
+    "JavaScript"
+  ],
+  "source": {
+    "name": null,
+    "sha256": "8977f78e9e063544249dd95efd9458914450c3c01964b52bafd271a33a992577",
+    "type": "url",
+    "url": "https://www.hackerrank.com/certificates/26761322fe6f"
+  },
+  "status": "ok",
+  "summary": "Certificado de HackerRank en HackerRank.",
+  "thumbnail": null,
+  "title": "JavaScript (Basic)",
+  "verification_url": "https://www.hackerrank.com/certificates/26761322fe6f"
+}

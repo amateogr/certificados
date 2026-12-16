@@ -1,0 +1,36 @@
+{
+  "added_at": "2026-12-15",
+  "category": "Matemáticas y estadística",
+  "confidence": {
+    "category": 0.8,
+    "expiry_date": 0.9,
+    "issue_date": 0.95,
+    "issuer": 0.95,
+    "skills": 0.5,
+    "title": 0.95
+  },
+  "credential_id": null,
+  "expiry_date": null,
+  "id": "35080300beb0",
+  "issue_date": "2023",
+  "issuer": "Comité Estatal de Olimpiadas de Colima",
+  "issues": [],
+  "kind": "course",
+  "language": "es",
+  "original": null,
+  "parents": [],
+  "skills": [
+    "Combinatoria"
+  ],
+  "source": {
+    "name": "CV-reconocimiento",
+    "sha256": "35080300beb0f9047c91df9de94601ab4ff964acf4e7bdb359e5049fb1cca2d8",
+    "type": "file",
+    "url": null
+  },
+  "status": "ok",
+  "summary": "Curso intensivo de 14 horas.",
+  "thumbnail": null,
+  "title": "Curso intensivo de Combinatoria (14 h)",
+  "verification_url": null
+}

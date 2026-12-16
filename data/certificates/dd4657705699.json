@@ -1,0 +1,39 @@
+{
+  "added_at": "2026-12-15",
+  "category": "Ciberseguridad",
+  "confidence": {
+    "category": 0.8,
+    "expiry_date": 0.9,
+    "issue_date": 0.95,
+    "issuer": 0.95,
+    "skills": 0.5,
+    "title": 0.95
+  },
+  "credential_id": "ORNHV4YEM90S",
+  "expiry_date": null,
+  "id": "dd4657705699",
+  "issue_date": "2026-11-14",
+  "issuer": "Google",
+  "issues": [],
+  "kind": "course",
+  "language": "en",
+  "original": null,
+  "parents": [
+    "3f3bd445bd39"
+  ],
+  "skills": [
+    "Python",
+    "Ciberseguridad"
+  ],
+  "source": {
+    "name": null,
+    "sha256": "dd465770569953106915dc03c313e24fadd14e96dc8dcf088295ebb2815f8d5f",
+    "type": "url",
+    "url": "https://www.coursera.org/account/accomplishments/verify/ORNHV4YEM90S"
+  },
+  "status": "ok",
+  "summary": "Curso de Google en Coursera.",
+  "thumbnail": null,
+  "title": "Automate Cybersecurity Tasks with Python",
+  "verification_url": "https://www.coursera.org/account/accomplishments/verify/ORNHV4YEM90S"
+}

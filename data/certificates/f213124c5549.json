@@ -1,0 +1,41 @@
+{
+  "added_at": "2026-12-15",
+  "category": "Ingeniería de software",
+  "confidence": {
+    "category": 0.8,
+    "expiry_date": 0.9,
+    "issue_date": 0.95,
+    "issuer": 0.95,
+    "skills": 0.5,
+    "title": 0.95
+  },
+  "credential_id": "28FGWLWRVQ33",
+  "expiry_date": null,
+  "id": "f213124c5549",
+  "issue_date": "2026-08-06",
+  "issuer": "Duke University",
+  "issues": [],
+  "kind": "course",
+  "language": "en",
+  "original": null,
+  "parents": [
+    "f35c5c4b0940"
+  ],
+  "skills": [
+    "JavaScript",
+    "CSS",
+    "HTML",
+    "Ingeniería de software"
+  ],
+  "source": {
+    "name": null,
+    "sha256": "f213124c55498c92913a4ecc7731df5959f757ced5d75384848116346d8b179a",
+    "type": "url",
+    "url": "https://www.coursera.org/account/accomplishments/verify/28FGWLWRVQ33"
+  },
+  "status": "ok",
+  "summary": "Curso de Duke University en Coursera.",
+  "thumbnail": null,
+  "title": "Programming Foundations with JavaScript, HTML and CSS",
+  "verification_url": "https://www.coursera.org/account/accomplishments/verify/28FGWLWRVQ33"
+}

@@ -1,0 +1,37 @@
+{
+  "added_at": "2026-12-15",
+  "category": "Matemáticas y estadística",
+  "confidence": {
+    "category": 0.8,
+    "expiry_date": 0.9,
+    "issue_date": 0.95,
+    "issuer": 0.95,
+    "skills": 0.5,
+    "title": 0.95
+  },
+  "credential_id": "3V77Y985SXEX",
+  "expiry_date": null,
+  "id": "623e1829848a",
+  "issue_date": "2026-06-28",
+  "issuer": "UC San Diego / HSE University",
+  "issues": [],
+  "kind": "specialization",
+  "language": "en",
+  "original": null,
+  "parents": [],
+  "skills": [
+    "Matemática discreta",
+    "Razonamiento matemático"
+  ],
+  "source": {
+    "name": null,
+    "sha256": "623e1829848a988a538baf638d736122f4c13f5ba501629ea83667187fa51f6a",
+    "type": "url",
+    "url": "https://www.coursera.org/account/accomplishments/specialization/3V77Y985SXEX"
+  },
+  "status": "ok",
+  "summary": "Especialización de 5 cursos de UC San Diego / HSE University en Coursera.",
+  "thumbnail": null,
+  "title": "Introduction to Discrete Mathematics for Computer Science",
+  "verification_url": "https://www.coursera.org/account/accomplishments/specialization/3V77Y985SXEX"
+}

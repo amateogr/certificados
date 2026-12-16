@@ -1,0 +1,37 @@
+{
+  "added_at": "2026-12-15",
+  "category": "Ingeniería de software",
+  "confidence": {
+    "category": 0.8,
+    "expiry_date": 0.9,
+    "issue_date": 0.95,
+    "issuer": 0.95,
+    "skills": 0.5,
+    "title": 0.95
+  },
+  "credential_id": "0235e1eca01c",
+  "expiry_date": null,
+  "id": "5d433e1bb24d",
+  "issue_date": "2026-08-03",
+  "issuer": "HackerRank",
+  "issues": [],
+  "kind": "certificate",
+  "language": "en",
+  "original": null,
+  "parents": [],
+  "skills": [
+    "SQL",
+    "Bases de datos"
+  ],
+  "source": {
+    "name": null,
+    "sha256": "5d433e1bb24d888fcbec52a384030d41cc513b052177605b28ac56a771e094c9",
+    "type": "url",
+    "url": "https://www.hackerrank.com/certificates/0235e1eca01c"
+  },
+  "status": "ok",
+  "summary": "Certificado de HackerRank en HackerRank.",
+  "thumbnail": null,
+  "title": "SQL (Intermediate)",
+  "verification_url": "https://www.hackerrank.com/certificates/0235e1eca01c"
+}

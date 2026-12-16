@@ -1,0 +1,38 @@
+{
+  "added_at": "2026-12-15",
+  "category": "Negocios",
+  "confidence": {
+    "category": 0.8,
+    "expiry_date": 0.9,
+    "issue_date": 0.95,
+    "issuer": 0.95,
+    "skills": 0.5,
+    "title": 0.95
+  },
+  "credential_id": "Y4HJ40KQ7JYG",
+  "expiry_date": null,
+  "id": "c84714dc86e8",
+  "issue_date": "2026-09-16",
+  "issuer": "University of Colorado Boulder",
+  "issues": [],
+  "kind": "course",
+  "language": "en",
+  "original": null,
+  "parents": [
+    "0222979a1409"
+  ],
+  "skills": [
+    "Marketing"
+  ],
+  "source": {
+    "name": null,
+    "sha256": "c84714dc86e8e4a0cf18a1b735f5b3e8ff9e45ecb88b495e2d88664430f85ece",
+    "type": "url",
+    "url": "https://www.coursera.org/account/accomplishments/verify/Y4HJ40KQ7JYG"
+  },
+  "status": "ok",
+  "summary": "Curso de University of Colorado Boulder en Coursera.",
+  "thumbnail": null,
+  "title": "International Marketing and Management",
+  "verification_url": "https://www.coursera.org/account/accomplishments/verify/Y4HJ40KQ7JYG"
+}

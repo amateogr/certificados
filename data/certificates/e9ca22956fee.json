@@ -1,0 +1,38 @@
+{
+  "added_at": "2026-12-15",
+  "category": "Humanidades y derecho",
+  "confidence": {
+    "category": 0.8,
+    "expiry_date": 0.9,
+    "issue_date": 0.95,
+    "issuer": 0.95,
+    "skills": 0.5,
+    "title": 0.95
+  },
+  "credential_id": "UIRUT6G04RGZ",
+  "expiry_date": null,
+  "id": "e9ca22956fee",
+  "issue_date": "2026-09-02",
+  "issuer": "Arizona State University",
+  "issues": [],
+  "kind": "course",
+  "language": "en",
+  "original": null,
+  "parents": [
+    "6fb2ed859024"
+  ],
+  "skills": [
+    "Pensamiento crítico"
+  ],
+  "source": {
+    "name": null,
+    "sha256": "e9ca22956feeaeb1e22ea0f68db64bc488dac8467520bdfd1779c64da35d4ac8",
+    "type": "url",
+    "url": "https://www.coursera.org/account/accomplishments/verify/UIRUT6G04RGZ"
+  },
+  "status": "ok",
+  "summary": "Curso de Arizona State University en Coursera.",
+  "thumbnail": null,
+  "title": "Foundations in Critical Thinking",
+  "verification_url": "https://www.coursera.org/account/accomplishments/verify/UIRUT6G04RGZ"
+}

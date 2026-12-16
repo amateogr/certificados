@@ -1,0 +1,36 @@
+{
+  "added_at": "2026-12-15",
+  "category": "Idiomas",
+  "confidence": {
+    "category": 0.8,
+    "expiry_date": 0.9,
+    "issue_date": 0.95,
+    "issuer": 0.95,
+    "skills": 0.5,
+    "title": 0.95
+  },
+  "credential_id": null,
+  "expiry_date": null,
+  "id": "2e4b731446a4",
+  "issue_date": "2026-08-06",
+  "issuer": "Busuu",
+  "issues": [],
+  "kind": "certificate",
+  "language": "en",
+  "original": "originals/2e4b731446a4.pdf",
+  "parents": [],
+  "skills": [
+    "Italiano"
+  ],
+  "source": {
+    "name": "Anexo-11.pdf",
+    "sha256": "2e4b731446a4f9f21a974cdd0b4350abd9bad444fe040e106cbebb24bc1bd3cb",
+    "type": "file",
+    "url": null
+  },
+  "status": "ok",
+  "summary": "Certificado de nivel A1 de italiano, nota A+ (100%).",
+  "thumbnail": "thumbs/2e4b731446a4.webp",
+  "title": "Busuu: Italiano A1",
+  "verification_url": null
+}

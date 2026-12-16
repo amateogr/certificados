@@ -1,0 +1,36 @@
+{
+  "added_at": "2026-12-15",
+  "category": "Matemáticas y estadística",
+  "confidence": {
+    "category": 0.8,
+    "expiry_date": 0.9,
+    "issue_date": 0.95,
+    "issuer": 0.95,
+    "skills": 0.5,
+    "title": 0.95
+  },
+  "credential_id": "RXFSNB7GXO1U",
+  "expiry_date": null,
+  "id": "ddbb56c2c8a3",
+  "issue_date": "2026-08-02",
+  "issuer": "Johns Hopkins University",
+  "issues": [],
+  "kind": "course",
+  "language": "en",
+  "original": null,
+  "parents": [],
+  "skills": [
+    "Cálculo"
+  ],
+  "source": {
+    "name": null,
+    "sha256": "ddbb56c2c8a3848229b5bcf77b51f0b00e11d86ca85a78f028b8f9f334b96b46",
+    "type": "url",
+    "url": "https://www.coursera.org/account/accomplishments/verify/RXFSNB7GXO1U"
+  },
+  "status": "ok",
+  "summary": "Curso de Johns Hopkins University en Coursera.",
+  "thumbnail": null,
+  "title": "Calculus through Data & Modeling: Limits & Derivatives",
+  "verification_url": "https://www.coursera.org/account/accomplishments/verify/RXFSNB7GXO1U"
+}

@@ -1,0 +1,216 @@
+"""Command line entry point used by the GitHub Actions pipeline."""
+from __future__ import annotations
+
+import argparse
+import json
+import os
+import re
+import shutil
+import sys
+from pathlib import Path
+
+from .config import load_config
+from .extract import ExtractionError, extract_certificate
+from .llm import LLMError, make_provider
+from .netguard import FetchError, UnsafeURL, safe_fetch
+from .sanitize import clean_text
+from .sources import SourceError, load_file, load_url
+from .store import Store
+
+MAX_ISSUE_URLS = 5
+_URL = re.compile(r"https://[^\s<>\"'\])]+")
+EXPECTED_ERRORS = (SourceError, ExtractionError, LLMError, UnsafeURL, FetchError)
+
+
+def extract_urls(body: str) -> list[str]:
+    seen: dict[str, None] = {}
+    for m in _URL.findall(body or ""):
+        seen.setdefault(m.rstrip(".,;:!?"), None)
+    return list(seen)[:MAX_ISSUE_URLS]
+
+
+class Pipeline:
+    def __init__(self, root: Path, cfg: dict, env: dict, provider_factory, fetch):
+        self.root, self.cfg, self.env = root, cfg, env
+        self.store = Store(root)
+        self._factory, self._provider = provider_factory, None
+        self.fetch = fetch or safe_fetch
+
+    @property
+    def provider(self):
+        if self._provider is None:
+            self._provider = self._factory(self.cfg["llm"], self.env)
+        return self._provider
+
+    def ingest(self, source, label: str) -> dict:
+        cid = source.sha256[:12]
+        if self.store.has(cid):
+            prev = self.store.load(cid)
+            return {"source": label, "status": "duplicate", "id": cid, "title": prev.get("title"),
+                    "issuer": prev.get("issuer"), "issues": []}
+        record = extract_certificate(source, self.provider, self.cfg)
+        saved = self.store.save(record, source.thumb_source, source.original, source.ext)
+        return {"source": label, "status": saved["status"], "id": cid, "title": saved["title"],
+                "issuer": saved["issuer"], "issues": saved["issues"]}
+
+    def guarded(self, label: str, fn) -> dict:
+        try:
+            return fn()
+        except EXPECTED_ERRORS as exc:
+            return {"source": label, "status": "failed", "id": None, "title": None, "issuer": None,
+                    "issues": [], "message": clean_text(str(exc), 300) or "error"}
+        except Exception as exc:  # never let one bad input stop the batch
+            return {"source": label, "status": "failed", "id": None, "title": None, "issuer": None,
+                    "issues": [], "message": f"unexpected error: {type(exc).__name__}"}
+
+
+def _comment(results: list[dict]) -> str:
+    if not results:
+        return "No encontré enlaces https válidos en este issue. Pega la URL pública del certificado."
+    lines = ["Resultado del procesamiento automático:\n"]
+    for r in results:
+        who = f"**{r['title']}** — {r['issuer']}" if r.get("title") else f"`{r['source']}`"
+        if r["status"] == "ok":
+            lines.append(f"- ✅ {who} (se publicará en el sitio)")
+        elif r["status"] == "needs-review":
+            why = "; ".join(r["issues"][:3]) or "confianza baja"
+            lines.append(f"- ⚠️ {who} guardado pero **sin publicar**: {why}. "
+                         f"Revisa `data/certificates/{r['id']}.json` y ejecuta `python -m certfolio approve {r['id']}`.")
+        elif r["status"] == "duplicate":
+            lines.append(f"- ♻️ {who} ya estaba registrado.")
+        else:
+            lines.append(f"- ❌ `{r['source']}`: {r.get('message', 'error')}")
+    return "\n".join(lines)
+
+
+def _write_outputs(root: Path, args, results: list[dict]) -> None:
+    if getattr(args, "report", None):
+        (root / args.report).write_text(json.dumps({"results": results}, ensure_ascii=False, indent=2), "utf-8")
+    if getattr(args, "comment_file", None):
+        (root / args.comment_file).write_text(_comment(results), "utf-8")
+
+
+def cmd_ingest_inbox(p: Pipeline, args) -> int:
+    inbox = p.root / "inbox"
+    failed_dir = inbox / "failed"
+    results = []
+    files = sorted(f for f in inbox.iterdir() if not f.name.startswith(".") and f.name.lower() != "readme.md"
+                   and (f.is_file() or f.is_symlink())) if inbox.exists() else []
+    if files:
+        p.provider  # fail fast on missing credentials, before any file is touched
+    for f in files:
+        res = p.guarded(f.name, lambda f=f: p.ingest(load_file(f, p.cfg["limits"]), f.name))
+        results.append(res)
+        if res["status"] == "failed":
+            failed_dir.mkdir(exist_ok=True)
+            note = failed_dir / (f.name + ".error.txt")
+            note.write_text(res.get("message", "error") + "\n", "utf-8")
+            shutil.move(str(f), failed_dir / f.name) if not f.is_symlink() else f.unlink()
+        else:
+            f.unlink()
+    _write_outputs(p.root, args, results)
+    return 0
+
+
+def _ingest_urls(p: Pipeline, urls: list[str]) -> list[dict]:
+    if urls:
+        p.provider  # fail fast on missing credentials
+    return [
+        p.guarded(u, lambda u=u: p.ingest(load_url(u, p.cfg["limits"], p.cfg["url_allowlist"], fetch=p.fetch), u))
+        for u in urls
+    ]
+
+
+def cmd_ingest_url(p: Pipeline, args) -> int:
+    _write_outputs(p.root, args, _ingest_urls(p, args.urls))
+    return 0
+
+
+def cmd_ingest_issue(p: Pipeline, args) -> int:
+    body = p.env.get(args.body_env, "")
+    _write_outputs(p.root, args, _ingest_urls(p, extract_urls(body)))
+    return 0
+
+
+def cmd_build(p: Pipeline, args) -> int:
+    site = p.root / "site"
+    if not site.is_dir():
+        print("error: site/ directory not found", file=sys.stderr)
+        return 2
+    out = (p.root / args.out).resolve()
+    if out in (p.root.resolve(), site.resolve()) or p.root.resolve() in out.parents and out.name in ("data", "inbox", "certfolio"):
+        print("error: refusing to build into a source directory", file=sys.stderr)
+        return 2
+    shutil.copytree(site, out, dirs_exist_ok=True)
+    store = Store(Path(args.data_root) if args.data_root else p.root)
+    index = store.build_index(out, p.cfg["publish_originals"], p.cfg["site"], demo=args.demo)
+    print(f"built {index['meta']['count']} certificate(s) into {out}")
+    return 0
+
+
+def cmd_approve(p: Pipeline, args) -> int:
+    try:
+        p.store.set_status(args.id, "ok")
+    except (ValueError, FileNotFoundError) as exc:
+        print(f"error: {exc}", file=sys.stderr)
+        return 2
+    print(f"approved {args.id}")
+    return 0
+
+
+def cmd_list(p: Pipeline, args) -> int:
+    for r in p.store.load_all():
+        print(f"{r['id']}  {r['status']:<12} {r.get('issuer') or '-':<30} {r.get('title') or '-'}")
+    return 0
+
+
+def cmd_validate(p: Pipeline, args) -> int:
+    errors = p.store.validate_all()
+    for e in errors:
+        print(e, file=sys.stderr)
+    return 1 if errors else 0
+
+
+def build_parser() -> argparse.ArgumentParser:
+    ap = argparse.ArgumentParser(prog="certfolio")
+    sub = ap.add_subparsers(dest="cmd", required=True)
+
+    def outputs(sp):
+        sp.add_argument("--report")
+        sp.add_argument("--comment-file")
+
+    outputs(sub.add_parser("ingest-inbox"))
+    sp = sub.add_parser("ingest-url")
+    sp.add_argument("urls", nargs="+")
+    outputs(sp)
+    sp = sub.add_parser("ingest-issue")
+    sp.add_argument("--body-env", default="ISSUE_BODY")
+    outputs(sp)
+    sp = sub.add_parser("build")
+    sp.add_argument("--out", default="public")
+    sp.add_argument("--data-root")
+    sp.add_argument("--demo", action="store_true")
+    sp = sub.add_parser("approve")
+    sp.add_argument("id")
+    sub.add_parser("list")
+    sub.add_parser("validate")
+    return ap
+
+
+COMMANDS = {
+    "ingest-inbox": cmd_ingest_inbox, "ingest-url": cmd_ingest_url, "ingest-issue": cmd_ingest_issue,
+    "build": cmd_build, "approve": cmd_approve, "list": cmd_list, "validate": cmd_validate,
+}
+
+
+def main(argv=None, *, env=None, provider_factory=None, fetch=None, root=None) -> int:
+    args = build_parser().parse_args(argv)
+    root = Path(root or os.getcwd())
+    env = os.environ if env is None else env
+    cfg = load_config(root / "config.json")
+    pipe = Pipeline(root, cfg, env, provider_factory or (lambda c, e: make_provider(c, e)), fetch)
+    try:
+        return COMMANDS[args.cmd](pipe, args)
+    except LLMError as exc:  # configuration problem (e.g. missing token): abort the whole run
+        print(f"error: {exc}", file=sys.stderr)
+        return 1

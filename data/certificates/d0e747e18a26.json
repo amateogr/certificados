@@ -1,0 +1,36 @@
+{
+  "added_at": "2026-12-15",
+  "category": "Finanzas y economía",
+  "confidence": {
+    "category": 0.8,
+    "expiry_date": 0.9,
+    "issue_date": 0.95,
+    "issuer": 0.95,
+    "skills": 0.5,
+    "title": 0.95
+  },
+  "credential_id": "MYO68W6YBQZ4",
+  "expiry_date": null,
+  "id": "d0e747e18a26",
+  "issue_date": "2026-08-14",
+  "issuer": "Wharton (Univ. of Pennsylvania)",
+  "issues": [],
+  "kind": "course",
+  "language": "en",
+  "original": null,
+  "parents": [],
+  "skills": [
+    "Finanzas corporativas"
+  ],
+  "source": {
+    "name": null,
+    "sha256": "d0e747e18a262b6abca4637b36a4ca110d6999e15b7a405717d7c44dec78d56e",
+    "type": "url",
+    "url": "https://www.coursera.org/account/accomplishments/verify/MYO68W6YBQZ4"
+  },
+  "status": "ok",
+  "summary": "Curso de Wharton (Univ. of Pennsylvania) en Coursera.",
+  "thumbnail": null,
+  "title": "Introduction to Corporate Finance",
+  "verification_url": "https://www.coursera.org/account/accomplishments/verify/MYO68W6YBQZ4"
+}

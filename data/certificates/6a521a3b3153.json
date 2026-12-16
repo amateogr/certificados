@@ -1,0 +1,36 @@
+{
+  "added_at": "2026-12-15",
+  "category": "Negocios",
+  "confidence": {
+    "category": 0.8,
+    "expiry_date": 0.9,
+    "issue_date": 0.95,
+    "issuer": 0.95,
+    "skills": 0.5,
+    "title": 0.95
+  },
+  "credential_id": "ON146ANICPUI",
+  "expiry_date": null,
+  "id": "6a521a3b3153",
+  "issue_date": "2026-09-27",
+  "issuer": "Harvard Business School Online",
+  "issues": [],
+  "kind": "specialization",
+  "language": "en",
+  "original": null,
+  "parents": [],
+  "skills": [
+    "Estrategia empresarial"
+  ],
+  "source": {
+    "name": null,
+    "sha256": "6a521a3b31530362e86a919a0b047031ff4cabf7896cd7ef64874e86512f86d3",
+    "type": "url",
+    "url": "https://www.coursera.org/account/accomplishments/specialization/ON146ANICPUI"
+  },
+  "status": "ok",
+  "summary": "Especialización de 2 cursos de Harvard Business School Online en Coursera.",
+  "thumbnail": null,
+  "title": "Introduction to Business Strategy",
+  "verification_url": "https://www.coursera.org/account/accomplishments/specialization/ON146ANICPUI"
+}

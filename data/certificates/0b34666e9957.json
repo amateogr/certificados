@@ -1,0 +1,38 @@
+{
+  "added_at": "2026-12-15",
+  "category": "Ciberseguridad",
+  "confidence": {
+    "category": 0.8,
+    "expiry_date": 0.9,
+    "issue_date": 0.95,
+    "issuer": 0.95,
+    "skills": 0.5,
+    "title": 0.95
+  },
+  "credential_id": "HRK40BH8NA1P",
+  "expiry_date": null,
+  "id": "0b34666e9957",
+  "issue_date": "2026-05-03",
+  "issuer": "Google",
+  "issues": [],
+  "kind": "course",
+  "language": "en",
+  "original": null,
+  "parents": [
+    "3f3bd445bd39"
+  ],
+  "skills": [
+    "Ciberseguridad"
+  ],
+  "source": {
+    "name": null,
+    "sha256": "0b34666e9957569671a7a8e2437393633c34bf48ac32557af055964722d91fac",
+    "type": "url",
+    "url": "https://www.coursera.org/account/accomplishments/verify/HRK40BH8NA1P"
+  },
+  "status": "ok",
+  "summary": "Curso de Google en Coursera.",
+  "thumbnail": null,
+  "title": "Foundations of Cybersecurity",
+  "verification_url": "https://www.coursera.org/account/accomplishments/verify/HRK40BH8NA1P"
+}

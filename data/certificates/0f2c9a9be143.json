@@ -1,0 +1,37 @@
+{
+  "added_at": "2026-12-15",
+  "category": "Idiomas",
+  "confidence": {
+    "category": 0.8,
+    "expiry_date": 0.9,
+    "issue_date": 0.95,
+    "issuer": 0.95,
+    "skills": 0.5,
+    "title": 0.95
+  },
+  "credential_id": "JEXXFRF51Z9J",
+  "expiry_date": null,
+  "id": "0f2c9a9be143",
+  "issue_date": "2026-10-15",
+  "issuer": "University of California, Irvine",
+  "issues": [],
+  "kind": "specialization",
+  "language": "en",
+  "original": null,
+  "parents": [],
+  "skills": [
+    "TOEFL",
+    "Inglés académico"
+  ],
+  "source": {
+    "name": null,
+    "sha256": "0f2c9a9be14326092d59b930c2a6a088dd76c387d43102042232bc7c5f62a260",
+    "type": "url",
+    "url": "https://www.coursera.org/account/accomplishments/specialization/JEXXFRF51Z9J"
+  },
+  "status": "ok",
+  "summary": "Especialización de 3 cursos de University of California, Irvine en Coursera.",
+  "thumbnail": null,
+  "title": "TOEFL Preparation",
+  "verification_url": "https://www.coursera.org/account/accomplishments/specialization/JEXXFRF51Z9J"
+}

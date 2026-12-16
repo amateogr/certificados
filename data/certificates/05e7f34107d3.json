@@ -1,0 +1,36 @@
+{
+  "added_at": "2026-12-15",
+  "category": "Idiomas",
+  "confidence": {
+    "category": 0.8,
+    "expiry_date": 0.9,
+    "issue_date": 0.95,
+    "issuer": 0.95,
+    "skills": 0.5,
+    "title": 0.95
+  },
+  "credential_id": null,
+  "expiry_date": null,
+  "id": "05e7f34107d3",
+  "issue_date": "2026-08-05",
+  "issuer": "Busuu",
+  "issues": [],
+  "kind": "certificate",
+  "language": "en",
+  "original": "originals/05e7f34107d3.pdf",
+  "parents": [],
+  "skills": [
+    "Chino mandarín"
+  ],
+  "source": {
+    "name": "Anexo-10.pdf",
+    "sha256": "05e7f34107d31b09036a13dd03fea9f3350c612c1b455450fe241646dd4f9a6d",
+    "type": "file",
+    "url": null
+  },
+  "status": "ok",
+  "summary": "Certificado de nivel A1 de chino mandarín, nota A+ (100%).",
+  "thumbnail": "thumbs/05e7f34107d3.webp",
+  "title": "Busuu: Chino mandarín A1",
+  "verification_url": null
+}

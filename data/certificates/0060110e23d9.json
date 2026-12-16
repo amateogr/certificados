@@ -1,0 +1,38 @@
+{
+  "added_at": "2026-12-15",
+  "category": "Negocios",
+  "confidence": {
+    "category": 0.8,
+    "expiry_date": 0.9,
+    "issue_date": 0.95,
+    "issuer": 0.95,
+    "skills": 0.5,
+    "title": 0.95
+  },
+  "credential_id": "Y8ISPDJTYNYZ",
+  "expiry_date": null,
+  "id": "0060110e23d9",
+  "issue_date": "2026-10-29",
+  "issuer": "Univ. of Illinois Urbana-Champaign",
+  "issues": [],
+  "kind": "course",
+  "language": "en",
+  "original": null,
+  "parents": [
+    "4a38d7cbed20"
+  ],
+  "skills": [
+    "Estrategia empresarial"
+  ],
+  "source": {
+    "name": null,
+    "sha256": "0060110e23d99b639c47058ce791329990f2ab4f6f9a156300c2f66b62f1f9f9",
+    "type": "url",
+    "url": "https://www.coursera.org/account/accomplishments/verify/Y8ISPDJTYNYZ"
+  },
+  "status": "ok",
+  "summary": "Curso de Univ. of Illinois Urbana-Champaign en Coursera.",
+  "thumbnail": null,
+  "title": "Business Strategy",
+  "verification_url": "https://www.coursera.org/account/accomplishments/verify/Y8ISPDJTYNYZ"
+}

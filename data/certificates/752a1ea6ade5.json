@@ -1,0 +1,36 @@
+{
+  "added_at": "2026-12-15",
+  "category": "Humanidades y derecho",
+  "confidence": {
+    "category": 0.8,
+    "expiry_date": 0.9,
+    "issue_date": 0.95,
+    "issuer": 0.95,
+    "skills": 0.5,
+    "title": 0.95
+  },
+  "credential_id": "F20A362E0554",
+  "expiry_date": null,
+  "id": "752a1ea6ade5",
+  "issue_date": "2026-06-18",
+  "issuer": "University of London",
+  "issues": [],
+  "kind": "course",
+  "language": "en",
+  "original": null,
+  "parents": [],
+  "skills": [
+    "Derecho común inglés"
+  ],
+  "source": {
+    "name": null,
+    "sha256": "752a1ea6ade5662d54a9156faf4ed86f8738f8566751fac95bb2d61c3b45dc5d",
+    "type": "url",
+    "url": "https://www.coursera.org/account/accomplishments/verify/F20A362E0554"
+  },
+  "status": "ok",
+  "summary": "Curso de University of London en Coursera.",
+  "thumbnail": null,
+  "title": "Introduction to English Common Law",
+  "verification_url": "https://www.coursera.org/account/accomplishments/verify/F20A362E0554"
+}

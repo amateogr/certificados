@@ -1,0 +1,38 @@
+{
+  "added_at": "2026-12-15",
+  "category": "Negocios",
+  "confidence": {
+    "category": 0.8,
+    "expiry_date": 0.9,
+    "issue_date": 0.95,
+    "issuer": 0.95,
+    "skills": 0.5,
+    "title": 0.95
+  },
+  "credential_id": "I705B9GGMCKF",
+  "expiry_date": null,
+  "id": "d46c630adebd",
+  "issue_date": "2026-02-24",
+  "issuer": "Google",
+  "issues": [],
+  "kind": "course",
+  "language": "en",
+  "original": null,
+  "parents": [
+    "ff12df909d4b"
+  ],
+  "skills": [
+    "Gestión de proyectos"
+  ],
+  "source": {
+    "name": null,
+    "sha256": "d46c630adebd816bd76e72cdf9fe4430fa2c956540869de9733f018cc17bbbb6",
+    "type": "url",
+    "url": "https://www.coursera.org/account/accomplishments/verify/I705B9GGMCKF"
+  },
+  "status": "ok",
+  "summary": "Curso de Google en Coursera.",
+  "thumbnail": null,
+  "title": "Project Planning: Putting It All Together",
+  "verification_url": "https://www.coursera.org/account/accomplishments/verify/I705B9GGMCKF"
+}

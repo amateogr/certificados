@@ -1,0 +1,38 @@
+{
+  "added_at": "2026-12-15",
+  "category": "Finanzas y economía",
+  "confidence": {
+    "category": 0.8,
+    "expiry_date": 0.9,
+    "issue_date": 0.95,
+    "issuer": 0.95,
+    "skills": 0.5,
+    "title": 0.95
+  },
+  "credential_id": "MG8OQ881O8X1",
+  "expiry_date": null,
+  "id": "55c04b5428c3",
+  "issue_date": "2026-10-03",
+  "issuer": "University of Michigan",
+  "issues": [],
+  "kind": "course",
+  "language": "en",
+  "original": null,
+  "parents": [
+    "88b627e6227b"
+  ],
+  "skills": [
+    "FinTech"
+  ],
+  "source": {
+    "name": null,
+    "sha256": "55c04b5428c38aeaa36621f70c8c90d4b9177838a269d94f5a6da39625ab5e2d",
+    "type": "url",
+    "url": "https://www.coursera.org/account/accomplishments/verify/MG8OQ881O8X1"
+  },
+  "status": "ok",
+  "summary": "Curso de University of Michigan en Coursera.",
+  "thumbnail": null,
+  "title": "The Future of Payment Technologies",
+  "verification_url": "https://www.coursera.org/account/accomplishments/verify/MG8OQ881O8X1"
+}

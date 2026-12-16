@@ -1,0 +1,36 @@
+{
+  "added_at": "2026-12-15",
+  "category": "Ciencia de datos e IA",
+  "confidence": {
+    "category": 0.8,
+    "expiry_date": 0.9,
+    "issue_date": 0.95,
+    "issuer": 0.95,
+    "skills": 0.5,
+    "title": 0.95
+  },
+  "credential_id": "UJFBUTFLHL3S",
+  "expiry_date": null,
+  "id": "4f2cad54d747",
+  "issue_date": "2026-07-27",
+  "issuer": "Google",
+  "issues": [],
+  "kind": "specialization",
+  "language": "en",
+  "original": null,
+  "parents": [],
+  "skills": [
+    "Inteligencia artificial"
+  ],
+  "source": {
+    "name": null,
+    "sha256": "4f2cad54d7479f261bb63dc5d3c00d842d0d21c3ba5221d9acfeb0c51b8dd159",
+    "type": "url",
+    "url": "https://www.coursera.org/account/accomplishments/specialization/UJFBUTFLHL3S"
+  },
+  "status": "ok",
+  "summary": "Especialización de 5 cursos de Google en Coursera.",
+  "thumbnail": null,
+  "title": "Google AI Essentials",
+  "verification_url": "https://www.coursera.org/account/accomplishments/specialization/UJFBUTFLHL3S"
+}

@@ -1,0 +1,36 @@
+{
+  "added_at": "2026-12-15",
+  "category": "Negocios",
+  "confidence": {
+    "category": 0.8,
+    "expiry_date": 0.9,
+    "issue_date": 0.95,
+    "issuer": 0.95,
+    "skills": 0.5,
+    "title": 0.95
+  },
+  "credential_id": "1ANTWGRM9K5X",
+  "expiry_date": null,
+  "id": "bc95d63ca270",
+  "issue_date": "2026-09-30",
+  "issuer": "Harvard Business School Online",
+  "issues": [],
+  "kind": "specialization",
+  "language": "en",
+  "original": null,
+  "parents": [],
+  "skills": [
+    "Trabajo en equipo"
+  ],
+  "source": {
+    "name": null,
+    "sha256": "bc95d63ca27057d18cc8bcb42e82dce31b9a91348cb8cdbc7b8f96a5674ff691",
+    "type": "url",
+    "url": "https://www.coursera.org/account/accomplishments/specialization/1ANTWGRM9K5X"
+  },
+  "status": "ok",
+  "summary": "Especialización de 2 cursos de Harvard Business School Online en Coursera.",
+  "thumbnail": null,
+  "title": "Introduction to Dynamic Teaming",
+  "verification_url": "https://www.coursera.org/account/accomplishments/specialization/1ANTWGRM9K5X"
+}

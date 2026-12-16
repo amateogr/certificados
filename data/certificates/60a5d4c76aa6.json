@@ -1,0 +1,36 @@
+{
+  "added_at": "2026-12-15",
+  "category": "Ciberseguridad",
+  "confidence": {
+    "category": 0.8,
+    "expiry_date": 0.9,
+    "issue_date": 0.95,
+    "issuer": 0.95,
+    "skills": 0.5,
+    "title": 0.95
+  },
+  "credential_id": "RRFJ5NW5DYXP",
+  "expiry_date": null,
+  "id": "60a5d4c76aa6",
+  "issue_date": "2026-10-25",
+  "issuer": "SkillUp",
+  "issues": [],
+  "kind": "course",
+  "language": "en",
+  "original": null,
+  "parents": [],
+  "skills": [
+    "Hacking ético"
+  ],
+  "source": {
+    "name": null,
+    "sha256": "60a5d4c76aa6d456cf5d61248dc1b86c5e1566acf4b87a12b04662413366dde3",
+    "type": "url",
+    "url": "https://www.coursera.org/account/accomplishments/verify/RRFJ5NW5DYXP"
+  },
+  "status": "ok",
+  "summary": "Curso de SkillUp en Coursera.",
+  "thumbnail": null,
+  "title": "Introduction to Ethical Hacking Principles",
+  "verification_url": "https://www.coursera.org/account/accomplishments/verify/RRFJ5NW5DYXP"
+}

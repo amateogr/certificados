@@ -1,0 +1,37 @@
+{
+  "added_at": "2026-12-15",
+  "category": "Finanzas y economía",
+  "confidence": {
+    "category": 0.8,
+    "expiry_date": 0.9,
+    "issue_date": 0.95,
+    "issuer": 0.95,
+    "skills": 0.5,
+    "title": 0.95
+  },
+  "credential_id": "5ISVMBUH1ENE",
+  "expiry_date": null,
+  "id": "4e776d268df8",
+  "issue_date": "2026-11-11",
+  "issuer": "Stanford University / UBC",
+  "issues": [],
+  "kind": "specialization",
+  "language": "en",
+  "original": null,
+  "parents": [],
+  "skills": [
+    "Diseño de mecanismos",
+    "Teoría de juegos"
+  ],
+  "source": {
+    "name": null,
+    "sha256": "4e776d268df8743d672bb7413a3f671759554d8126c4960077f411c23e048b16",
+    "type": "url",
+    "url": "https://www.coursera.org/account/accomplishments/specialization/5ISVMBUH1ENE"
+  },
+  "status": "ok",
+  "summary": "Especialización de 2 cursos de Stanford University / UBC en Coursera.",
+  "thumbnail": null,
+  "title": "Game Theory and Mechanism Design: From Strategy to Markets",
+  "verification_url": "https://www.coursera.org/account/accomplishments/specialization/5ISVMBUH1ENE"
+}

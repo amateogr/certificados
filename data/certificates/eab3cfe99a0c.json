@@ -1,0 +1,36 @@
+{
+  "added_at": "2026-12-15",
+  "category": "Idiomas",
+  "confidence": {
+    "category": 0.8,
+    "expiry_date": 0.9,
+    "issue_date": 0.95,
+    "issuer": 0.95,
+    "skills": 0.5,
+    "title": 0.95
+  },
+  "credential_id": null,
+  "expiry_date": null,
+  "id": "eab3cfe99a0c",
+  "issue_date": "2026-08-05",
+  "issuer": "Busuu",
+  "issues": [],
+  "kind": "certificate",
+  "language": "en",
+  "original": "originals/eab3cfe99a0c.pdf",
+  "parents": [],
+  "skills": [
+    "Francés"
+  ],
+  "source": {
+    "name": "Anexo-08.pdf",
+    "sha256": "eab3cfe99a0ccecf88fc9411b78087d3eaf967ceb11999aa648d4579db866aa5",
+    "type": "file",
+    "url": null
+  },
+  "status": "ok",
+  "summary": "Certificado de nivel A2 de francés, nota A+ (100%).",
+  "thumbnail": "thumbs/eab3cfe99a0c.webp",
+  "title": "Busuu: Francés A2",
+  "verification_url": null
+}

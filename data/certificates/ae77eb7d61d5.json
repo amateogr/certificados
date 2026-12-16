@@ -1,0 +1,36 @@
+{
+  "added_at": "2026-12-15",
+  "category": "Ingeniería de software",
+  "confidence": {
+    "category": 0.8,
+    "expiry_date": 0.9,
+    "issue_date": 0.95,
+    "issuer": 0.95,
+    "skills": 0.5,
+    "title": 0.95
+  },
+  "credential_id": "1cc741590b61",
+  "expiry_date": null,
+  "id": "ae77eb7d61d5",
+  "issue_date": "2026-08-01",
+  "issuer": "HackerRank",
+  "issues": [],
+  "kind": "certificate",
+  "language": "en",
+  "original": null,
+  "parents": [],
+  "skills": [
+    "Node.js"
+  ],
+  "source": {
+    "name": null,
+    "sha256": "ae77eb7d61d560867b98a258c8b83f1e47e1ba99a7f024be29afcab4cfa9ce90",
+    "type": "url",
+    "url": "https://www.hackerrank.com/certificates/1cc741590b61"
+  },
+  "status": "ok",
+  "summary": "Certificado de HackerRank en HackerRank.",
+  "thumbnail": null,
+  "title": "Node (Basic)",
+  "verification_url": "https://www.hackerrank.com/certificates/1cc741590b61"
+}

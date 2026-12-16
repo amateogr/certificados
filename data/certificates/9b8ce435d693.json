@@ -1,0 +1,38 @@
+{
+  "added_at": "2026-12-15",
+  "category": "Negocios",
+  "confidence": {
+    "category": 0.8,
+    "expiry_date": 0.9,
+    "issue_date": 0.95,
+    "issuer": 0.95,
+    "skills": 0.5,
+    "title": 0.95
+  },
+  "credential_id": "I56ANXVHBZUU",
+  "expiry_date": null,
+  "id": "9b8ce435d693",
+  "issue_date": "2026-10-13",
+  "issuer": "Univ. of Illinois Urbana-Champaign",
+  "issues": [],
+  "kind": "course",
+  "language": "en",
+  "original": null,
+  "parents": [
+    "4a38d7cbed20"
+  ],
+  "skills": [
+    "Diseño organizacional"
+  ],
+  "source": {
+    "name": null,
+    "sha256": "9b8ce435d69388c69d811a7d0013169e24c68ebe2cd445078355a2bb812d170d",
+    "type": "url",
+    "url": "https://www.coursera.org/account/accomplishments/verify/I56ANXVHBZUU"
+  },
+  "status": "ok",
+  "summary": "Curso de Univ. of Illinois Urbana-Champaign en Coursera.",
+  "thumbnail": null,
+  "title": "Managing the Organization",
+  "verification_url": "https://www.coursera.org/account/accomplishments/verify/I56ANXVHBZUU"
+}

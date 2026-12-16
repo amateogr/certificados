@@ -1,0 +1,36 @@
+{
+  "added_at": "2026-12-15",
+  "category": "Ciberseguridad",
+  "confidence": {
+    "category": 0.8,
+    "expiry_date": 0.9,
+    "issue_date": 0.9,
+    "issuer": 0.95,
+    "skills": 0.5,
+    "title": 0.98
+  },
+  "credential_id": "4OMGQIDRA4QG",
+  "expiry_date": null,
+  "id": "1fa591ede311",
+  "issue_date": "2026-12-15",
+  "issuer": "Google Cloud",
+  "issues": [],
+  "kind": "course",
+  "language": "en",
+  "original": "originals/1fa591ede311.pdf",
+  "parents": [],
+  "skills": [
+    "Seguridad de IA"
+  ],
+  "source": {
+    "name": "Coursera_4OMGQIDRA4QG.pdf",
+    "sha256": "1fa591ede3113623f1efc40e227d6c2b9b28e8d5a0b93addca97512853431681",
+    "type": "file",
+    "url": null
+  },
+  "status": "ok",
+  "summary": "Curso en línea autorizado por Google Cloud e impartido a través de Coursera.",
+  "thumbnail": "thumbs/1fa591ede311.webp",
+  "title": "Introduction to Security in the World of AI",
+  "verification_url": "https://coursera.org/verify/4OMGQIDRA4QG"
+}

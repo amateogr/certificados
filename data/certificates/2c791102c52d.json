@@ -1,0 +1,38 @@
+{
+  "added_at": "2026-12-15",
+  "category": "Ingeniería de software",
+  "confidence": {
+    "category": 0.8,
+    "expiry_date": 0.9,
+    "issue_date": 0.95,
+    "issuer": 0.95,
+    "skills": 0.5,
+    "title": 0.95
+  },
+  "credential_id": "G9TR9SNBDG1W",
+  "expiry_date": null,
+  "id": "2c791102c52d",
+  "issue_date": "2026-07-20",
+  "issuer": "Johns Hopkins University",
+  "issues": [],
+  "kind": "course",
+  "language": "en",
+  "original": null,
+  "parents": [],
+  "skills": [
+    "JavaScript",
+    "CSS",
+    "HTML"
+  ],
+  "source": {
+    "name": null,
+    "sha256": "2c791102c52d43cccc85c545b2c8efc8d62c387b66f988b8a3306b9dbb1b4c24",
+    "type": "url",
+    "url": "https://www.coursera.org/account/accomplishments/verify/G9TR9SNBDG1W"
+  },
+  "status": "ok",
+  "summary": "Curso de Johns Hopkins University en Coursera.",
+  "thumbnail": null,
+  "title": "HTML, CSS, and Javascript for Web Developers",
+  "verification_url": "https://www.coursera.org/account/accomplishments/verify/G9TR9SNBDG1W"
+}

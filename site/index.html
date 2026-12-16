@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' data:; style-src 'self'; script-src 'self'; connect-src 'self'; base-uri 'none'; form-action 'none'">
+  <meta name="referrer" content="no-referrer">
+  <meta name="color-scheme" content="light dark">
+  <meta name="description" content="Portafolio de certificados y credenciales verificables.">
+  <title>Certificados</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230f5c5a'/%3E%3Cpath d='M9 16.5l4.5 4.5L23 11' fill='none' stroke='%23fff' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/styles.css">
+  <script type="module" src="js/app.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#results">Saltar a los certificados</a>
+  <div id="demo-banner" class="demo-banner" hidden>VISTA DE DEMOSTRACIÓN — datos ficticios, no son credenciales reales</div>
+
+  <header class="masthead">
+    <div class="shell">
+      <p class="eyebrow">Portafolio</p>
+      <h1 id="site-title">Certificados</h1>
+      <p id="site-subtitle" class="subtitle"></p>
+      <div class="owner-row" id="owner-row" hidden>
+        <span class="owner" id="owner"></span>
+        <nav class="owner-links" id="owner-links" aria-label="Perfiles"></nav>
+      </div>
+      <div class="stats" id="stats" aria-label="Resumen"></div>
+    </div>
+  </header>
+
+  <main class="shell layout">
+    <details class="filters-wrap" id="filters-wrap">
+      <summary class="filters-toggle"><span>Filtros</span><span class="mono" id="filters-active"></span></summary>
+      <div class="filters" id="filters"></div>
+    </details>
+
+    <section aria-label="Certificados">
+      <div class="toolbar">
+        <div class="search">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+          <label class="visually-hidden" for="q">Buscar</label>
+          <input id="q" type="search" placeholder="Buscar por título, institución o habilidad" autocomplete="off" maxlength="100">
+        </div>
+        <div class="sort">
+          <label for="sort">Orden</label>
+          <select id="sort">
+            <option value="date-desc">Más recientes</option>
+            <option value="date-asc">Más antiguos</option>
+            <option value="title-asc">Título A–Z</option>
+          </select>
+        </div>
+      </div>
+      <div class="result-row">
+        <p class="result-count" id="count" role="status" aria-live="polite"></p>
+        <label class="nested-toggle" id="nested-wrap" hidden><input type="checkbox" id="nested"><span id="nested-label"></span></label>
+        <button class="link-btn" id="clear" type="button" hidden>Limpiar filtros</button>
+      </div>
+      <div id="results"></div>
+    </section>
+  </main>
+
+  <footer class="site-footer"><div class="shell" id="footer">Generado automáticamente a partir de documentos fuente.</div></footer>
+
+  <dialog class="detail" id="detail" aria-labelledby="detail-title"></dialog>
+  <noscript><p class="shell">Este sitio necesita JavaScript para filtrar los certificados.</p></noscript>
+</body>
+</html>

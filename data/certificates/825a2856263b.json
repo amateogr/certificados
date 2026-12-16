@@ -1,0 +1,37 @@
+{
+  "added_at": "2026-12-15",
+  "category": "Ingeniería de software",
+  "confidence": {
+    "category": 0.8,
+    "expiry_date": 0.9,
+    "issue_date": 0.95,
+    "issuer": 0.95,
+    "skills": 0.5,
+    "title": 0.95
+  },
+  "credential_id": "4d00dd48ad4f",
+  "expiry_date": null,
+  "id": "825a2856263b",
+  "issue_date": "2026-07-31",
+  "issuer": "HackerRank",
+  "issues": [],
+  "kind": "certificate",
+  "language": "en",
+  "original": null,
+  "parents": [],
+  "skills": [
+    "Resolución de problemas",
+    "Algoritmos"
+  ],
+  "source": {
+    "name": null,
+    "sha256": "825a2856263bc174995f1ffd10d7345c58996a474be765a7b6c649d524cc300b",
+    "type": "url",
+    "url": "https://www.hackerrank.com/certificates/4d00dd48ad4f"
+  },
+  "status": "ok",
+  "summary": "Certificado de HackerRank en HackerRank.",
+  "thumbnail": null,
+  "title": "Problem Solving (Intermediate)",
+  "verification_url": "https://www.hackerrank.com/certificates/4d00dd48ad4f"
+}

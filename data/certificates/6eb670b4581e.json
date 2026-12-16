@@ -1,0 +1,38 @@
+{
+  "added_at": "2026-12-15",
+  "category": "Negocios",
+  "confidence": {
+    "category": 0.8,
+    "expiry_date": 0.9,
+    "issue_date": 0.95,
+    "issuer": 0.95,
+    "skills": 0.5,
+    "title": 0.95
+  },
+  "credential_id": "634S582LA03P",
+  "expiry_date": null,
+  "id": "6eb670b4581e",
+  "issue_date": "2026-09-27",
+  "issuer": "Harvard Business School Online",
+  "issues": [],
+  "kind": "course",
+  "language": "en",
+  "original": null,
+  "parents": [
+    "6a521a3b3153"
+  ],
+  "skills": [
+    "Valor para el cliente"
+  ],
+  "source": {
+    "name": null,
+    "sha256": "6eb670b4581e6dd318695c364369f73208217d109eeb2954ab9ca46d670ed7ed",
+    "type": "url",
+    "url": "https://www.coursera.org/account/accomplishments/verify/634S582LA03P"
+  },
+  "status": "ok",
+  "summary": "Curso de Harvard Business School Online en Coursera.",
+  "thumbnail": null,
+  "title": "Creating Customer Value",
+  "verification_url": "https://www.coursera.org/account/accomplishments/verify/634S582LA03P"
+}

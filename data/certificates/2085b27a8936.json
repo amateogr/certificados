@@ -1,0 +1,38 @@
+{
+  "added_at": "2026-12-15",
+  "category": "Ciencia de datos e IA",
+  "confidence": {
+    "category": 0.8,
+    "expiry_date": 0.9,
+    "issue_date": 0.95,
+    "issuer": 0.95,
+    "skills": 0.5,
+    "title": 0.95
+  },
+  "credential_id": "ZU5GY8G9IZCJ",
+  "expiry_date": null,
+  "id": "2085b27a8936",
+  "issue_date": "2026-07-25",
+  "issuer": "Google",
+  "issues": [],
+  "kind": "course",
+  "language": "en",
+  "original": null,
+  "parents": [
+    "4f2cad54d747"
+  ],
+  "skills": [
+    "Inteligencia artificial"
+  ],
+  "source": {
+    "name": null,
+    "sha256": "2085b27a8936886990f2fb2102f2ca072e678dffbfd6e5332d681700528e3861",
+    "type": "url",
+    "url": "https://www.coursera.org/account/accomplishments/verify/ZU5GY8G9IZCJ"
+  },
+  "status": "ok",
+  "summary": "Curso de Google en Coursera.",
+  "thumbnail": null,
+  "title": "Introduction to AI",
+  "verification_url": "https://www.coursera.org/account/accomplishments/verify/ZU5GY8G9IZCJ"
+}

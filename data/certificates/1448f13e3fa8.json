@@ -1,0 +1,37 @@
+{
+  "added_at": "2026-12-15",
+  "category": "Competencias y concursos",
+  "confidence": {
+    "category": 0.8,
+    "expiry_date": 0.9,
+    "issue_date": 0.95,
+    "issuer": 0.95,
+    "skills": 0.5,
+    "title": 0.95
+  },
+  "credential_id": null,
+  "expiry_date": null,
+  "id": "1448f13e3fa8",
+  "issue_date": "2026",
+  "issuer": "Concurso “Silvia Torres” de Física y Matemáticas",
+  "issues": [],
+  "kind": "recognition",
+  "language": "es",
+  "original": null,
+  "parents": [],
+  "skills": [
+    "Física",
+    "Matemáticas"
+  ],
+  "source": {
+    "name": "CV-reconocimiento",
+    "sha256": "1448f13e3fa870daaffdf9e9c9e571bca9e1ec1d7e098470e4cb576e425799cd",
+    "type": "file",
+    "url": null
+  },
+  "status": "ok",
+  "summary": "Participación en el concurso.",
+  "thumbnail": null,
+  "title": "Participante, Concurso “Silvia Torres” de Física y Matemáticas",
+  "verification_url": null
+}

@@ -1,0 +1,36 @@
+{
+  "added_at": "2026-12-15",
+  "category": "Ciencias",
+  "confidence": {
+    "category": 0.8,
+    "expiry_date": 0.9,
+    "issue_date": 0.95,
+    "issuer": 0.95,
+    "skills": 0.5,
+    "title": 0.95
+  },
+  "credential_id": "NFK6FEOAK1N6",
+  "expiry_date": null,
+  "id": "dd8840f6b0d7",
+  "issue_date": "2026-08-22",
+  "issuer": "The University of Tokyo",
+  "issues": [],
+  "kind": "course",
+  "language": "en",
+  "original": null,
+  "parents": [],
+  "skills": [
+    "Cosmología"
+  ],
+  "source": {
+    "name": null,
+    "sha256": "dd8840f6b0d775c9c9632898272d32e6ae2d73433c0213ca27d3666098bacc81",
+    "type": "url",
+    "url": "https://www.coursera.org/account/accomplishments/verify/NFK6FEOAK1N6"
+  },
+  "status": "ok",
+  "summary": "Curso de The University of Tokyo en Coursera.",
+  "thumbnail": null,
+  "title": "From the Big Bang to Dark Energy",
+  "verification_url": "https://www.coursera.org/account/accomplishments/verify/NFK6FEOAK1N6"
+}

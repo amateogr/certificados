@@ -1,0 +1,38 @@
+{
+  "added_at": "2026-12-15",
+  "category": "Humanidades y derecho",
+  "confidence": {
+    "category": 0.8,
+    "expiry_date": 0.9,
+    "issue_date": 0.95,
+    "issuer": 0.95,
+    "skills": 0.5,
+    "title": 0.95
+  },
+  "credential_id": "SBM6JHFA5R0S",
+  "expiry_date": null,
+  "id": "171cb007fa0a",
+  "issue_date": "2026-09-03",
+  "issuer": "Arizona State University",
+  "issues": [],
+  "kind": "course",
+  "language": "en",
+  "original": null,
+  "parents": [
+    "6fb2ed859024"
+  ],
+  "skills": [
+    "Pensamiento crítico"
+  ],
+  "source": {
+    "name": null,
+    "sha256": "171cb007fa0a3081b857bfc0df4515ebff014ced5b3fc5949e140b17667ddc40",
+    "type": "url",
+    "url": "https://www.coursera.org/account/accomplishments/verify/SBM6JHFA5R0S"
+  },
+  "status": "ok",
+  "summary": "Curso de Arizona State University en Coursera.",
+  "thumbnail": null,
+  "title": "Critical Thinking Strategies",
+  "verification_url": "https://www.coursera.org/account/accomplishments/verify/SBM6JHFA5R0S"
+}

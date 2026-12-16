@@ -1,0 +1,39 @@
+{
+  "added_at": "2026-12-15",
+  "category": "Negocios",
+  "confidence": {
+    "category": 0.8,
+    "expiry_date": 0.9,
+    "issue_date": 0.95,
+    "issuer": 0.95,
+    "skills": 0.5,
+    "title": 0.95
+  },
+  "credential_id": "HCHMKMETOGNI",
+  "expiry_date": null,
+  "id": "2def1c214bb3",
+  "issue_date": "2026-09-19",
+  "issuer": "University of Colorado Boulder",
+  "issues": [],
+  "kind": "course",
+  "language": "en",
+  "original": null,
+  "parents": [
+    "0222979a1409"
+  ],
+  "skills": [
+    "Cadena de suministro",
+    "Logística"
+  ],
+  "source": {
+    "name": null,
+    "sha256": "2def1c214bb380566aad2de40e16826214d0fcdf0840f2b49d5963235f71be76",
+    "type": "url",
+    "url": "https://www.coursera.org/account/accomplishments/verify/HCHMKMETOGNI"
+  },
+  "status": "ok",
+  "summary": "Curso de University of Colorado Boulder en Coursera.",
+  "thumbnail": null,
+  "title": "International Supply Chains and Logistics",
+  "verification_url": "https://www.coursera.org/account/accomplishments/verify/HCHMKMETOGNI"
+}

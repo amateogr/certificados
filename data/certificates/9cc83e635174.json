@@ -1,0 +1,36 @@
+{
+  "added_at": "2026-12-15",
+  "category": "Ciencias",
+  "confidence": {
+    "category": 0.8,
+    "expiry_date": 0.9,
+    "issue_date": 0.95,
+    "issuer": 0.95,
+    "skills": 0.5,
+    "title": 0.95
+  },
+  "credential_id": "5TAYRRU8SZUY",
+  "expiry_date": null,
+  "id": "9cc83e635174",
+  "issue_date": "2026-09-11",
+  "issuer": "University of Colorado Boulder",
+  "issues": [],
+  "kind": "specialization",
+  "language": "en",
+  "original": null,
+  "parents": [],
+  "skills": [
+    "Biología"
+  ],
+  "source": {
+    "name": null,
+    "sha256": "9cc83e635174245018638f35b84ef82beabeda93a5c71123c048a82120ed2b71",
+    "type": "url",
+    "url": "https://www.coursera.org/account/accomplishments/specialization/5TAYRRU8SZUY"
+  },
+  "status": "ok",
+  "summary": "Especialización de 4 cursos de University of Colorado Boulder en Coursera.",
+  "thumbnail": null,
+  "title": "Biology Everywhere",
+  "verification_url": "https://www.coursera.org/account/accomplishments/specialization/5TAYRRU8SZUY"
+}

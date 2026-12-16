@@ -1,0 +1,38 @@
+{
+  "added_at": "2026-12-15",
+  "category": "Ciencias",
+  "confidence": {
+    "category": 0.8,
+    "expiry_date": 0.9,
+    "issue_date": 0.95,
+    "issuer": 0.95,
+    "skills": 0.5,
+    "title": 0.95
+  },
+  "credential_id": "722B38PJZLZS",
+  "expiry_date": null,
+  "id": "a73b0007775a",
+  "issue_date": "2026-09-11",
+  "issuer": "University of Colorado Boulder",
+  "issues": [],
+  "kind": "course",
+  "language": "en",
+  "original": null,
+  "parents": [
+    "9cc83e635174"
+  ],
+  "skills": [
+    "Biología"
+  ],
+  "source": {
+    "name": null,
+    "sha256": "a73b0007775ab1ca9ac58d0100db448911f496a02d2f60a04c34250f0e42778e",
+    "type": "url",
+    "url": "https://www.coursera.org/account/accomplishments/verify/722B38PJZLZS"
+  },
+  "status": "ok",
+  "summary": "Curso de University of Colorado Boulder en Coursera.",
+  "thumbnail": null,
+  "title": "Specialty Topics: Biology Across Disciplines",
+  "verification_url": "https://www.coursera.org/account/accomplishments/verify/722B38PJZLZS"
+}

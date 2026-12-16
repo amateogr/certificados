@@ -1,0 +1,38 @@
+{
+  "added_at": "2026-12-15",
+  "category": "Ciencia de datos e IA",
+  "confidence": {
+    "category": 0.8,
+    "expiry_date": 0.9,
+    "issue_date": 0.95,
+    "issuer": 0.95,
+    "skills": 0.5,
+    "title": 0.95
+  },
+  "credential_id": "W2AHE37AZJN1",
+  "expiry_date": null,
+  "id": "32a4a0a0d917",
+  "issue_date": "2026-07-27",
+  "issuer": "Google",
+  "issues": [],
+  "kind": "course",
+  "language": "en",
+  "original": null,
+  "parents": [
+    "4f2cad54d747"
+  ],
+  "skills": [
+    "Inteligencia artificial"
+  ],
+  "source": {
+    "name": null,
+    "sha256": "32a4a0a0d9178f21e294aa3223c2de45e239385801da96b57aee55a48ecdb8b9",
+    "type": "url",
+    "url": "https://www.coursera.org/account/accomplishments/verify/W2AHE37AZJN1"
+  },
+  "status": "ok",
+  "summary": "Curso de Google en Coursera.",
+  "thumbnail": null,
+  "title": "Stay Ahead of the AI Curve",
+  "verification_url": "https://www.coursera.org/account/accomplishments/verify/W2AHE37AZJN1"
+}

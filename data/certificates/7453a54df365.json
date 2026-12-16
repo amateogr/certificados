@@ -1,0 +1,40 @@
+{
+  "added_at": "2026-12-15",
+  "category": "Negocios",
+  "confidence": {
+    "category": 0.8,
+    "expiry_date": 0.9,
+    "issue_date": 0.95,
+    "issuer": 0.95,
+    "skills": 0.5,
+    "title": 0.95
+  },
+  "credential_id": "2J7FJGB2ZT3P",
+  "expiry_date": null,
+  "id": "7453a54df365",
+  "issue_date": "2026-03-07",
+  "issuer": "Google",
+  "issues": [],
+  "kind": "course",
+  "language": "en",
+  "original": null,
+  "parents": [
+    "3f3bd445bd39",
+    "ff12df909d4b"
+  ],
+  "skills": [
+    "Inteligencia artificial",
+    "Búsqueda de empleo"
+  ],
+  "source": {
+    "name": null,
+    "sha256": "7453a54df365752857c52950c769d38e66261f3a8d9ae06bc309adc49db73565",
+    "type": "url",
+    "url": "https://www.coursera.org/account/accomplishments/verify/2J7FJGB2ZT3P"
+  },
+  "status": "ok",
+  "summary": "Curso de Google en Coursera.",
+  "thumbnail": null,
+  "title": "Accelerate Your Job Search with AI",
+  "verification_url": "https://www.coursera.org/account/accomplishments/verify/2J7FJGB2ZT3P"
+}

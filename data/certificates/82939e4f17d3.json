@@ -1,0 +1,36 @@
+{
+  "added_at": "2026-12-15",
+  "category": "Negocios",
+  "confidence": {
+    "category": 0.8,
+    "expiry_date": 0.9,
+    "issue_date": 0.95,
+    "issuer": 0.95,
+    "skills": 0.5,
+    "title": 0.95
+  },
+  "credential_id": "1FE9PTVE4XGV",
+  "expiry_date": null,
+  "id": "82939e4f17d3",
+  "issue_date": "2026-10-01",
+  "issuer": "Harvard Business School Online",
+  "issues": [],
+  "kind": "specialization",
+  "language": "en",
+  "original": null,
+  "parents": [],
+  "skills": [
+    "Liderazgo"
+  ],
+  "source": {
+    "name": null,
+    "sha256": "82939e4f17d32efde15f9eca1836c8ed4f2a25d2bef551142d71810b4f66a74f",
+    "type": "url",
+    "url": "https://www.coursera.org/account/accomplishments/specialization/1FE9PTVE4XGV"
+  },
+  "status": "ok",
+  "summary": "Especialización de 2 cursos de Harvard Business School Online en Coursera.",
+  "thumbnail": null,
+  "title": "Introduction to Leadership Principles",
+  "verification_url": "https://www.coursera.org/account/accomplishments/specialization/1FE9PTVE4XGV"
+}

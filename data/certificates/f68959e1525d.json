@@ -1,0 +1,36 @@
+{
+  "added_at": "2026-12-15",
+  "category": "Negocios",
+  "confidence": {
+    "category": 0.8,
+    "expiry_date": 0.9,
+    "issue_date": 0.95,
+    "issuer": 0.95,
+    "skills": 0.5,
+    "title": 0.95
+  },
+  "credential_id": "9ICZOBG971BA",
+  "expiry_date": null,
+  "id": "f68959e1525d",
+  "issue_date": "2026-02-24",
+  "issuer": "Wharton (Univ. of Pennsylvania)",
+  "issues": [],
+  "kind": "course",
+  "language": "en",
+  "original": null,
+  "parents": [],
+  "skills": [
+    "Marketing"
+  ],
+  "source": {
+    "name": null,
+    "sha256": "f68959e1525db6bee5f0559cb0fa0b5bc5a29871e95fadbc1cd018e9995b843b",
+    "type": "url",
+    "url": "https://www.coursera.org/account/accomplishments/verify/9ICZOBG971BA"
+  },
+  "status": "ok",
+  "summary": "Curso de Wharton (Univ. of Pennsylvania) en Coursera.",
+  "thumbnail": null,
+  "title": "Introduction to Marketing",
+  "verification_url": "https://www.coursera.org/account/accomplishments/verify/9ICZOBG971BA"
+}

@@ -1,0 +1,36 @@
+{
+  "added_at": "2026-12-15",
+  "category": "Ciencia de datos e IA",
+  "confidence": {
+    "category": 0.8,
+    "expiry_date": 0.9,
+    "issue_date": 0.95,
+    "issuer": 0.95,
+    "skills": 0.5,
+    "title": 0.95
+  },
+  "credential_id": "GUIPKA8A4OHZ",
+  "expiry_date": null,
+  "id": "c192e0e04fba",
+  "issue_date": "2026-02-24",
+  "issuer": "IBM",
+  "issues": [],
+  "kind": "course",
+  "language": "en",
+  "original": null,
+  "parents": [],
+  "skills": [
+    "Ciencia de datos"
+  ],
+  "source": {
+    "name": null,
+    "sha256": "c192e0e04fbae5d99450718d6fcd233339316c5f0019ca9ea41b00c090dc3f7d",
+    "type": "url",
+    "url": "https://www.coursera.org/account/accomplishments/verify/GUIPKA8A4OHZ"
+  },
+  "status": "ok",
+  "summary": "Curso de IBM en Coursera.",
+  "thumbnail": null,
+  "title": "What is Data Science?",
+  "verification_url": "https://www.coursera.org/account/accomplishments/verify/GUIPKA8A4OHZ"
+}

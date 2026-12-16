@@ -1,0 +1,40 @@
+{
+  "added_at": "2026-12-15",
+  "category": "Ciberseguridad",
+  "confidence": {
+    "category": 0.8,
+    "expiry_date": 0.9,
+    "issue_date": 0.95,
+    "issuer": 0.95,
+    "skills": 0.5,
+    "title": 0.95
+  },
+  "credential_id": "99GA0Z1O4YMS",
+  "expiry_date": null,
+  "id": "279d7e8a16a3",
+  "issue_date": "2026-06-04",
+  "issuer": "Google",
+  "issues": [],
+  "kind": "course",
+  "language": "en",
+  "original": null,
+  "parents": [
+    "3f3bd445bd39"
+  ],
+  "skills": [
+    "Redes",
+    "Seguridad de redes",
+    "Ciberseguridad"
+  ],
+  "source": {
+    "name": null,
+    "sha256": "279d7e8a16a3e184e7f30e4483e31155d3f489263d1a68baf69baafdca3c35d0",
+    "type": "url",
+    "url": "https://www.coursera.org/account/accomplishments/verify/99GA0Z1O4YMS"
+  },
+  "status": "ok",
+  "summary": "Curso de Google en Coursera.",
+  "thumbnail": null,
+  "title": "Connect and Protect: Networks and Network Security",
+  "verification_url": "https://www.coursera.org/account/accomplishments/verify/99GA0Z1O4YMS"
+}

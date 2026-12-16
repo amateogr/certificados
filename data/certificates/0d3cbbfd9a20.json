@@ -1,0 +1,37 @@
+{
+  "added_at": "2026-12-15",
+  "category": "Ingeniería de software",
+  "confidence": {
+    "category": 0.8,
+    "expiry_date": 0.9,
+    "issue_date": 0.95,
+    "issuer": 0.95,
+    "skills": 0.5,
+    "title": 0.95
+  },
+  "credential_id": "AZBAPXLJJED0",
+  "expiry_date": null,
+  "id": "0d3cbbfd9a20",
+  "issue_date": "2026-07-03",
+  "issuer": "UC San Diego",
+  "issues": [],
+  "kind": "course",
+  "language": "en",
+  "original": null,
+  "parents": [],
+  "skills": [
+    "Algoritmos",
+    "Estructuras de datos"
+  ],
+  "source": {
+    "name": null,
+    "sha256": "0d3cbbfd9a2051ab140b23dc2fe96d29d91e868269ec26b85d875db8d47407e8",
+    "type": "url",
+    "url": "https://www.coursera.org/account/accomplishments/verify/AZBAPXLJJED0"
+  },
+  "status": "ok",
+  "summary": "Curso de UC San Diego en Coursera.",
+  "thumbnail": null,
+  "title": "Algorithmic Toolbox",
+  "verification_url": "https://www.coursera.org/account/accomplishments/verify/AZBAPXLJJED0"
+}

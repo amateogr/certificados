@@ -1,0 +1,36 @@
+{
+  "added_at": "2026-12-15",
+  "category": "Humanidades y derecho",
+  "confidence": {
+    "category": 0.8,
+    "expiry_date": 0.9,
+    "issue_date": 0.95,
+    "issuer": 0.95,
+    "skills": 0.5,
+    "title": 0.95
+  },
+  "credential_id": "620XCYICYV6C",
+  "expiry_date": null,
+  "id": "30b198d5ac0d",
+  "issue_date": "2026-08-01",
+  "issuer": "UC Santa Barbara",
+  "issues": [],
+  "kind": "course",
+  "language": "en",
+  "original": null,
+  "parents": [],
+  "skills": [
+    "Derecho empresarial"
+  ],
+  "source": {
+    "name": null,
+    "sha256": "30b198d5ac0d1a472577cc19d01a4e6f6ce6d4f16826c7553cdf85589be8fe2b",
+    "type": "url",
+    "url": "https://www.coursera.org/account/accomplishments/verify/620XCYICYV6C"
+  },
+  "status": "ok",
+  "summary": "Curso de UC Santa Barbara en Coursera.",
+  "thumbnail": null,
+  "title": "Business Law: Contracts, Liability, and Regulation",
+  "verification_url": "https://www.coursera.org/account/accomplishments/verify/620XCYICYV6C"
+}

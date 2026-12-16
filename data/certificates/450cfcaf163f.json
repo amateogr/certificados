@@ -1,0 +1,39 @@
+{
+  "added_at": "2026-12-15",
+  "category": "Ingeniería de software",
+  "confidence": {
+    "category": 0.8,
+    "expiry_date": 0.9,
+    "issue_date": 0.95,
+    "issuer": 0.95,
+    "skills": 0.5,
+    "title": 0.95
+  },
+  "credential_id": "ARY49MIXUUV0",
+  "expiry_date": null,
+  "id": "450cfcaf163f",
+  "issue_date": "2026-08-11",
+  "issuer": "Duke University",
+  "issues": [],
+  "kind": "course",
+  "language": "en",
+  "original": null,
+  "parents": [
+    "f35c5c4b0940"
+  ],
+  "skills": [
+    "Java",
+    "Ingeniería de software"
+  ],
+  "source": {
+    "name": null,
+    "sha256": "450cfcaf163f72c450818e68a427d359894e6d36a1f33c56d7f6f9763bf963c6",
+    "type": "url",
+    "url": "https://www.coursera.org/account/accomplishments/verify/ARY49MIXUUV0"
+  },
+  "status": "ok",
+  "summary": "Curso de Duke University en Coursera.",
+  "thumbnail": null,
+  "title": "Java Programming: Principles of Software Design",
+  "verification_url": "https://www.coursera.org/account/accomplishments/verify/ARY49MIXUUV0"
+}

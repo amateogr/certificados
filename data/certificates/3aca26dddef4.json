@@ -1,0 +1,36 @@
+{
+  "added_at": "2026-12-15",
+  "category": "Idiomas",
+  "confidence": {
+    "category": 0.8,
+    "expiry_date": 0.9,
+    "issue_date": 0.95,
+    "issuer": 0.95,
+    "skills": 0.5,
+    "title": 0.95
+  },
+  "credential_id": "52 210 2508 0206",
+  "expiry_date": null,
+  "id": "3aca26dddef4",
+  "issue_date": "2025-08-23",
+  "issuer": "Inglés Individual",
+  "issues": [],
+  "kind": "certificate",
+  "language": "es",
+  "original": "originals/3aca26dddef4.pdf",
+  "parents": [],
+  "skills": [
+    "Inglés"
+  ],
+  "source": {
+    "name": "Anexo-12.pdf",
+    "sha256": "3aca26dddef4cf7b3af269f596c05a0015bf7af0ef84f8ba3aec95ebc9cb9dfd",
+    "type": "file",
+    "url": null
+  },
+  "status": "ok",
+  "summary": "Diploma de inglés de tres niveles (Inglés Individual, Colima); escaneado, 2 páginas.",
+  "thumbnail": "thumbs/3aca26dddef4.webp",
+  "title": "Diploma de Inglés (3 niveles)",
+  "verification_url": null
+}

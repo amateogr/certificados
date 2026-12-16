@@ -1,0 +1,36 @@
+{
+  "added_at": "2026-12-15",
+  "category": "Finanzas y economía",
+  "confidence": {
+    "category": 0.8,
+    "expiry_date": 0.9,
+    "issue_date": 0.95,
+    "issuer": 0.95,
+    "skills": 0.5,
+    "title": 0.95
+  },
+  "credential_id": "VMBMU1YBCO4S",
+  "expiry_date": null,
+  "id": "fd0001b4e334",
+  "issue_date": "2026-06-16",
+  "issuer": "Wharton (Univ. of Pennsylvania)",
+  "issues": [],
+  "kind": "course",
+  "language": "en",
+  "original": null,
+  "parents": [],
+  "skills": [
+    "Microeconomía"
+  ],
+  "source": {
+    "name": null,
+    "sha256": "fd0001b4e334299ca1a0509dbd3d566f91e03104317002312b5b9df9c9b276a5",
+    "type": "url",
+    "url": "https://www.coursera.org/account/accomplishments/verify/VMBMU1YBCO4S"
+  },
+  "status": "ok",
+  "summary": "Curso de Wharton (Univ. of Pennsylvania) en Coursera.",
+  "thumbnail": null,
+  "title": "Microeconomics: The Power of Markets",
+  "verification_url": "https://www.coursera.org/account/accomplishments/verify/VMBMU1YBCO4S"
+}

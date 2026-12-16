@@ -1,0 +1,39 @@
+{
+  "added_at": "2026-12-15",
+  "category": "Ingeniería de software",
+  "confidence": {
+    "category": 0.8,
+    "expiry_date": 0.9,
+    "issue_date": 0.95,
+    "issuer": 0.95,
+    "skills": 0.5,
+    "title": 0.95
+  },
+  "credential_id": "BNU5RP2W3WQE",
+  "expiry_date": null,
+  "id": "065f154c4d15",
+  "issue_date": "2026-08-07",
+  "issuer": "Duke University",
+  "issues": [],
+  "kind": "course",
+  "language": "en",
+  "original": null,
+  "parents": [
+    "f35c5c4b0940"
+  ],
+  "skills": [
+    "Java",
+    "Ingeniería de software"
+  ],
+  "source": {
+    "name": null,
+    "sha256": "065f154c4d15ac1563c345b14dbb9aab7f790cc870c6ababf6ec7e1a35da5922",
+    "type": "url",
+    "url": "https://www.coursera.org/account/accomplishments/verify/BNU5RP2W3WQE"
+  },
+  "status": "ok",
+  "summary": "Curso de Duke University en Coursera.",
+  "thumbnail": null,
+  "title": "Java Programming: Solving Problems with Software",
+  "verification_url": "https://www.coursera.org/account/accomplishments/verify/BNU5RP2W3WQE"
+}

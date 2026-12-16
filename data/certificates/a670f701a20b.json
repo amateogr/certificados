@@ -1,0 +1,38 @@
+{
+  "added_at": "2026-12-15",
+  "category": "Negocios",
+  "confidence": {
+    "category": 0.8,
+    "expiry_date": 0.9,
+    "issue_date": 0.95,
+    "issuer": 0.95,
+    "skills": 0.5,
+    "title": 0.95
+  },
+  "credential_id": "Q4VRZ1Z8I1CI",
+  "expiry_date": null,
+  "id": "a670f701a20b",
+  "issue_date": "2026-09-30",
+  "issuer": "Harvard Business School Online",
+  "issues": [],
+  "kind": "course",
+  "language": "en",
+  "original": null,
+  "parents": [
+    "82939e4f17d3"
+  ],
+  "skills": [
+    "Liderazgo"
+  ],
+  "source": {
+    "name": null,
+    "sha256": "a670f701a20b9f2ef7707c6f906f68825490db8af7f28709eb16a9ee3e4be0ea",
+    "type": "url",
+    "url": "https://www.coursera.org/account/accomplishments/verify/Q4VRZ1Z8I1CI"
+  },
+  "status": "ok",
+  "summary": "Curso de Harvard Business School Online en Coursera.",
+  "thumbnail": null,
+  "title": "Becoming an Effective Leader",
+  "verification_url": "https://www.coursera.org/account/accomplishments/verify/Q4VRZ1Z8I1CI"
+}

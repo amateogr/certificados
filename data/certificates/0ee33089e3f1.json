@@ -1,0 +1,39 @@
+{
+  "added_at": "2026-12-15",
+  "category": "Negocios",
+  "confidence": {
+    "category": 0.8,
+    "expiry_date": 0.9,
+    "issue_date": 0.95,
+    "issuer": 0.95,
+    "skills": 0.5,
+    "title": 0.95
+  },
+  "credential_id": "S5H82KAIO2SM",
+  "expiry_date": null,
+  "id": "0ee33089e3f1",
+  "issue_date": "2026-09-30",
+  "issuer": "Harvard Business School Online",
+  "issues": [],
+  "kind": "course",
+  "language": "en",
+  "original": null,
+  "parents": [
+    "bc95d63ca270"
+  ],
+  "skills": [
+    "Liderazgo inclusivo",
+    "Liderazgo"
+  ],
+  "source": {
+    "name": null,
+    "sha256": "0ee33089e3f1ced5b909d03d21d7d47ac3485ded9b008259afc3b6b0173060b1",
+    "type": "url",
+    "url": "https://www.coursera.org/account/accomplishments/verify/S5H82KAIO2SM"
+  },
+  "status": "ok",
+  "summary": "Curso de Harvard Business School Online en Coursera.",
+  "thumbnail": null,
+  "title": "Developing Inclusive Leadership Practices",
+  "verification_url": "https://www.coursera.org/account/accomplishments/verify/S5H82KAIO2SM"
+}

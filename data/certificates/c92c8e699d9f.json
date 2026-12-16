@@ -1,0 +1,36 @@
+{
+  "added_at": "2026-12-15",
+  "category": "Competencias y concursos",
+  "confidence": {
+    "category": 0.8,
+    "expiry_date": 0.9,
+    "issue_date": 0.95,
+    "issuer": 0.95,
+    "skills": 0.5,
+    "title": 0.95
+  },
+  "credential_id": null,
+  "expiry_date": null,
+  "id": "c92c8e699d9f",
+  "issue_date": "2024",
+  "issuer": "Colegio Anáhuac Colima",
+  "issues": [],
+  "kind": "recognition",
+  "language": "es",
+  "original": null,
+  "parents": [],
+  "skills": [
+    "Matemáticas de olimpiada"
+  ],
+  "source": {
+    "name": "CV-reconocimiento",
+    "sha256": "c92c8e699d9f4927b3eadda9fe7ec55d0fbeca8313a1bb922491aa77dd56dee2",
+    "type": "file",
+    "url": null
+  },
+  "status": "ok",
+  "summary": "Preselección de la Olimpiada Mexicana de Matemáticas en Educación Básica.",
+  "thumbnail": null,
+  "title": "Preselección OMMEB (Educación Básica)",
+  "verification_url": null
+}

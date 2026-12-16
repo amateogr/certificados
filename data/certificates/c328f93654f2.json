@@ -1,0 +1,36 @@
+{
+  "added_at": "2026-12-15",
+  "category": "Ingeniería de software",
+  "confidence": {
+    "category": 0.8,
+    "expiry_date": 0.9,
+    "issue_date": 0.95,
+    "issuer": 0.95,
+    "skills": 0.5,
+    "title": 0.95
+  },
+  "credential_id": "3f48bfae9463",
+  "expiry_date": null,
+  "id": "c328f93654f2",
+  "issue_date": "2026-07-02",
+  "issuer": "HackerRank",
+  "issues": [],
+  "kind": "certificate",
+  "language": "en",
+  "original": null,
+  "parents": [],
+  "skills": [
+    "Python"
+  ],
+  "source": {
+    "name": null,
+    "sha256": "c328f93654f2496df8412fc03872edbb4444609fdf80913e964a0feffb6acbae",
+    "type": "url",
+    "url": "https://www.hackerrank.com/certificates/3f48bfae9463"
+  },
+  "status": "ok",
+  "summary": "Certificado de HackerRank en HackerRank.",
+  "thumbnail": null,
+  "title": "Python (Basic)",
+  "verification_url": "https://www.hackerrank.com/certificates/3f48bfae9463"
+}

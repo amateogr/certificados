@@ -1,0 +1,97 @@
+/* Design tokens — three layers: primitive → semantic → component */
+:root {
+  color-scheme: light dark;
+
+  /* 1. Primitive */
+  --p-paper-50: #faf8f3;
+  --p-paper-100: #f3efe6;
+  --p-paper-200: #e6dfcf;
+  --p-ink-900: #1d1b16;
+  --p-ink-700: #4a463c;
+  --p-ink-500: #6b6657;
+  --p-teal-800: #0b4543;
+  --p-teal-700: #0f5c5a;
+  --p-teal-100: #d6ecea;
+  --p-amber-700: #8f4d10;
+  --p-amber-100: #f8e6cf;
+  --p-night-900: #101312;
+  --p-night-800: #181c1b;
+  --p-night-700: #222726;
+  --p-night-600: #2f3533;
+  --p-bone-100: #ece8df;
+  --p-bone-300: #b7b2a4;
+  --p-teal-300: #6fd0ca;
+  --p-teal-900: #12332f;
+  --p-amber-300: #e9b36b;
+  --p-amber-900: #3b2a14;
+
+  --p-font-display: "Iowan Old Style", "Palatino Linotype", Palatino, "Book Antiqua", Georgia, serif;
+  --p-font-body: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", sans-serif;
+  --p-font-mono: ui-monospace, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace;
+
+  --p-space-1: 4px;
+  --p-space-2: 8px;
+  --p-space-3: 12px;
+  --p-space-4: 16px;
+  --p-space-5: 24px;
+  --p-space-6: 32px;
+  --p-space-7: 48px;
+  --p-space-8: 72px;
+
+  /* 2. Semantic (light) */
+  --bg: var(--p-paper-50);
+  --surface: #ffffff;
+  --surface-sunk: var(--p-paper-100);
+  --text: var(--p-ink-900);
+  --text-muted: var(--p-ink-500);
+  --text-soft: var(--p-ink-700);
+  --line: var(--p-paper-200);
+  --accent: var(--p-teal-700);
+  --accent-strong: var(--p-teal-800);
+  --accent-soft: var(--p-teal-100);
+  --on-accent: #ffffff;
+  --warn: var(--p-amber-700);
+  --warn-soft: var(--p-amber-100);
+  --focus: #1a6fd6;
+  --shadow-color: 29 27 22;
+  --backdrop: rgb(16 19 18 / 0.55);
+
+  /* 3. Component */
+  --radius-card: 14px;
+  --radius-chip: 999px;
+  --radius-control: 10px;
+  --card-border: 1px solid var(--line);
+  --card-shadow: 0 1px 2px rgb(var(--shadow-color) / 0.06), 0 6px 20px rgb(var(--shadow-color) / 0.05);
+  --card-shadow-hover: 0 2px 4px rgb(var(--shadow-color) / 0.08), 0 14px 32px rgb(var(--shadow-color) / 0.12);
+  --tint-bg-s: 45%; --tint-bg-l: 92%; --tint-fg-s: 55%; --tint-fg-l: 28%;
+  --control-height: 44px;
+  --option-height: 36px;
+  --motion-fast: 140ms;
+  --motion-base: 220ms;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: var(--p-night-900);
+    --surface: var(--p-night-800);
+    --surface-sunk: var(--p-night-700);
+    --text: var(--p-bone-100);
+    --text-muted: var(--p-bone-300);
+    --text-soft: #cfcabd;
+    --line: var(--p-night-600);
+    --accent: var(--p-teal-300);
+    --accent-strong: #9be4df;
+    --accent-soft: var(--p-teal-900);
+    --on-accent: var(--p-night-900);
+    --warn: var(--p-amber-300);
+    --warn-soft: var(--p-amber-900);
+    --focus: #7db4ff;
+    --shadow-color: 0 0 0;
+    --backdrop: rgb(0 0 0 / 0.7);
+    --tint-bg-s: 30%; --tint-bg-l: 20%; --tint-fg-s: 60%; --tint-fg-l: 78%;
+  }
+}
+
+@media (pointer: coarse) {
+  :root { --option-height: 44px; }
+}

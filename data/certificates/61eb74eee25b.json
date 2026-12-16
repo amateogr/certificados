@@ -1,0 +1,39 @@
+{
+  "added_at": "2026-12-15",
+  "category": "Ingeniería de software",
+  "confidence": {
+    "category": 0.8,
+    "expiry_date": 0.9,
+    "issue_date": 0.95,
+    "issuer": 0.95,
+    "skills": 0.5,
+    "title": 0.95
+  },
+  "credential_id": "KVXO0OE5D249",
+  "expiry_date": null,
+  "id": "61eb74eee25b",
+  "issue_date": "2026-07-28",
+  "issuer": "Stanford University",
+  "issues": [],
+  "kind": "course",
+  "language": "en",
+  "original": null,
+  "parents": [
+    "89a866db65bd"
+  ],
+  "skills": [
+    "Algoritmos",
+    "Estructuras de datos"
+  ],
+  "source": {
+    "name": null,
+    "sha256": "61eb74eee25b1a159499e22105298f5a5d12008e34102702fd44ac46384e6b87",
+    "type": "url",
+    "url": "https://www.coursera.org/account/accomplishments/verify/KVXO0OE5D249"
+  },
+  "status": "ok",
+  "summary": "Curso de Stanford University en Coursera.",
+  "thumbnail": null,
+  "title": "Graph Search, Shortest Paths, and Data Structures",
+  "verification_url": "https://www.coursera.org/account/accomplishments/verify/KVXO0OE5D249"
+}
