@@ -2,14 +2,14 @@
   "added_at": "2026-12-15",
   "category": "Ingeniería de software",
   "confidence": {
-    "category": 0.8,
-    "expiry_date": 0.9,
-    "issue_date": 0.95,
-    "issuer": 0.95,
-    "skills": 0.5,
-    "title": 0.95
+    "category": 0.9,
+    "expiry_date": 1.0,
+    "issue_date": 1.0,
+    "issuer": 1.0,
+    "skills": 1.0,
+    "title": 1.0
   },
-  "credential_id": "3f48bfae9463",
+  "credential_id": "3F48BFAE9463",
   "expiry_date": null,
   "id": "c328f93654f2",
   "issue_date": "2026-07-02",
@@ -17,10 +17,11 @@
   "issues": [],
   "kind": "certificate",
   "language": "en",
-  "original": null,
+  "original": "originals/c328f93654f2.png",
   "parents": [],
   "skills": [
-    "Python"
+    "Python",
+    "Python (Basic)"
   ],
   "source": {
     "name": null,
@@ -29,8 +30,8 @@
     "url": "https://www.hackerrank.com/certificates/3f48bfae9463"
   },
   "status": "ok",
-  "summary": "Certificado de HackerRank en HackerRank.",
-  "thumbnail": null,
+  "summary": "Certificado de aprovechamiento emitido por HackerRank a Angel Mateo G. R. por aprobar la prueba de certificación de habilidades de Python (Basic).",
+  "thumbnail": "thumbs/c328f93654f2.webp",
   "title": "Python (Basic)",
   "verification_url": "https://www.hackerrank.com/certificates/3f48bfae9463"
 }

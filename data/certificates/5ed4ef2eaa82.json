@@ -2,14 +2,14 @@
   "added_at": "2026-12-15",
   "category": "Ingeniería de software",
   "confidence": {
-    "category": 0.8,
-    "expiry_date": 0.9,
-    "issue_date": 0.95,
-    "issuer": 0.95,
-    "skills": 0.5,
-    "title": 0.95
+    "category": 0.9,
+    "expiry_date": 1.0,
+    "issue_date": 1.0,
+    "issuer": 1.0,
+    "skills": 1.0,
+    "title": 1.0
   },
-  "credential_id": "5e7458c38468",
+  "credential_id": "5E7458C38468",
   "expiry_date": null,
   "id": "5ed4ef2eaa82",
   "issue_date": "2026-07-02",
@@ -17,7 +17,7 @@
   "issues": [],
   "kind": "certificate",
   "language": "en",
-  "original": null,
+  "original": "originals/5ed4ef2eaa82.png",
   "parents": [],
   "skills": [
     "C#"
@@ -29,8 +29,8 @@
     "url": "https://www.hackerrank.com/certificates/5e7458c38468"
   },
   "status": "ok",
-  "summary": "Certificado de HackerRank en HackerRank.",
-  "thumbnail": null,
+  "summary": "Certificado de logro otorgado a Angel Mateo G. R. por aprobar la prueba de certificación de habilidades de C# (Basic) en HackerRank.",
+  "thumbnail": "thumbs/5ed4ef2eaa82.webp",
   "title": "C# (Basic)",
   "verification_url": "https://www.hackerrank.com/certificates/5e7458c38468"
 }
