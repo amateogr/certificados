@@ -1,0 +1,38 @@
+{
+  "added_at": "2026-12-17",
+  "category": "Ciencia de datos e IA",
+  "confidence": {
+    "category": 1.0,
+    "expiry_date": 1.0,
+    "issue_date": 1.0,
+    "issuer": 1.0,
+    "skills": 1.0,
+    "title": 1.0
+  },
+  "credential_id": "R1HN6LOB2TD3",
+  "expiry_date": null,
+  "id": "bccd4883e8fd",
+  "issue_date": "2026-12-17",
+  "issuer": "Microsoft",
+  "issues": [],
+  "kind": "certificate",
+  "language": "en",
+  "original": "originals/bccd4883e8fd.pdf",
+  "parents": [],
+  "skills": [
+    "Responsible AI",
+    "AI Ethics",
+    "Data Practice"
+  ],
+  "source": {
+    "name": "Coursera R1HN6LOB2TD3.pdf",
+    "sha256": "bccd4883e8fddb4ab7a5f52cf6c71c852db023d316e03b40aa2403eacf0d5ec1",
+    "type": "file",
+    "url": null
+  },
+  "status": "ok",
+  "summary": "Certificado del curso en línea \"Responsible AI Ethics and Data Practice\", ofrecido por Microsoft a través de Coursera y completado por Ángel Mateo G. R.",
+  "thumbnail": "thumbs/bccd4883e8fd.webp",
+  "title": "Responsible AI Ethics and Data Practice",
+  "verification_url": "https://coursera.org/verify/R1HN6LOB2TD3"
+}
