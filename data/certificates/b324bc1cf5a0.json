@@ -2,25 +2,37 @@
   "added_at": "2026-12-15",
   "category": "Matemáticas y estadística",
   "confidence": {
-    "category": 0.8,
-    "expiry_date": 0.9,
-    "issue_date": 0.95,
-    "issuer": 0.95,
-    "skills": 0.5,
-    "title": 0.95
+    "category": 1.0,
+    "expiry_date": 1.0,
+    "issue_date": 1.0,
+    "issuer": 0.9,
+    "skills": 0.95,
+    "title": 1.0
   },
   "credential_id": "QO73TE2E7LB4",
   "expiry_date": null,
   "id": "b324bc1cf5a0",
   "issue_date": "2026-06-30",
-  "issuer": "Johns Hopkins University",
+  "issuer": "Coursera",
   "issues": [],
   "kind": "specialization",
   "language": "en",
-  "original": null,
+  "original": "originals/b324bc1cf5a0.pdf",
   "parents": [],
   "skills": [
-    "Álgebra"
+    "Algebra",
+    "Equations",
+    "Inequalities",
+    "Functions",
+    "Applications",
+    "Polynomials",
+    "Roots",
+    "Geometry",
+    "Real numbers",
+    "Linear functions",
+    "Quadratic functions",
+    "Quantitative analysis",
+    "Logical reasoning"
   ],
   "source": {
     "name": null,
@@ -29,8 +41,8 @@
     "url": "https://www.coursera.org/account/accomplishments/specialization/QO73TE2E7LB4"
   },
   "status": "ok",
-  "summary": "Especialización de 3 cursos de Johns Hopkins University en Coursera.",
-  "thumbnail": null,
+  "summary": "Ángel Mateo G. R. completó con éxito la especialización en línea 'Algebra: Elementary to Advanced', que cubre álgebra, geometría, funciones y análisis cuantitativo.",
+  "thumbnail": "thumbs/b324bc1cf5a0.webp",
   "title": "Algebra: Elementary to Advanced",
-  "verification_url": "https://www.coursera.org/account/accomplishments/specialization/QO73TE2E7LB4"
+  "verification_url": "https://coursera.org/verify/specialization/QO73TE2E7LB4"
 }

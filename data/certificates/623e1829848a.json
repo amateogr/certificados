@@ -2,26 +2,31 @@
   "added_at": "2026-12-15",
   "category": "Matemáticas y estadística",
   "confidence": {
-    "category": 0.8,
-    "expiry_date": 0.9,
-    "issue_date": 0.95,
-    "issuer": 0.95,
-    "skills": 0.5,
-    "title": 0.95
+    "category": 1.0,
+    "expiry_date": 1.0,
+    "issue_date": 1.0,
+    "issuer": 0.9,
+    "skills": 1.0,
+    "title": 1.0
   },
   "credential_id": "3V77Y985SXEX",
   "expiry_date": null,
   "id": "623e1829848a",
   "issue_date": "2026-06-28",
-  "issuer": "UC San Diego / HSE University",
+  "issuer": "Coursera",
   "issues": [],
   "kind": "specialization",
   "language": "en",
-  "original": null,
+  "original": "originals/623e1829848a.pdf",
   "parents": [],
   "skills": [
-    "Matemática discreta",
-    "Razonamiento matemático"
+    "Mathematical Thinking in Computer Science",
+    "Combinatorics",
+    "Probability",
+    "Introduction to Graph Theory",
+    "Number Theory",
+    "Cryptography",
+    "Delivery Problem"
   ],
   "source": {
     "name": null,
@@ -30,8 +35,8 @@
     "url": "https://www.coursera.org/account/accomplishments/specialization/3V77Y985SXEX"
   },
   "status": "ok",
-  "summary": "Especialización de 5 cursos de UC San Diego / HSE University en Coursera.",
-  "thumbnail": null,
+  "summary": "Certificado otorgado a Ángel Mateo G. R. por completar la especialización en línea 'Introduction to Discrete Mathematics for Computer Science' a través de Coursera.",
+  "thumbnail": "thumbs/623e1829848a.webp",
   "title": "Introduction to Discrete Mathematics for Computer Science",
-  "verification_url": "https://www.coursera.org/account/accomplishments/specialization/3V77Y985SXEX"
+  "verification_url": "https://coursera.org/verify/specialization/3V77Y985SXEX"
 }

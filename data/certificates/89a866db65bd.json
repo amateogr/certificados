@@ -2,12 +2,12 @@
   "added_at": "2026-12-15",
   "category": "Ingeniería de software",
   "confidence": {
-    "category": 0.8,
-    "expiry_date": 0.9,
-    "issue_date": 0.95,
-    "issuer": 0.95,
-    "skills": 0.5,
-    "title": 0.95
+    "category": 0.9,
+    "expiry_date": 1.0,
+    "issue_date": 1.0,
+    "issuer": 1.0,
+    "skills": 1.0,
+    "title": 1.0
   },
   "credential_id": "088QGSP230SK",
   "expiry_date": null,
@@ -17,11 +17,19 @@
   "issues": [],
   "kind": "specialization",
   "language": "en",
-  "original": null,
+  "original": "originals/89a866db65bd.pdf",
   "parents": [],
   "skills": [
-    "Algoritmos",
-    "Estructuras de datos"
+    "Divide and Conquer",
+    "Sorting and Searching",
+    "Randomized Algorithms",
+    "Graph Search",
+    "Shortest Paths",
+    "Data Structures",
+    "Greedy Algorithms",
+    "Minimum Spanning Trees",
+    "Dynamic Programming",
+    "NP-Complete Problems"
   ],
   "source": {
     "name": null,
@@ -30,8 +38,8 @@
     "url": "https://www.coursera.org/account/accomplishments/specialization/088QGSP230SK"
   },
   "status": "ok",
-  "summary": "Especialización de 4 cursos de Stanford University en Coursera.",
-  "thumbnail": null,
+  "summary": "Certificado de la especialización en Algoritmos de Stanford University a través de Coursera, completado por Ángel Mateo G. R.",
+  "thumbnail": "thumbs/89a866db65bd.webp",
   "title": "Algorithms",
-  "verification_url": "https://www.coursera.org/account/accomplishments/specialization/088QGSP230SK"
+  "verification_url": "https://coursera.org/verify/specialization/088QGSP230SK"
 }

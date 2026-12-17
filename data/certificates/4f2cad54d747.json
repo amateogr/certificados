@@ -2,12 +2,12 @@
   "added_at": "2026-12-15",
   "category": "Ciencia de datos e IA",
   "confidence": {
-    "category": 0.8,
-    "expiry_date": 0.9,
-    "issue_date": 0.95,
-    "issuer": 0.95,
-    "skills": 0.5,
-    "title": 0.95
+    "category": 1.0,
+    "expiry_date": 1.0,
+    "issue_date": 1.0,
+    "issuer": 1.0,
+    "skills": 1.0,
+    "title": 1.0
   },
   "credential_id": "UJFBUTFLHL3S",
   "expiry_date": null,
@@ -17,10 +17,14 @@
   "issues": [],
   "kind": "specialization",
   "language": "en",
-  "original": null,
+  "original": "originals/4f2cad54d747.pdf",
   "parents": [],
   "skills": [
-    "Inteligencia artificial"
+    "Introduction to AI",
+    "Maximize Productivity With AI Tools",
+    "Discover the Art of Prompting",
+    "Use AI Responsibly",
+    "Stay Ahead of the AI Curve"
   ],
   "source": {
     "name": null,
@@ -29,8 +33,8 @@
     "url": "https://www.coursera.org/account/accomplishments/specialization/UJFBUTFLHL3S"
   },
   "status": "ok",
-  "summary": "Especialización de 5 cursos de Google en Coursera.",
-  "thumbnail": null,
+  "summary": "Certificado de la especialización Google AI Essentials completada en línea a través de Coursera, enfocada en el uso responsable y productivo de herramientas de IA.",
+  "thumbnail": "thumbs/4f2cad54d747.webp",
   "title": "Google AI Essentials",
-  "verification_url": "https://www.coursera.org/account/accomplishments/specialization/UJFBUTFLHL3S"
+  "verification_url": "https://coursera.org/verify/specialization/UJFBUTFLHL3S"
 }

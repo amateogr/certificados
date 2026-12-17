@@ -2,12 +2,12 @@
   "added_at": "2026-12-15",
   "category": "Negocios",
   "confidence": {
-    "category": 0.8,
-    "expiry_date": 0.9,
-    "issue_date": 0.95,
-    "issuer": 0.95,
-    "skills": 0.5,
-    "title": 0.95
+    "category": 1.0,
+    "expiry_date": 1.0,
+    "issue_date": 1.0,
+    "issuer": 1.0,
+    "skills": 1.0,
+    "title": 1.0
   },
   "credential_id": "6I8PLB6YZKB2",
   "expiry_date": null,
@@ -16,11 +16,15 @@
   "issuer": "Google",
   "issues": [],
   "kind": "professional-certificate",
-  "language": "en",
-  "original": null,
+  "language": "es",
+  "original": "originals/ff12df909d4b.pdf",
   "parents": [],
   "skills": [
-    "Gestión de proyectos"
+    "Project Management",
+    "Project Initiation",
+    "Project Planning",
+    "Project Execution",
+    "Agile Project Management"
   ],
   "source": {
     "name": null,
@@ -29,8 +33,8 @@
     "url": "https://www.coursera.org/account/accomplishments/professional-cert/6I8PLB6YZKB2"
   },
   "status": "ok",
-  "summary": "Certificado profesional de 7 cursos de Google en Coursera.",
-  "thumbnail": null,
+  "summary": "Certificado profesional en gestión de proyectos otorgado por Google a Ángel Mateo G. R. tras completar siete cursos en Coursera.",
+  "thumbnail": "thumbs/ff12df909d4b.webp",
   "title": "Google Project Management",
-  "verification_url": "https://www.coursera.org/account/accomplishments/professional-cert/6I8PLB6YZKB2"
+  "verification_url": "https://coursera.org/verify/professional-cert/6I8PLB6YZKB2"
 }
