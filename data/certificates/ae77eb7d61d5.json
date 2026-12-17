@@ -2,14 +2,14 @@
   "added_at": "2026-12-15",
   "category": "Ingeniería de software",
   "confidence": {
-    "category": 0.8,
-    "expiry_date": 0.9,
-    "issue_date": 0.95,
-    "issuer": 0.95,
-    "skills": 0.5,
-    "title": 0.95
+    "category": 0.9,
+    "expiry_date": 1.0,
+    "issue_date": 1.0,
+    "issuer": 1.0,
+    "skills": 1.0,
+    "title": 1.0
   },
-  "credential_id": "1cc741590b61",
+  "credential_id": "1CC741590B61",
   "expiry_date": null,
   "id": "ae77eb7d61d5",
   "issue_date": "2026-08-01",
@@ -17,10 +17,10 @@
   "issues": [],
   "kind": "certificate",
   "language": "en",
-  "original": null,
+  "original": "originals/ae77eb7d61d5.pdf",
   "parents": [],
   "skills": [
-    "Node.js"
+    "Node"
   ],
   "source": {
     "name": null,
@@ -29,8 +29,8 @@
     "url": "https://www.hackerrank.com/certificates/1cc741590b61"
   },
   "status": "ok",
-  "summary": "Certificado de HackerRank en HackerRank.",
-  "thumbnail": null,
+  "summary": "Certificado de cumplimiento otorgado a Angel Mateo G. R. por aprobar la prueba de certificación de habilidades de HackerRank en Node (Basic).",
+  "thumbnail": "thumbs/ae77eb7d61d5.webp",
   "title": "Node (Basic)",
   "verification_url": "https://www.hackerrank.com/certificates/1cc741590b61"
 }

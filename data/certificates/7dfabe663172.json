@@ -2,14 +2,14 @@
   "added_at": "2026-12-15",
   "category": "Ingeniería de software",
   "confidence": {
-    "category": 0.8,
-    "expiry_date": 0.9,
-    "issue_date": 0.95,
-    "issuer": 0.95,
-    "skills": 0.5,
-    "title": 0.95
+    "category": 1.0,
+    "expiry_date": 1.0,
+    "issue_date": 1.0,
+    "issuer": 1.0,
+    "skills": 1.0,
+    "title": 1.0
   },
-  "credential_id": "5fe91a342ee2",
+  "credential_id": "5FE91A342EE2",
   "expiry_date": null,
   "id": "7dfabe663172",
   "issue_date": "2026-08-01",
@@ -17,11 +17,10 @@
   "issues": [],
   "kind": "certificate",
   "language": "en",
-  "original": null,
+  "original": "originals/7dfabe663172.pdf",
   "parents": [],
   "skills": [
-    "Ingeniería de software",
-    "Resolución de problemas"
+    "Software Engineer"
   ],
   "source": {
     "name": null,
@@ -30,8 +29,8 @@
     "url": "https://www.hackerrank.com/certificates/5fe91a342ee2"
   },
   "status": "ok",
-  "summary": "Certificado de HackerRank en HackerRank.",
-  "thumbnail": null,
+  "summary": "Certificado de logro otorgado por HackerRank a Angel Mateo G. R. por aprobar la prueba de certificación del rol de Software Engineer.",
+  "thumbnail": "thumbs/7dfabe663172.webp",
   "title": "Software Engineer",
   "verification_url": "https://www.hackerrank.com/certificates/5fe91a342ee2"
 }

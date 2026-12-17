@@ -1,0 +1,36 @@
+{
+  "added_at": "2026-12-17",
+  "category": "Ingeniería de software",
+  "confidence": {
+    "category": 1.0,
+    "expiry_date": 1.0,
+    "issue_date": 1.0,
+    "issuer": 1.0,
+    "skills": 0.9,
+    "title": 1.0
+  },
+  "credential_id": "E8193FA6F2EO",
+  "expiry_date": null,
+  "id": "96a90e0ab283",
+  "issue_date": "2026-08-01",
+  "issuer": "HackerRank",
+  "issues": [],
+  "kind": "certificate",
+  "language": "en",
+  "original": "originals/96a90e0ab283.pdf",
+  "parents": [],
+  "skills": [
+    "Software Engineer Intern"
+  ],
+  "source": {
+    "name": "software_engineer_intern certificate.pdf",
+    "sha256": "96a90e0ab283c85881706897a646f501a5af54e80e05c9e32ede84b29c934afb",
+    "type": "file",
+    "url": null
+  },
+  "status": "ok",
+  "summary": "Certificado de logro otorgado por HackerRank a Angel Mateo G. R. por aprobar la prueba de certificación de rol de Software Engineer Intern.",
+  "thumbnail": "thumbs/96a90e0ab283.webp",
+  "title": "Software Engineer Intern",
+  "verification_url": null
+}

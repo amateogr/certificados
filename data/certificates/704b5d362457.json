@@ -2,14 +2,14 @@
   "added_at": "2026-12-15",
   "category": "Ingeniería de software",
   "confidence": {
-    "category": 0.8,
-    "expiry_date": 0.9,
-    "issue_date": 0.95,
-    "issuer": 0.95,
-    "skills": 0.5,
-    "title": 0.95
+    "category": 1.0,
+    "expiry_date": 1.0,
+    "issue_date": 1.0,
+    "issuer": 1.0,
+    "skills": 1.0,
+    "title": 1.0
   },
-  "credential_id": "86115196ce40",
+  "credential_id": "86115196CE40",
   "expiry_date": null,
   "id": "704b5d362457",
   "issue_date": "2026-08-01",
@@ -17,10 +17,11 @@
   "issues": [],
   "kind": "certificate",
   "language": "en",
-  "original": null,
+  "original": "originals/704b5d362457.pdf",
   "parents": [],
   "skills": [
-    "CSS"
+    "CSS",
+    "CSS (Basic)"
   ],
   "source": {
     "name": null,
@@ -29,8 +30,8 @@
     "url": "https://www.hackerrank.com/certificates/86115196ce40"
   },
   "status": "ok",
-  "summary": "Certificado de HackerRank en HackerRank.",
-  "thumbnail": null,
+  "summary": "Certificado de Accomplishment otorgado por HackerRank a Angel Mateo G. R. por aprobar la prueba de certificación de habilidades en CSS (Basic) el 1 de agosto de 2026.",
+  "thumbnail": "thumbs/704b5d362457.webp",
   "title": "CSS (Basic)",
   "verification_url": "https://www.hackerrank.com/certificates/86115196ce40"
 }
