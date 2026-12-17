@@ -1,0 +1,41 @@
+{
+  "added_at": "2026-12-17",
+  "category": "Matemáticas y estadística",
+  "confidence": {
+    "category": 1.0,
+    "expiry_date": 1.0,
+    "issue_date": 1.0,
+    "issuer": 0.3,
+    "skills": 1.0,
+    "title": 0.3
+  },
+  "credential_id": null,
+  "expiry_date": null,
+  "id": "7473b7420534",
+  "issue_date": "2023-07-23",
+  "issuer": "Comité de Olimpiadas de Matemáticas de Colima",
+  "issues": [
+    "title: not found in source text",
+    "issuer: not found in source text",
+    "title: low confidence (0.30)",
+    "issuer: low confidence (0.30)"
+  ],
+  "kind": "certificate",
+  "language": "es",
+  "original": "originals/7473b7420534.pdf",
+  "parents": [],
+  "skills": [
+    "Combinatoria"
+  ],
+  "source": {
+    "name": "Constancia-Curso Intensivo OMM.pdf",
+    "sha256": "7473b74205342ff60573d5b80add56b4e06272865ff540e221b918f7c3fc79b4",
+    "type": "file",
+    "url": null
+  },
+  "status": "needs-review",
+  "summary": "Constancia otorgada a Ángel Mateo García Ramírez por participar en el Curso Intensivo de Combinatoria 2023, con una duración de 14 horas.",
+  "thumbnail": "thumbs/7473b7420534.webp",
+  "title": "Curso Intensivo de Combinatoria 2023",
+  "verification_url": null
+}

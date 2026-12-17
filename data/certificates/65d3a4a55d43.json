@@ -1,0 +1,42 @@
+{
+  "added_at": "2026-12-17",
+  "category": "Matemáticas y estadística",
+  "confidence": {
+    "category": 1.0,
+    "expiry_date": 1.0,
+    "issue_date": 1.0,
+    "issuer": 0.3,
+    "skills": 1.0,
+    "title": 0.3
+  },
+  "credential_id": null,
+  "expiry_date": null,
+  "id": "65d3a4a55d43",
+  "issue_date": "2025-02-28",
+  "issuer": "Universidad de Colima",
+  "issues": [
+    "title: not found in source text",
+    "issuer: not found in source text",
+    "title: low confidence (0.30)",
+    "issuer: low confidence (0.30)"
+  ],
+  "kind": "certificate",
+  "language": "es",
+  "original": "originals/65d3a4a55d43.pdf",
+  "parents": [],
+  "skills": [
+    "Física",
+    "Matemáticas"
+  ],
+  "source": {
+    "name": "García Ramírez Ángel Mateo.pdf",
+    "sha256": "65d3a4a55d43885f69c1af93573c732e71c2e9d75fad5d3928c5ef5aacff5761",
+    "type": "file",
+    "url": null
+  },
+  "status": "needs-review",
+  "summary": "Constancia otorgada por la Universidad de Colima a García Ramírez Ángel Mateo por su participación en el décimo Concurso \"Silvia Torres\" de Física y Matemáticas.",
+  "thumbnail": "thumbs/65d3a4a55d43.webp",
+  "title": "10ma semana de Física y Matemáticas",
+  "verification_url": null
+}

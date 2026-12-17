@@ -1,0 +1,42 @@
+{
+  "added_at": "2026-12-17",
+  "category": "Competencias y concursos",
+  "confidence": {
+    "category": 1.0,
+    "expiry_date": 1.0,
+    "issue_date": 1.0,
+    "issuer": 0.3,
+    "skills": 0.8,
+    "title": 0.3
+  },
+  "credential_id": null,
+  "expiry_date": null,
+  "id": "759f284f5293",
+  "issue_date": "2024-05-24",
+  "issuer": "Comité de Olimpiadas de Matemáticas de Colima",
+  "issues": [
+    "title: not found in source text",
+    "issuer: not found in source text",
+    "title: low confidence (0.30)",
+    "issuer: low confidence (0.30)"
+  ],
+  "kind": "certificate",
+  "language": "es",
+  "original": "originals/759f284f5293.pdf",
+  "parents": [],
+  "skills": [
+    "Matemáticas",
+    "Resolución de problemas"
+  ],
+  "source": {
+    "name": "Reconocimiento OMM-2024.pdf",
+    "sha256": "759f284f529357eceffb65aff3b6dcbb0f1bcf5c85d3ba278dc1f71d36dcc8df",
+    "type": "file",
+    "url": null
+  },
+  "status": "needs-review",
+  "summary": "Reconocimiento otorgado a Ángel Mateo García Ramírez por obtener uno de los mejores puntajes en el Examen Preselectivo de la Olimpiada de Matemáticas de Colima en 2024.",
+  "thumbnail": "thumbs/759f284f5293.webp",
+  "title": "Examen Preselectivo - 38o Concurso Nacional de la Olimpiada Mexicana de Matemáticas",
+  "verification_url": null
+}

@@ -1,0 +1,41 @@
+{
+  "added_at": "2026-12-17",
+  "category": "Competencias y concursos",
+  "confidence": {
+    "category": 0.9,
+    "expiry_date": 1.0,
+    "issue_date": 1.0,
+    "issuer": 0.3,
+    "skills": 0.9,
+    "title": 0.3
+  },
+  "credential_id": null,
+  "expiry_date": null,
+  "id": "5c18245d32bf",
+  "issue_date": "2023-05-31",
+  "issuer": "Comité de Olimpiadas de Matemáticas de Colima",
+  "issues": [
+    "title: not found in source text",
+    "issuer: not found in source text",
+    "title: low confidence (0.30)",
+    "issuer: low confidence (0.30)"
+  ],
+  "kind": "certificate",
+  "language": "es",
+  "original": "originals/5c18245d32bf.pdf",
+  "parents": [],
+  "skills": [
+    "Matemáticas"
+  ],
+  "source": {
+    "name": "Reconocimiento OMM-2023.pdf",
+    "sha256": "5c18245d32bf440a9e0df02013759e78ad34f2ad48b4341de311b066b02e70d7",
+    "type": "file",
+    "url": null
+  },
+  "status": "needs-review",
+  "summary": "Reconocimiento otorgado a Ángel Mateo García Ramírez por haber sido elegido para formar parte de la Preselección de Colima para el Concurso Nacional de la Olimpiada Mexicana de Matemáticas.",
+  "thumbnail": "thumbs/5c18245d32bf.webp",
+  "title": "Reconocimiento por formar parte de la Preselección de Colima",
+  "verification_url": null
+}

@@ -1,0 +1,38 @@
+{
+  "added_at": "2026-12-17",
+  "category": "Ciencias",
+  "confidence": {
+    "category": 0.9,
+    "expiry_date": 0.0,
+    "issue_date": 0.0,
+    "issuer": 0.0,
+    "skills": 0.8,
+    "title": 1.0
+  },
+  "credential_id": null,
+  "expiry_date": null,
+  "id": "3f40efb6ce53",
+  "issue_date": null,
+  "issuer": null,
+  "issues": [
+    "issuer: missing"
+  ],
+  "kind": "certificate",
+  "language": "es",
+  "original": "originals/3f40efb6ce53.pdf",
+  "parents": [],
+  "skills": [
+    "Ciencia"
+  ],
+  "source": {
+    "name": "constancia Taller Ciencia Viva On Line-91.pdf",
+    "sha256": "3f40efb6ce531c81887d3d13a26b8b783642c050d4f402af9ec92bb4ff6d993f",
+    "type": "file",
+    "url": null
+  },
+  "status": "needs-review",
+  "summary": "Certificado de participación en el Taller “Ciencia Viva” en línea, con una duración de 6 horas, enfocado en el área científica.",
+  "thumbnail": "thumbs/3f40efb6ce53.webp",
+  "title": "Taller “Ciencia Viva” en línea",
+  "verification_url": null
+}

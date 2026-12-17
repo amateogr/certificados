@@ -1,0 +1,37 @@
+{
+  "added_at": "2026-12-17",
+  "category": "Otro",
+  "confidence": {
+    "category": 1.0,
+    "expiry_date": 0.0,
+    "issue_date": 0.0,
+    "issuer": 0.0,
+    "skills": 1.0,
+    "title": 0.0
+  },
+  "credential_id": null,
+  "expiry_date": null,
+  "id": "c31c54746ebd",
+  "issue_date": null,
+  "issuer": null,
+  "issues": [
+    "title: missing",
+    "issuer: missing"
+  ],
+  "kind": "certificate",
+  "language": null,
+  "original": "originals/c31c54746ebd.pdf",
+  "parents": [],
+  "skills": [],
+  "source": {
+    "name": "Diploma-Ingles Individual.pdf",
+    "sha256": "c31c54746ebd74dbf119355ad2e0dd15a199b7423807cc7e9a7eeb0661206759",
+    "type": "file",
+    "url": null
+  },
+  "status": "needs-review",
+  "summary": "Documento ilegible o sin contenido de certificado, solo contiene marcas de digitalización.",
+  "thumbnail": "thumbs/c31c54746ebd.webp",
+  "title": null,
+  "verification_url": null
+}
