@@ -3,13 +3,13 @@
   "category": "Ingeniería de software",
   "confidence": {
     "category": 0.8,
-    "expiry_date": 0.9,
-    "issue_date": 0.95,
-    "issuer": 0.95,
-    "skills": 0.5,
-    "title": 0.95
+    "expiry_date": 1.0,
+    "issue_date": 1.0,
+    "issuer": 1.0,
+    "skills": 1.0,
+    "title": 1.0
   },
-  "credential_id": "994a9cd9ba3c",
+  "credential_id": "994A9CD9BA3C",
   "expiry_date": null,
   "id": "fc9e47dd99ad",
   "issue_date": "2026-07-31",
@@ -17,11 +17,10 @@
   "issues": [],
   "kind": "certificate",
   "language": "en",
-  "original": null,
+  "original": "originals/fc9e47dd99ad.pdf",
   "parents": [],
   "skills": [
-    "Resolución de problemas",
-    "Algoritmos"
+    "Problem Solving"
   ],
   "source": {
     "name": null,
@@ -30,8 +29,8 @@
     "url": "https://www.hackerrank.com/certificates/994a9cd9ba3c"
   },
   "status": "ok",
-  "summary": "Certificado de HackerRank en HackerRank.",
-  "thumbnail": null,
+  "summary": "Certificado de logro otorgado a Angel Mateo G. R. por HackerRank tras aprobar la prueba de certificación de habilidades en Problem Solving (Basic) el 31 de julio de 2026.",
+  "thumbnail": "thumbs/fc9e47dd99ad.webp",
   "title": "Problem Solving (Basic)",
   "verification_url": "https://www.hackerrank.com/certificates/994a9cd9ba3c"
 }
