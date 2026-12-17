@@ -2,14 +2,14 @@
   "added_at": "2026-12-15",
   "category": "Ingeniería de software",
   "confidence": {
-    "category": 0.8,
-    "expiry_date": 0.9,
-    "issue_date": 0.95,
-    "issuer": 0.95,
-    "skills": 0.5,
-    "title": 0.95
+    "category": 1.0,
+    "expiry_date": 1.0,
+    "issue_date": 1.0,
+    "issuer": 1.0,
+    "skills": 1.0,
+    "title": 1.0
   },
-  "credential_id": "67ddb5facf54",
+  "credential_id": "67DDB5FACF54",
   "expiry_date": null,
   "id": "2c2e6c290f73",
   "issue_date": "2026-08-03",
@@ -17,7 +17,7 @@
   "issues": [],
   "kind": "certificate",
   "language": "en",
-  "original": null,
+  "original": "originals/2c2e6c290f73.pdf",
   "parents": [],
   "skills": [
     "JavaScript"
@@ -29,8 +29,8 @@
     "url": "https://www.hackerrank.com/certificates/67ddb5facf54"
   },
   "status": "ok",
-  "summary": "Certificado de HackerRank en HackerRank.",
-  "thumbnail": null,
+  "summary": "Certificado de aprovechamiento emitido por HackerRank a favor de Angel Mateo G. R. por aprobar la prueba de certificación de habilidades de JavaScript (Intermediate).",
+  "thumbnail": "thumbs/2c2e6c290f73.webp",
   "title": "JavaScript (Intermediate)",
   "verification_url": "https://www.hackerrank.com/certificates/67ddb5facf54"
 }

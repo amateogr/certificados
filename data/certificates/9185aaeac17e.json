@@ -1,0 +1,37 @@
+{
+  "added_at": "2026-12-17",
+  "category": "Ingeniería de software",
+  "confidence": {
+    "category": 1.0,
+    "expiry_date": 1.0,
+    "issue_date": 1.0,
+    "issuer": 1.0,
+    "skills": 1.0,
+    "title": 1.0
+  },
+  "credential_id": "7D5ED3A45305",
+  "expiry_date": null,
+  "id": "9185aaeac17e",
+  "issue_date": "2026-12-16",
+  "issuer": "HackerRank",
+  "issues": [],
+  "kind": "certificate",
+  "language": "en",
+  "original": "originals/9185aaeac17e.pdf",
+  "parents": [],
+  "skills": [
+    "Go",
+    "Go (Intermediate)"
+  ],
+  "source": {
+    "name": "golang_intermediate certificate.pdf",
+    "sha256": "9185aaeac17ec30b29b9bcc28ebeca7f4d1c31e266dd5bc79ba90ec733ec7819",
+    "type": "file",
+    "url": null
+  },
+  "status": "ok",
+  "summary": "Certificado de aprobación emitido por HackerRank a Angel Mateo G. R. por completar la prueba de habilidades de Go (Intermediate).",
+  "thumbnail": "thumbs/9185aaeac17e.webp",
+  "title": "Go (Intermediate)",
+  "verification_url": null
+}
