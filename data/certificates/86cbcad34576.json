@@ -1,0 +1,39 @@
+{
+  "added_at": "2026-12-18",
+  "category": "Ciberseguridad",
+  "confidence": {
+    "category": 0.9,
+    "expiry_date": 1.0,
+    "issue_date": 1.0,
+    "issuer": 1.0,
+    "skills": 0.9,
+    "title": 1.0
+  },
+  "credential_id": "D5JJ6EXUJN1R",
+  "expiry_date": null,
+  "id": "86cbcad34576",
+  "issue_date": "2026-12-18",
+  "issuer": "Vanderbilt University",
+  "issues": [],
+  "kind": "certificate",
+  "language": "en",
+  "original": "originals/86cbcad34576.pdf",
+  "parents": [],
+  "skills": [
+    "Generative AI",
+    "Cybersecurity",
+    "Privacy",
+    "Leadership"
+  ],
+  "source": {
+    "name": "Coursera D5JJ6EXUJN1R.pdf",
+    "sha256": "86cbcad34576c33730cbb90e6736623ab5c62bfe201d07661d2e3dc88b099b5f",
+    "type": "file",
+    "url": null
+  },
+  "status": "ok",
+  "summary": "Certificado del curso en línea 'Generative AI Cybersecurity & Privacy for Leaders: A Primer' emitido por Vanderbilt University a través de Coursera.",
+  "thumbnail": "thumbs/86cbcad34576.webp",
+  "title": "Generative AI Cybersecurity & Privacy for Leaders: A Primer",
+  "verification_url": "https://coursera.org/verify/D5JJ6EXUJN1R"
+}
