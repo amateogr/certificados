@@ -1,0 +1,37 @@
+{
+  "added_at": "2026-12-19",
+  "category": "Ciencia de datos e IA",
+  "confidence": {
+    "category": 1.0,
+    "expiry_date": 1.0,
+    "issue_date": 1.0,
+    "issuer": 1.0,
+    "skills": 1.0,
+    "title": 1.0
+  },
+  "credential_id": "V7IM1NPZJPRS",
+  "expiry_date": null,
+  "id": "d4b613b97f63",
+  "issue_date": "2026-12-19",
+  "issuer": "Microsoft",
+  "issues": [],
+  "kind": "certificate",
+  "language": "en",
+  "original": "originals/d4b613b97f63.pdf",
+  "parents": [],
+  "skills": [
+    "AI Governance",
+    "Organizational Architecture"
+  ],
+  "source": {
+    "name": "Coursera V7IM1NPZJPRS.pdf",
+    "sha256": "d4b613b97f631115c78079e22128661ff32a94d0c725816e6d7cf672274d981c",
+    "type": "file",
+    "url": null
+  },
+  "status": "ok",
+  "summary": "Certificado de finalización del curso en línea AI Governance and Organizational Architecture, emitido por Microsoft a través de Coursera a nombre de Ángel Mateo G. R.",
+  "thumbnail": "thumbs/d4b613b97f63.webp",
+  "title": "AI Governance and Organizational Architecture",
+  "verification_url": "https://coursera.org/verify/V7IM1NPZJPRS"
+}
