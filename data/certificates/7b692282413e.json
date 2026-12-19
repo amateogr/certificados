@@ -1,0 +1,38 @@
+{
+  "added_at": "2026-12-19",
+  "category": "Ciencia de datos e IA",
+  "confidence": {
+    "category": 0.9,
+    "expiry_date": 1.0,
+    "issue_date": 1.0,
+    "issuer": 1.0,
+    "skills": 0.9,
+    "title": 1.0
+  },
+  "credential_id": "AK1ZZEULUMFM",
+  "expiry_date": null,
+  "id": "7b692282413e",
+  "issue_date": "2026-12-19",
+  "issuer": "University of Illinois Urbana-Champaign",
+  "issues": [],
+  "kind": "certificate",
+  "language": "en",
+  "original": "originals/7b692282413e.pdf",
+  "parents": [],
+  "skills": [
+    "AI Legal Compliance",
+    "Rules and Standards",
+    "Third-Party Risk"
+  ],
+  "source": {
+    "name": "Coursera AK1ZZEULUMFM.pdf",
+    "sha256": "7b692282413ec1e2ae59058a390ce582d4597832cf2e92196ca56156ea10d56a",
+    "type": "file",
+    "url": null
+  },
+  "status": "ok",
+  "summary": "Certificado del curso en línea 'AI Legal Compliance: Rules, Standards, and Third-Party Risk' emitido por la Universidad de Illinois Urbana-Champaign a través de Coursera.",
+  "thumbnail": "thumbs/7b692282413e.webp",
+  "title": "AI Legal Compliance: Rules, Standards, and Third-Party Risk",
+  "verification_url": "https://coursera.org/verify/AK1ZZEULUMFM"
+}
