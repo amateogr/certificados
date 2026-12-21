@@ -1,0 +1,38 @@
+{
+  "added_at": "2026-12-21",
+  "category": "Ciberseguridad",
+  "confidence": {
+    "category": 1.0,
+    "expiry_date": 1.0,
+    "issue_date": 1.0,
+    "issuer": 1.0,
+    "skills": 1.0,
+    "title": 1.0
+  },
+  "credential_id": "M8MLCQZXYJT8",
+  "expiry_date": null,
+  "id": "1be0020c9a2d",
+  "issue_date": "2026-12-21",
+  "issuer": "Johns Hopkins University",
+  "issues": [],
+  "kind": "certificate",
+  "language": "en",
+  "original": "originals/1be0020c9a2d.pdf",
+  "parents": [],
+  "skills": [
+    "Machine Learning",
+    "Cybersecurity",
+    "Emerging Technologies"
+  ],
+  "source": {
+    "name": "Coursera M8MLCQZXYJT8.pdf",
+    "sha256": "1be0020c9a2dc197ae39f6ef719fa353392dc4d842c7114317461935ed814e76",
+    "type": "file",
+    "url": null
+  },
+  "status": "ok",
+  "summary": "Certificado del curso en línea 'Machine Learning and Emerging Technologies in Cybersecurity', autorizado por Johns Hopkins University y ofrecido a través de Coursera.",
+  "thumbnail": "thumbs/1be0020c9a2d.webp",
+  "title": "Machine Learning and Emerging Technologies in Cybersecurity",
+  "verification_url": "https://coursera.org/verify/M8MLCQZXYJT8"
+}
