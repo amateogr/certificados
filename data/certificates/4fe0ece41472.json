@@ -1,0 +1,36 @@
+{
+  "added_at": "2026-12-22",
+  "category": "Ingeniería de software",
+  "confidence": {
+    "category": 0.8,
+    "expiry_date": 1.0,
+    "issue_date": 1.0,
+    "issuer": 1.0,
+    "skills": 0.9,
+    "title": 1.0
+  },
+  "credential_id": "WCJ0GMM808SU",
+  "expiry_date": null,
+  "id": "4fe0ece41472",
+  "issue_date": "2026-12-22",
+  "issuer": "IBM",
+  "issues": [],
+  "kind": "certificate",
+  "language": "en",
+  "original": "originals/4fe0ece41472.pdf",
+  "parents": [],
+  "skills": [
+    "Enterprise Computing"
+  ],
+  "source": {
+    "name": "Coursera WCJ0GMM808SU.pdf",
+    "sha256": "4fe0ece414727cffde4394b9e027a3bff8338e65f1a8a0c48bb99ae7b047f221",
+    "type": "file",
+    "url": null
+  },
+  "status": "ok",
+  "summary": "Certificado del curso en línea \"Introduction to Enterprise Computing\" ofrecido por IBM a través de Coursera y completado por Ángel Mateo G. R.",
+  "thumbnail": "thumbs/4fe0ece41472.webp",
+  "title": "Introduction to Enterprise Computing",
+  "verification_url": "https://coursera.org/verify/WCJ0GMM808SU"
+}
