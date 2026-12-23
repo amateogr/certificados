@@ -1,0 +1,38 @@
+{
+  "added_at": "2026-12-23",
+  "category": "Ciberseguridad",
+  "confidence": {
+    "category": 1.0,
+    "expiry_date": 1.0,
+    "issue_date": 1.0,
+    "issuer": 1.0,
+    "skills": 0.9,
+    "title": 1.0
+  },
+  "credential_id": "L6IH62A9P4O6",
+  "expiry_date": null,
+  "id": "3a1aad9996d3",
+  "issue_date": "2026-12-23",
+  "issuer": "Macquarie University",
+  "issues": [],
+  "kind": "certificate",
+  "language": "en",
+  "original": "originals/3a1aad9996d3.pdf",
+  "parents": [],
+  "skills": [
+    "Adversarial AI",
+    "Machine Learning Systems",
+    "AI Governance"
+  ],
+  "source": {
+    "name": "Coursera L6IH62A9P4O6.pdf",
+    "sha256": "3a1aad9996d3ff4ef326ed32288d5ee46f38ac1d3b3b3734065801e5139d3e8b",
+    "type": "file",
+    "url": null
+  },
+  "status": "ok",
+  "summary": "Certificado de la Universidad Macquarie en Coursera que acredita que Ángel Mateo G. R. completó el curso Adversarial AI: Attacking, Defending & Governing ML Systems.",
+  "thumbnail": "thumbs/3a1aad9996d3.webp",
+  "title": "Adversarial AI: Attacking, Defending & Governing ML Systems",
+  "verification_url": "https://coursera.org/verify/L6IH62A9P4O6"
+}
