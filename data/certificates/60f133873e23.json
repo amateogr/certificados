@@ -1,0 +1,36 @@
+{
+  "added_at": "2026-12-24",
+  "category": "Ciencia de datos e IA",
+  "confidence": {
+    "category": 1.0,
+    "expiry_date": 1.0,
+    "issue_date": 1.0,
+    "issuer": 1.0,
+    "skills": 0.9,
+    "title": 1.0
+  },
+  "credential_id": "YNG6ANM3KV1N",
+  "expiry_date": null,
+  "id": "60f133873e23",
+  "issue_date": "2026-12-24",
+  "issuer": "University of Pennsylvania",
+  "issues": [],
+  "kind": "certificate",
+  "language": "en",
+  "original": "originals/60f133873e23.pdf",
+  "parents": [],
+  "skills": [
+    "AI Fundamentals"
+  ],
+  "source": {
+    "name": "Coursera YNG6ANM3KV1N.pdf",
+    "sha256": "60f133873e2335b1fc976bb15ae323aed99fc424e76faa1b7efdd6f6d4d6497a",
+    "type": "file",
+    "url": null
+  },
+  "status": "ok",
+  "summary": "Certificado del curso en línea \"AI Fundamentals for Non-Data Scientists\" emitido por la University of Pennsylvania a través de Coursera.",
+  "thumbnail": "thumbs/60f133873e23.webp",
+  "title": "AI Fundamentals for Non-Data Scientists",
+  "verification_url": "https://coursera.org/verify/YNG6ANM3KV1N"
+}
