@@ -1,0 +1,36 @@
+{
+  "added_at": "2026-12-26",
+  "category": "Ingeniería de software",
+  "confidence": {
+    "category": 0.8,
+    "expiry_date": 1.0,
+    "issue_date": 1.0,
+    "issuer": 1.0,
+    "skills": 1.0,
+    "title": 1.0
+  },
+  "credential_id": null,
+  "expiry_date": null,
+  "id": "455e187508ab",
+  "issue_date": "2026-12-26",
+  "issuer": "Kaggle",
+  "issues": [],
+  "kind": "certificate",
+  "language": "en",
+  "original": "originals/455e187508ab.png",
+  "parents": [],
+  "skills": [
+    "Programming"
+  ],
+  "source": {
+    "name": "Angel M G.R. - Intro to Programming.png",
+    "sha256": "455e187508ab41a0125136421cb499dce61996a73401a156fadac09257972a67",
+    "type": "file",
+    "url": null
+  },
+  "status": "ok",
+  "summary": "Certificado de finalización del curso 'Intro to Programming' emitido por Kaggle a nombre de Angel M G.R. el 26 de diciembre de 2026.",
+  "thumbnail": "thumbs/455e187508ab.webp",
+  "title": "Intro to Programming",
+  "verification_url": null
+}
