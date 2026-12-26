@@ -1,0 +1,38 @@
+{
+  "added_at": "2026-12-26",
+  "category": "Negocios",
+  "confidence": {
+    "category": 0.9,
+    "expiry_date": 1.0,
+    "issue_date": 1.0,
+    "issuer": 1.0,
+    "skills": 0.9,
+    "title": 1.0
+  },
+  "credential_id": "SOIKLO6TXQ25",
+  "expiry_date": null,
+  "id": "03f0b24b4f35",
+  "issue_date": "2026-12-26",
+  "issuer": "University of Pennsylvania",
+  "issues": [],
+  "kind": "certificate",
+  "language": "en",
+  "original": "originals/03f0b24b4f35.pdf",
+  "parents": [],
+  "skills": [
+    "AI Applications",
+    "Marketing",
+    "Finance"
+  ],
+  "source": {
+    "name": "Coursera SOIKLO6TXQ25.pdf",
+    "sha256": "03f0b24b4f35a38fdd52fc613300bcf06c1bc6122110a78c79adb33cc5a8c1ac",
+    "type": "file",
+    "url": null
+  },
+  "status": "ok",
+  "summary": "Certificado del curso en línea \"AI Applications in Marketing and Finance\", ofrecido por University of Pennsylvania a través de Coursera.",
+  "thumbnail": "thumbs/03f0b24b4f35.webp",
+  "title": "AI Applications in Marketing and Finance",
+  "verification_url": "https://coursera.org/verify/SOIKLO6TXQ25"
+}
