@@ -1,0 +1,37 @@
+{
+  "added_at": "2026-12-28",
+  "category": "Negocios",
+  "confidence": {
+    "category": 0.9,
+    "expiry_date": 1.0,
+    "issue_date": 1.0,
+    "issuer": 1.0,
+    "skills": 0.9,
+    "title": 1.0
+  },
+  "credential_id": "8W9QNSCGCLGE",
+  "expiry_date": null,
+  "id": "0c8db9f46abd",
+  "issue_date": "2026-12-28",
+  "issuer": "University of Pennsylvania",
+  "issues": [],
+  "kind": "certificate",
+  "language": "en",
+  "original": "originals/0c8db9f46abd.pdf",
+  "parents": [],
+  "skills": [
+    "AI Applications",
+    "People Management"
+  ],
+  "source": {
+    "name": "Coursera 8W9QNSCGCLGE.pdf",
+    "sha256": "0c8db9f46abd24882ff778c238f0066905b4df360215b694fe0f388213bd9c4a",
+    "type": "file",
+    "url": null
+  },
+  "status": "ok",
+  "summary": "Certificado del curso en línea 'AI Applications in People Management' ofrecido por la University of Pennsylvania a través de Coursera y completado por Ángel Mateo G. R.",
+  "thumbnail": "thumbs/0c8db9f46abd.webp",
+  "title": "AI Applications in People Management",
+  "verification_url": "https://coursera.org/verify/8W9QNSCGCLGE"
+}
