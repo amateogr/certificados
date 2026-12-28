@@ -1,0 +1,36 @@
+{
+  "added_at": "2026-12-28",
+  "category": "Ciencia de datos e IA",
+  "confidence": {
+    "category": 0.9,
+    "expiry_date": 1.0,
+    "issue_date": 1.0,
+    "issuer": 1.0,
+    "skills": 1.0,
+    "title": 1.0
+  },
+  "credential_id": null,
+  "expiry_date": null,
+  "id": "63ed504712f5",
+  "issue_date": "2026-12-28",
+  "issuer": "Kaggle",
+  "issues": [],
+  "kind": "certificate",
+  "language": "en",
+  "original": "originals/63ed504712f5.png",
+  "parents": [],
+  "skills": [
+    "Python"
+  ],
+  "source": {
+    "name": "Angel M G.R. - Python.png",
+    "sha256": "63ed504712f56dd2df17165788e4ef3fed1eab1b889252255eab1ac9b2347eca",
+    "type": "file",
+    "url": null
+  },
+  "status": "ok",
+  "summary": "Certificado de finalización del curso de Python emitido por Kaggle a nombre de Angel M G.R. el 28 de diciembre de 2026.",
+  "thumbnail": "thumbs/63ed504712f5.webp",
+  "title": "Python",
+  "verification_url": null
+}
