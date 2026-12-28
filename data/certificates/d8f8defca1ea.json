@@ -1,0 +1,36 @@
+{
+  "added_at": "2026-12-28",
+  "category": "Ciencia de datos e IA",
+  "confidence": {
+    "category": 0.9,
+    "expiry_date": 1.0,
+    "issue_date": 1.0,
+    "issuer": 1.0,
+    "skills": 1.0,
+    "title": 1.0
+  },
+  "credential_id": null,
+  "expiry_date": null,
+  "id": "d8f8defca1ea",
+  "issue_date": "2026-12-28",
+  "issuer": "Kaggle",
+  "issues": [],
+  "kind": "certificate",
+  "language": "en",
+  "original": "originals/d8f8defca1ea.png",
+  "parents": [],
+  "skills": [
+    "SQL"
+  ],
+  "source": {
+    "name": "Angel M G.R. - Intro to SQL.png",
+    "sha256": "d8f8defca1ea9d40209e81276364fdc0e819a16d00252be71e97ea923c6daf03",
+    "type": "file",
+    "url": null
+  },
+  "status": "ok",
+  "summary": "Certificado de finalización del curso \"Intro to SQL\" emitido por Kaggle a nombre de Angel M G.R. el 28 de diciembre de 2026.",
+  "thumbnail": "thumbs/d8f8defca1ea.webp",
+  "title": "Intro to SQL",
+  "verification_url": null
+}
