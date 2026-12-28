@@ -1,0 +1,49 @@
+{
+  "added_at": "2026-12-28",
+  "category": "Ciencia de datos e IA",
+  "confidence": {
+    "category": 0.9,
+    "expiry_date": 1.0,
+    "issue_date": 1.0,
+    "issuer": 0.0,
+    "skills": 0.9,
+    "title": 1.0
+  },
+  "credential_id": "FJXUNADCA0O9",
+  "expiry_date": null,
+  "id": "191b4169ebce",
+  "issue_date": "2026-12-28",
+  "issuer": null,
+  "issues": [
+    "issuer: missing"
+  ],
+  "kind": "certificate",
+  "language": "en",
+  "original": "originals/191b4169ebce.pdf",
+  "parents": [],
+  "skills": [
+    "AI Fundamentals for Non-Data Scientists",
+    "AI Applications in Marketing and Finance",
+    "AI Applications in People Management",
+    "AI Strategy and Governance",
+    "Rule-based systems",
+    "AI algorithms",
+    "Blockchain",
+    "Deep Learning",
+    "Machine Learning",
+    "Big Data",
+    "Natural language processing",
+    "Data management tools"
+  ],
+  "source": {
+    "name": "Coursera FJXUNADCA0O9.pdf",
+    "sha256": "191b4169ebcecb5aff1db87fd68a3b698db1c0aa3617f8657f49eb31ec6cb2f3",
+    "type": "file",
+    "url": null
+  },
+  "status": "needs-review",
+  "summary": "Ángel Mateo G. R. completó la especialización en línea 'AI For Business', aprendiendo sobre IA, aprendizaje automático, Big Data y transformación digital.",
+  "thumbnail": "thumbs/191b4169ebce.webp",
+  "title": "AI For Business",
+  "verification_url": "https://coursera.org/verify/specialization/FJXUNADCA0O9"
+}
