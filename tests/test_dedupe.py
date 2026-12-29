@@ -18,3 +18,12 @@ def test_dedupe_merges_ocr_confused_pair_keeping_url_record_identity(root):
     assert k["kind"] == "course" and k["parents"] == ["d" * 12] and k["title"] == "Nuevo título"
     assert k["original"] == "originals/abcdef012345.pdf" and (root / "data" / k["original"]).is_file()
     assert not (root / "data/originals/111111111111.pdf").exists()
+
+
+def test_dedupe_tolerates_records_without_title_or_issuer(root):
+    _cv_record(root, issuer=None, title=None, credential_id=None)
+    st = Store(root)
+    other = dict(st.load("abcdef012345"))
+    other.update(id="222222222222")
+    st.save(other, None, b"%PDF-1.4", ".pdf")
+    assert run(root, apply=False) == []

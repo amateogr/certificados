@@ -79,8 +79,8 @@ def _https_url(value) -> str | None:
     return urlunsplit(("https", parts.netloc, parts.path, parts.query, ""))
 
 
-def _fold(s: str) -> str:
-    s = unicodedata.normalize("NFKD", s.lower())
+def _fold(s) -> str:
+    s = unicodedata.normalize("NFKD", str(s or "").lower())
     return "".join(c for c in s if not unicodedata.combining(c))
 
 
