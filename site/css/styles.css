@@ -155,3 +155,7 @@ dialog.detail::backdrop { background: var(--backdrop); }
 .related .link-btn { text-align: left; min-height: var(--option-height); }
 .thumb-fallback { --hue: 175; background: hsl(var(--hue) var(--tint-bg-s) var(--tint-bg-l)); color: hsl(var(--hue) var(--tint-fg-s) var(--tint-fg-l)); }
 .tint-1 { --hue: 215; } .tint-2 { --hue: 265; } .tint-3 { --hue: 330; } .tint-4 { --hue: 25; } .tint-5 { --hue: 45; }
+
+.top-row { display: flex; align-items: center; justify-content: space-between; gap: var(--p-space-3); }
+.top-row .eyebrow { flex: 1; }
+.lang select { min-width: 8.5rem; }

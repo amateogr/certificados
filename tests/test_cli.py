@@ -220,7 +220,7 @@ def test_reuploading_the_same_file_does_not_create_a_duplicate(root):
 
 
 def test_short_or_missing_credential_ids_never_merge(root):
-    _cv_record(root, credential_id="12345")
+    _cv_record(root, credential_id="12345", title="Otro curso distinto")
     (root / "inbox/ml.pdf").write_bytes(make_pdf())
     run(root, ["ingest-inbox", "--report", "report.json"], provider=FakeProvider(_reply("12345")))
     assert report(root)["results"][0]["status"] == "ok"
@@ -244,3 +244,48 @@ def test_unreliable_file_extraction_keeps_cv_data_but_attaches_file(root):
     run(root, ["ingest-inbox", "--report", "report.json"], provider=FakeProvider(bad))
     rec = json.loads((root / f"data/certificates/{CV_ID}.json").read_text("utf-8"))
     assert rec["title"] == "ML Spec (CV)" and rec["thumbnail"] and rec["status"] == "ok"
+
+
+# ---------- emparejado con registros existentes: IDs mal leídos y título+emisor ----------
+
+def test_ocr_confused_credential_id_still_merges(root):
+    _cv_record(root, credential_id="4d00dd48ad4f", issuer="HackerRank", title="Problem Solving (Intermediate)")
+    (root / "inbox/ps.pdf").write_bytes(make_pdf())
+    run(root, ["ingest-inbox", "--report", "report.json"], provider=FakeProvider(_reply("ID4DOODD48AD4F")))
+    assert report(root)["results"][0]["status"] == "merged"
+    assert len(list((root / "data/certificates").glob("*.json"))) == 1
+
+
+def test_same_title_and_issuer_merges_into_record_without_file(root):
+    _cv_record(root, credential_id="d4ebf5d0-2537-4e76-b5bb-a3d0a2590531", issuer="DeepLearning.AI",
+               title="Machine Learning Specialization")
+    (root / "inbox/ml.pdf").write_bytes(make_pdf())
+    run(root, ["ingest-inbox", "--report", "report.json"], provider=FakeProvider(_reply(None)))
+    assert report(root)["results"][0]["status"] == "merged"
+    assert [f.stem for f in (root / "data/certificates").glob("*.json")] == [CV_ID]
+
+
+def test_same_title_different_issuer_does_not_merge(root):
+    _cv_record(root, issuer="Stanford University", title="Machine Learning Specialization", credential_id="ZZZZZZ9999")
+    (root / "inbox/ml.pdf").write_bytes(make_pdf())
+    run(root, ["ingest-inbox", "--report", "report.json"], provider=FakeProvider(_reply(None)))
+    assert report(root)["results"][0]["status"] == "ok"
+    assert len(list((root / "data/certificates").glob("*.json"))) == 2
+
+
+def test_build_and_validate_use_curation_file(root):
+    from certfolio.store import Store
+    _cv_record(root, title="Curso X", kind="certificate", parents=[], credential_id="XXXXXXXX1")
+    Store(root).save({**json.loads((root / f"data/certificates/{CV_ID}.json").read_text("utf-8")),
+                      "id": "111111111111", "title": "Programa Y", "kind": "certificate", "status": "needs-review",
+                      "issuer": None, "credential_id": None}, None, None, None)
+    (root / "data/curation.json").write_text(json.dumps(
+        {"programs": [{"title": "Programa Y", "kind": "specialization", "issuer": "Univ", "publish": True,
+                       "courses": ["Curso X", "no existe"]}]}), "utf-8")
+    assert run(root, ["validate"]) == 0
+    assert run(root, ["build", "--out", "public"]) == 0
+    idx = json.loads((root / "public/data/certificates.json").read_text("utf-8"))
+    by = {i["title"]: i for i in idx["items"]}
+    assert by["Curso X"]["parents"] == ["111111111111"] and by["Programa Y"]["kind"] == "specialization"
+    (root / "data/curation.json").write_text("{roto", "utf-8")
+    assert run(root, ["validate"]) == 1

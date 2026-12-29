@@ -7,6 +7,7 @@ import shutil
 from pathlib import Path
 
 from .imaging import make_thumbnail
+from .curation import apply_curation
 from .schema import is_valid_id
 
 ORIGINAL_EXTS = {".pdf", ".png", ".jpg", ".jpeg", ".webp"}
@@ -93,12 +94,15 @@ class Store:
                 errors.append(f"{p.name}: invalid status")
         return errors
 
-    def build_index(self, out, publish_originals: bool, site_meta: dict, demo: bool) -> dict:
+    def build_index(self, out, publish_originals: bool, site_meta: dict, demo: bool, curation: dict | None = None) -> dict:
         out = Path(out)
         for sub in ("thumbs", "files"):
             shutil.rmtree(out / "assets" / sub, ignore_errors=True)
         items = []
-        for rec in self.load_all():
+        records = self.load_all()
+        if curation:
+            records, _ = apply_curation(records, curation)
+        for rec in records:
             if rec.get("status") != "ok":
                 continue
             item = {k: rec.get(k) for k in PUBLIC_FIELDS}
@@ -120,6 +124,9 @@ class Store:
                     shutil.copyfile(src, dst)
                     item["original"] = f"assets/files/{rec['id']}{src.suffix}"
             items.append(item)
+        published = {i["id"] for i in items}
+        for it in items:  # un curso nunca se oculta porque su programa no esté publicado
+            it["parents"] = [p for p in it["parents"] if p in published]
         items.sort(key=lambda i: i["id"])
         items.sort(key=lambda i: i["issue_date"] or "", reverse=True)
         items.sort(key=lambda i: i["issue_date"] is None)

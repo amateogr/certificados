@@ -1,15 +1,23 @@
 import {
   FACETS, emptyState, facetCounts, filterItems, isExpired, sortItems, stateFromHash, stateToHash, yearOf,
 } from './filter.js';
+import { LANGS, categoryLabel, detectLang, intlLocale, t as tr } from './i18n.js';
 
 // Safety: the DOM is built only with createElement/textContent — never innerHTML — so nothing
 // coming from a certificate (titles, skills, ...) can ever be interpreted as markup.
 
-const FACET_LABEL = { categories: 'Área', kinds: 'Tipo', issuers: 'Institución', years: 'Año', skills: 'Habilidades' };
-const KIND_LABEL = {
-  certificate: 'Certificado', course: 'Curso', specialization: 'Especialización',
-  'professional-certificate': 'Certificado profesional', badge: 'Insignia', recognition: 'Reconocimiento',
-};
+const FACET_KEY = { categories: 'fArea', kinds: 'fKind', issuers: 'fIssuer', years: 'fYear', skills: 'fSkills' };
+const KINDS = ['certificate', 'course', 'specialization', 'professional-certificate', 'badge', 'recognition'];
+const UNKNOWN_ISSUER = 'Institución desconocida';
+const UNTITLED = 'Sin título';
+
+let lang = 'es';
+const t = (key, vars) => tr(lang, key, vars);
+const kindLabel = (k) => t(KINDS.includes(k) ? k : 'certificate');
+const issuerLabel = (v) => (v === UNKNOWN_ISSUER ? t('unknownIssuer') : v);
+const titleLabel = (v) => (v === UNTITLED ? t('untitled') : v);
+const facetValueLabel = (facet, v) => (facet === 'kinds' ? kindLabel(v) : facet === 'categories' ? categoryLabel(lang, v) : facet === 'issuers' ? issuerLabel(v) : v);
+const LANG_KEY = 'certfolio-lang';
 const COLLAPSED_AT = 8;
 const THUMB_RE = /^assets\/thumbs\/[0-9a-f]{12}\.webp$/;
 const FILE_RE = /^assets\/files\/[0-9a-f]{12}\.(pdf|png|jpe?g|webp)$/;
@@ -61,12 +69,12 @@ function sanitizeItem(raw) {
   const https = (u) => (typeof u === 'string' && /^https:\/\/[^\s]+$/.test(u) ? u : null);
   return {
     id: raw.id,
-    title: str(raw.title, 200) || 'Sin título',
-    issuer: str(raw.issuer, 150) || 'Institución desconocida',
+    title: str(raw.title, 200) || UNTITLED,
+    issuer: str(raw.issuer, 150) || UNKNOWN_ISSUER,
     issue_date: str(raw.issue_date, 10),
     expiry_date: str(raw.expiry_date, 10),
     category: str(raw.category, 60) || 'Otro',
-    kind: Object.hasOwn(KIND_LABEL, raw.kind) ? raw.kind : 'certificate',
+    kind: KINDS.includes(raw.kind) ? raw.kind : 'certificate',
     parents: Array.isArray(raw.parents) ? raw.parents.filter((p) => typeof p === 'string' && ID_RE.test(p)).slice(0, 10) : [],
     skills: Array.isArray(raw.skills) ? raw.skills.map((s) => str(s, 60)).filter(Boolean).slice(0, 15) : [],
     credential_id: str(raw.credential_id, 80),
@@ -92,7 +100,7 @@ async function loadData() {
       childrenOf.get(p).push(it);
     }
   }
-  for (const list of childrenOf.values()) list.sort((a, b) => a.title.localeCompare(b.title, 'es'));
+  for (const list of childrenOf.values()) list.sort((a, b) => a.title.localeCompare(b.title, intlLocale(lang)));
   meta = { site: json.meta?.site || {}, demo: json.meta?.demo === true, count: items.length };
 }
 
@@ -103,14 +111,14 @@ function fmtDate(value) {
   const opts = { timeZone: 'UTC', year: 'numeric' };
   if (m) opts.month = 'short';
   if (d) opts.day = 'numeric';
-  return new Intl.DateTimeFormat('es', opts).format(new Date(Date.UTC(y, (m || 1) - 1, d || 1)));
+  return new Intl.DateTimeFormat(intlLocale(lang), opts).format(new Date(Date.UTC(y, (m || 1) - 1, d || 1)));
 }
-const plural = (n, one, many) => `${n} ${n === 1 ? one : many}`;
+
 
 // ---------- header ----------
 function renderHeader() {
   const site = meta.site;
-  const title = str(site.title, 80) || 'Certificados';
+  const title = str(site.title, 80) || t('siteTitle');
   $('site-title').textContent = title;
   document.title = title;
   $('site-subtitle').textContent = str(site.subtitle, 160) || '';
@@ -128,7 +136,7 @@ function renderHeader() {
   const years = items.map(yearOf).filter(Boolean).sort();
   const span = years.length ? (years[0] === years.at(-1) ? years[0] : `${years[0]}–${years.at(-1)}`) : '—';
   const stat = (v, l) => h('div', { class: 'stat' }, h('div', { class: 'stat-value', text: String(v) }), h('div', { class: 'stat-label', text: l }));
-  $('stats').replaceChildren(stat(items.length, 'Credenciales'), stat(issuers.size, 'Instituciones'), stat(skills.size, 'Habilidades'), stat(span, 'Período'));
+  $('stats').replaceChildren(stat(items.length, t('credentials')), stat(issuers.size, t('institutions')), stat(skills.size, t('skills')), stat(span, t('period')));
 }
 
 // ---------- filters ----------
@@ -145,20 +153,20 @@ function renderFacets() {
     if (!counts.length) return null;
     const isExp = expanded.has(facet);
     const shown = isExp ? counts : counts.filter((c, i) => i < COLLAPSED_AT || state[facet].includes(c.value));
-    const list = h('div', { role: 'group', 'aria-label': FACET_LABEL[facet] }, shown.map(({ value, count }) => {
+    const list = h('div', { role: 'group', 'aria-label': t(FACET_KEY[facet]) }, shown.map(({ value, count }) => {
       const selected = state[facet].includes(value);
       const input = h('input', { type: 'checkbox', checked: selected, 'data-facet': facet, 'data-value': value });
       input.checked = selected;
       return h('label', { class: `option${selected ? ' is-selected' : ''}${count === 0 ? ' is-zero' : ''}` },
-        input, h('span', { class: 'option-label', text: facet === 'kinds' ? (KIND_LABEL[value] || value) : value }), h('span', { class: 'option-count', text: String(count) }));
+        input, h('span', { class: 'option-label', text: facetValueLabel(facet, value) }), h('span', { class: 'option-count', text: String(count) }));
     }));
     const more = counts.length > shown.length || (isExp && counts.length > COLLAPSED_AT)
-      ? h('button', { class: 'more-btn', type: 'button', 'data-more': facet, 'aria-expanded': String(isExp), text: isExp ? 'Ver menos' : `Ver ${counts.length - shown.length} más` })
+      ? h('button', { class: 'more-btn', type: 'button', 'data-more': facet, 'aria-expanded': String(isExp), text: isExp ? t('seeLess') : t('seeMore', { n: counts.length - shown.length }) })
       : null;
-    return h('section', { class: 'facet' }, h('h2', { text: FACET_LABEL[facet] }), list, more);
+    return h('section', { class: 'facet' }, h('h2', { text: t(FACET_KEY[facet]) }), list, more);
   }));
   const n = activeFilterCount();
-  $('filters-active').textContent = n ? `${n} activo${n === 1 ? '' : 's'}` : '';
+  $('filters-active').textContent = n ? t('active', { n }) : '';
 }
 
 // ---------- cards ----------
@@ -168,7 +176,7 @@ function tintOf(text) {
   return n % 6;
 }
 
-const kindPrefix = (item) => (item.kind === 'certificate' ? '' : `${KIND_LABEL[item.kind]} · `);
+const kindPrefix = (item) => (item.kind === 'certificate' ? '' : `${kindLabel(item.kind)} · `);
 
 function thumb(item) {
   return h('div', { class: 'thumb' }, item.thumbnail
@@ -184,11 +192,11 @@ function card(item) {
   return h('li', {}, h('button', { class: 'card', type: 'button', 'data-open': item.id, 'aria-haspopup': 'dialog' },
     thumb(item),
     h('div', { class: 'card-body' },
-      h('span', { class: 'kicker', text: `${kindPrefix(item)}${item.category}` }),
-      h('h3', { text: item.title }),
-      h('p', { class: 'meta', text: [item.issuer, date, nCourses ? plural(nCourses, 'curso', 'cursos') : null].filter(Boolean).join(' · ') }),
-      isExpired(item) ? h('span', { class: 'badge-expired', text: 'Vencido' }) : null,
-      chips.length ? h('ul', { class: 'chips', 'aria-label': 'Habilidades' }, chips) : null)));
+      h('span', { class: 'kicker', text: `${kindPrefix(item)}${categoryLabel(lang, item.category)}` }),
+      h('h3', { text: titleLabel(item.title) }),
+      h('p', { class: 'meta', text: [issuerLabel(item.issuer), date, nCourses ? t(nCourses === 1 ? 'course1' : 'courseN', { n: nCourses }) : null].filter(Boolean).join(' · ') }),
+      isExpired(item) ? h('span', { class: 'badge-expired', text: t('expired') }) : null,
+      chips.length ? h('ul', { class: 'chips', 'aria-label': t('skills') }, chips) : null)));
 }
 
 const nestedItems = () => items.filter((i) => i.parents.length);
@@ -197,21 +205,21 @@ function renderResults() {
   const nestedCount = nestedItems().length;
   const visible = sortItems(filterItems(items, state), state.sort);
   const n = activeFilterCount();
-  $('count').textContent = items.length ? `${plural(visible.length, 'credencial', 'credenciales')}${n || !state.showNested && nestedCount ? ` de ${items.length}` : ''}` : '';
+  $('count').textContent = items.length ? `${t(visible.length === 1 ? 'cred1' : 'credN', { n: visible.length })}${n || !state.showNested && nestedCount ? t('ofTotal', { n: items.length }) : ''}` : '';
   $('nested-wrap').hidden = nestedCount === 0;
   $('nested').checked = state.showNested;
-  $('nested-label').textContent = `Mostrar cursos dentro de especializaciones (${nestedCount})`;
+  $('nested-label').textContent = t('nested', { n: nestedCount });
   $('clear').hidden = n === 0;
   const root = $('results');
   if (!items.length) {
     root.replaceChildren(h('div', { class: 'empty' },
-      h('h2', { text: 'Aún no hay certificados' }),
-      h('p', {}, 'Sube un PDF o imagen a la carpeta ', h('code', { text: 'inbox/' }), ' del repositorio, o abre un issue con el enlace. El sitio se actualiza solo.')));
+      h('h2', { text: t('emptyTitle') }),
+      h('p', {}, t('emptyA'), h('code', { text: 'inbox/' }), t('emptyB'))));
     return;
   }
   if (!visible.length) {
     root.replaceChildren(h('div', { class: 'empty' },
-      h('h2', { text: 'Sin resultados' }), h('p', { text: 'Ninguna credencial coincide con estos filtros.' })));
+      h('h2', { text: t('noResults') }), h('p', { text: t('noResultsBody') })));
     return;
   }
   root.replaceChildren(h('ul', { class: 'grid' }, visible.map(card)));
@@ -237,27 +245,27 @@ function renderDetail() {
     return;
   }
   const exp = fmtDate(item.expiry_date);
-  const close = h('button', { class: 'detail-close', type: 'button', 'aria-label': 'Cerrar', onclick: () => dlg.close() }, icon(ICON_CLOSE, 20));
+  const close = h('button', { class: 'detail-close', type: 'button', 'aria-label': t('close'), onclick: () => dlg.close() }, icon(ICON_CLOSE, 20));
   const actions = [];
-  if (item.verification_url) actions.push(h('a', { class: 'btn btn-primary', href: item.verification_url, target: '_blank', rel: 'noopener noreferrer nofollow' }, 'Verificar credencial', icon(ICON_EXTERNAL, 16)));
-  if (item.original) actions.push(h('a', { class: 'btn btn-secondary', href: item.original, target: '_blank', rel: 'noopener noreferrer' }, 'Ver documento', icon(ICON_FILE, 16)));
+  if (item.verification_url) actions.push(h('a', { class: 'btn btn-primary', href: item.verification_url, target: '_blank', rel: 'noopener noreferrer nofollow' }, t('verify'), icon(ICON_EXTERNAL, 16)));
+  if (item.original) actions.push(h('a', { class: 'btn btn-secondary', href: item.original, target: '_blank', rel: 'noopener noreferrer' }, t('viewDoc'), icon(ICON_FILE, 16)));
   dlg.replaceChildren(...[
     close,
-    item.thumbnail ? h('div', { class: 'detail-media' }, h('img', { src: item.thumbnail, alt: `Vista previa de ${item.title}`, width: 480, height: 360 })) : null,
+    item.thumbnail ? h('div', { class: 'detail-media' }, h('img', { src: item.thumbnail, alt: t('preview', { t: item.title }), width: 480, height: 360 })) : null,
     h('div', { class: 'detail-body' },
-      h('span', { class: 'kicker', text: `${kindPrefix(item)}${item.category}` }),
-      h('h2', { id: 'detail-title', text: item.title }),
+      h('span', { class: 'kicker', text: `${kindPrefix(item)}${categoryLabel(lang, item.category)}` }),
+      h('h2', { id: 'detail-title', text: titleLabel(item.title) }),
       item.summary ? h('p', { class: 'detail-summary', text: item.summary }) : null,
       h('dl', { class: 'facts' },
-        fact('Institución', item.issuer),
-        fact('Tipo', KIND_LABEL[item.kind]),
-        fact('Emisión', fmtDate(item.issue_date)),
-        fact('Vencimiento', exp ? (isExpired(item) ? `${exp} (vencido)` : exp) : null),
-        fact('ID de credencial', item.credential_id),
-        fact('Idioma', item.language && item.language.toUpperCase()),
-        item.skills.length ? fact('Habilidades', h('ul', { class: 'chips chips-flat' }, item.skills.map((s) => h('li', { class: 'chip', text: s }))), true) : null),
-      links('Parte de', item.parents.map((p) => byId.get(p)).filter(Boolean)),
-      links(`Incluye ${(childrenOf.get(item.id) || []).length} cursos`, childrenOf.get(item.id) || []),
+        fact(t('issuer'), issuerLabel(item.issuer)),
+        fact(t('type'), kindLabel(item.kind)),
+        fact(t('issued'), fmtDate(item.issue_date)),
+        fact(t('expires'), exp ? (isExpired(item) ? `${exp} (${t('expiredParen')})` : exp) : null),
+        fact(t('credId'), item.credential_id),
+        fact(t('lang'), item.language && item.language.toUpperCase()),
+        item.skills.length ? fact(t('skills'), h('ul', { class: 'chips chips-flat' }, item.skills.map((s) => h('li', { class: 'chip', text: s }))), true) : null),
+      links(t('partOf'), item.parents.map((p) => byId.get(p)).filter(Boolean)),
+      links(t('includes', { n: (childrenOf.get(item.id) || []).length }), childrenOf.get(item.id) || []),
       actions.length ? h('div', { class: 'detail-actions' }, actions) : null),
   ].filter(Boolean));
   if (dlg.open) close.focus();
@@ -269,6 +277,28 @@ function commit({ push = false } = {}) {
   const hash = stateToHash(state);
   const url = location.pathname + location.search + hash;
   if (url !== location.pathname + location.search + location.hash) history[push ? 'pushState' : 'replaceState'](null, '', url);
+}
+
+function applyStatic() {
+  document.documentElement.lang = lang; // permite también el traductor automático del navegador
+  for (const el of document.querySelectorAll('[data-i18n]')) el.textContent = t(el.dataset.i18n);
+  for (const el of document.querySelectorAll('[data-i18n-aria]')) el.setAttribute('aria-label', t(el.dataset.i18nAria));
+  for (const el of document.querySelectorAll('[data-i18n-ph]')) el.setAttribute('placeholder', t(el.dataset.i18nPh));
+  document.querySelector('meta[name="description"]')?.setAttribute('content', t('metaDesc'));
+  document.title = str(meta.site?.title, 80) || t('siteTitle');
+  $('lang').value = lang;
+}
+
+function setLang(next) {
+  lang = next;
+  try { localStorage.setItem(LANG_KEY, next); } catch { /* storage may be unavailable */ }
+  const u = new URL(location.href);
+  u.searchParams.set('lang', next);
+  history.replaceState(null, '', u.pathname + u.search + u.hash);
+  for (const list of childrenOf.values()) list.sort((a, b) => a.title.localeCompare(b.title, intlLocale(lang)));
+  applyStatic();
+  renderHeader();
+  render();
 }
 
 function render() {
@@ -301,6 +331,7 @@ function bind() {
       renderResults();
     }, 120);
   });
+  $('lang').addEventListener('change', (e) => { if (Object.hasOwn(LANGS, e.target.value)) setLang(e.target.value); });
   $('sort').addEventListener('change', (e) => update({ sort: e.target.value }));
   $('clear').addEventListener('click', () => update({ q: '', categories: [], kinds: [], issuers: [], years: [], skills: [] }));
   $('filters').addEventListener('change', (e) => {
@@ -338,15 +369,21 @@ function bind() {
 }
 
 async function init() {
+  let saved = null;
+  try { saved = localStorage.getItem(LANG_KEY); } catch { /* ignore */ }
+  lang = detectLang({ query: location.search, saved, navigatorLangs: navigator.languages || [navigator.language] });
+  $('lang').replaceChildren(...Object.entries(LANGS).map(([code, name]) => h('option', { value: code, text: name })));
+  applyStatic();
   bind();
   syncFiltersOpen();
   try {
     await loadData();
   } catch {
-    $('results').replaceChildren(h('div', { class: 'empty' }, h('h2', { text: 'No se pudieron cargar los datos' }), h('p', { text: 'Reintenta en unos minutos.' })));
+    $('results').replaceChildren(h('div', { class: 'empty' }, h('h2', { text: t('loadFail') }), h('p', { text: t('retry') })));
     return;
   }
   state = stateFromHash(location.hash);
+  applyStatic();
   renderHeader();
   render();
 }

@@ -98,3 +98,31 @@ Conecta el repo, *build command* `pip install -r requirements.txt && python -m c
 * Límites de la capa gratuita: `llm.min_interval_seconds` (7 s por defecto) espacia las llamadas y un 429 espera 5/20/60 s antes de rendirse.
   Sube lotes de ~25 archivos; lo que no entre en el run se queda en `inbox/` y se procesa en el siguiente.
 * Si el run falla en segundos con `GEMINI_API_KEY is not set`, el secreto no existe o no es de tipo *Repository secret* con ese nombre exacto.
+
+## Especializaciones y cursos (`data/curation.json`)
+
+Un archivo nuevo no trae información de a qué especialización pertenece. Se declara a mano en `data/curation.json`
+(no lo toca ningún zip ni el pipeline; se aplica solo al construir el sitio, sin modificar los registros):
+
+```json
+{"programs":[{"title":"AI For Business","kind":"specialization","issuer":"Wharton Online","publish":true,
+  "courses":["AI Fundamentals for Non-Data Scientists","AI Strategy and Governance"]}],
+ "approve":["3f40efb6ce53"]}
+```
+
+- `programs[].ref|id|title`: la especialización (id de 12 hex, título exacto sin distinguir mayúsculas/acentos, o credential_id).
+- `kind`: `specialization` o `professional-certificate`. `issuer` solo rellena si falta. `publish: true` la publica aunque esté en revisión.
+- `courses`: ids, títulos o credential_id de los cursos que incluye. Si un curso no se encuentra, `validate`/`build` avisan por stderr (no falla).
+- `approve`: ids en `needs-review` que quieres publicar (p. ej. PDFs escaneados, sin capa de texto, que no pasan la verificación).
+- Un JSON inválido sí hace fallar `validate` y `build`.
+
+## Duplicados ya guardados
+
+`python scripts/dedupe_existing.py` (simulación) y `python scripts/dedupe_existing.py --apply`: fusiona el registro de archivo
+con el de URL (conserva id, `kind` y `parents` del de URL). Desde ahora el pipeline también fusiona solo, tolerando errores de OCR
+en el ID de credencial (O/0) o, si no hay ID, por mismo título + emisor.
+
+## Idiomas
+
+La interfaz está en es/en/pt/fr: se detecta con `navigator.languages`, se cambia en el selector (se guarda en `?lang=` y localStorage)
+y `<html lang>` se actualiza para que el traductor del navegador funcione sobre el contenido de cada certificado.

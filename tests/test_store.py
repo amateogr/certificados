@@ -115,3 +115,19 @@ def test_build_index_exposes_kind_and_parents_with_defaults(tmp_path):
     assert (by["aaaaaaaaaaaa"]["kind"], by["aaaaaaaaaaaa"]["parents"]) == ("specialization", [])
     assert (by["bbbbbbbbbbbb"]["kind"], by["bbbbbbbbbbbb"]["parents"]) == ("course", ["aaaaaaaaaaaa"])
     assert (by["cccccccccccc"]["kind"], by["cccccccccccc"]["parents"]) == ("certificate", [])
+
+
+def test_build_index_applies_curation_and_drops_parents_that_are_not_published(tmp_path):
+    st = Store(tmp_path)
+    st.save(record("aaaaaaaaaaaa", title="AI For Business", issuer=None, status="needs-review"), None, None, None)
+    st.save(record("bbbbbbbbbbbb", title="AI Strategy"), None, None, None)
+    st.save(record("cccccccccccc", title="Hijo huérfano", kind="course", parents=["dddddddddddd"]), None, None, None)
+    cur = {"programs": [{"id": "aaaaaaaaaaaa", "kind": "specialization", "issuer": "Wharton Online",
+                         "publish": True, "courses": ["AI Strategy"]}]}
+    idx = st.build_index(tmp_path / "public", False, {}, False, curation=cur)
+    by = {i["id"]: i for i in idx["items"]}
+    assert by["aaaaaaaaaaaa"]["kind"] == "specialization" and by["aaaaaaaaaaaa"]["issuer"] == "Wharton Online"
+    assert by["bbbbbbbbbbbb"]["parents"] == ["aaaaaaaaaaaa"]
+    assert by["cccccccccccc"]["parents"] == []          # el padre no existe: nunca ocultar un curso por eso
+    idx2 = st.build_index(tmp_path / "public2", False, {}, False)
+    assert [i["id"] for i in idx2["items"]] == ["bbbbbbbbbbbb", "cccccccccccc"] or len(idx2["items"]) == 2

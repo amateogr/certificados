@@ -10,6 +10,7 @@ import sys
 from pathlib import Path
 
 from .config import load_config
+from .curation import _fold, apply_curation, cred_match, load_curation
 from .extract import ExtractionError, extract_certificate
 from .llm import LLMError, make_provider
 from .netguard import FetchError, UnsafeURL, safe_fetch
@@ -54,7 +55,7 @@ class Pipeline:
             return {"source": label, "status": "duplicate", "id": cid, "title": prev.get("title"),
                     "issuer": prev.get("issuer"), "issues": []}
         record = extract_certificate(source, self.provider, self.cfg)
-        match = self._find_by_credential(record.get("credential_id"))
+        match = self._find_match(record)
         if match is not None:
             if match.get("thumbnail") or not (source.thumb_source or source.original):
                 return {"source": label, "status": "duplicate", "id": match["id"], "title": match.get("title"),
@@ -72,13 +73,21 @@ class Pipeline:
         return {"source": label, "status": saved["status"], "id": cid, "title": saved["title"],
                 "issuer": saved["issuer"], "issues": saved["issues"]}
 
-    def _find_by_credential(self, cred) -> dict | None:
-        """Registro ya existente con el mismo ID de credencial (≥ 6 caracteres, sin distinguir mayúsculas)."""
-        key = "".join(str(cred or "").split()).lower()
-        if len(key) < MIN_CREDENTIAL_LEN:
+    def _find_match(self, record: dict) -> dict | None:
+        """Registro existente equivalente: mismo ID de credencial (tolerante a OCR) o, si el
+        existente aún no tiene archivo, mismo título y emisor."""
+        records = self.store.load_all()
+        cred = record.get("credential_id")
+        for rec in records:
+            if cred_match(cred, rec.get("credential_id")):
+                return rec
+        title, issuer = _fold(record.get("title")), _fold(record.get("issuer"))
+        if not title or not issuer:
             return None
-        for rec in self.store.load_all():
-            if "".join(str(rec.get("credential_id") or "").split()).lower() == key:
+        for rec in records:
+            if rec.get("thumbnail") or rec.get("original"):
+                continue
+            if _fold(rec.get("title")) == title and _fold(rec.get("issuer")) == issuer:
                 return rec
         return None
 
@@ -174,7 +183,15 @@ def cmd_build(p: Pipeline, args) -> int:
         return 2
     shutil.copytree(site, out, dirs_exist_ok=True)
     store = Store(Path(args.data_root) if args.data_root else p.root)
-    index = store.build_index(out, p.cfg["publish_originals"], p.cfg["site"], demo=args.demo)
+    try:
+        cur = load_curation(store.data / "curation.json")
+    except ValueError as exc:
+        print(f"error: {exc}", file=sys.stderr)
+        return 2
+    index = store.build_index(out, p.cfg["publish_originals"], p.cfg["site"], demo=args.demo, curation=cur)
+    from .curation import apply_curation
+    for w in apply_curation(store.load_all(), cur)[1]:
+        print(f"warning: curation: {w}", file=sys.stderr)
     print(f"built {index['meta']['count']} certificate(s) into {out}")
     return 0
 
@@ -197,6 +214,12 @@ def cmd_list(p: Pipeline, args) -> int:
 
 def cmd_validate(p: Pipeline, args) -> int:
     errors = p.store.validate_all()
+    try:
+        _, warns = apply_curation(p.store.load_all(), load_curation(p.store.data / "curation.json"))
+        for w in warns:
+            print(f"warning: curation: {w}", file=sys.stderr)
+    except ValueError as exc:
+        errors.append(f"curation.json: {exc}")
     for e in errors:
         print(e, file=sys.stderr)
     return 1 if errors else 0

@@ -14,56 +14,57 @@
   <script type="module" src="js/app.js"></script>
 </head>
 <body>
-  <a class="skip-link" href="#results">Saltar a los certificados</a>
-  <div id="demo-banner" class="demo-banner" hidden>VISTA DE DEMOSTRACIÓN — datos ficticios, no son credenciales reales</div>
+  <a class="skip-link" href="#results" data-i18n="skip">Saltar a los certificados</a>
+  <div id="demo-banner" class="demo-banner" hidden data-i18n="demo">VISTA DE DEMOSTRACIÓN — datos ficticios, no son credenciales reales</div>
 
   <header class="masthead">
     <div class="shell">
-      <p class="eyebrow">Portafolio</p>
+      <div class="top-row"><p class="eyebrow" data-i18n="portfolio">Portafolio</p>
+        <div class="sort lang"><label for="lang" data-i18n="language">Idioma</label><select id="lang"></select></div></div>
       <h1 id="site-title">Certificados</h1>
       <p id="site-subtitle" class="subtitle"></p>
       <div class="owner-row" id="owner-row" hidden>
         <span class="owner" id="owner"></span>
-        <nav class="owner-links" id="owner-links" aria-label="Perfiles"></nav>
+        <nav class="owner-links" id="owner-links" aria-label="Perfiles" data-i18n-aria="profiles"></nav>
       </div>
-      <div class="stats" id="stats" aria-label="Resumen"></div>
+      <div class="stats" id="stats" aria-label="Resumen" data-i18n-aria="summary"></div>
     </div>
   </header>
 
   <main class="shell layout">
     <details class="filters-wrap" id="filters-wrap">
-      <summary class="filters-toggle"><span>Filtros</span><span class="mono" id="filters-active"></span></summary>
+      <summary class="filters-toggle"><span data-i18n="filters">Filtros</span><span class="mono" id="filters-active"></span></summary>
       <div class="filters" id="filters"></div>
     </details>
 
-    <section aria-label="Certificados">
+    <section aria-label="Certificados" data-i18n-aria="sectionLabel">
       <div class="toolbar">
         <div class="search">
           <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
-          <label class="visually-hidden" for="q">Buscar</label>
-          <input id="q" type="search" placeholder="Buscar por título, institución o habilidad" autocomplete="off" maxlength="100">
+          <label class="visually-hidden" for="q" data-i18n="search">Buscar</label>
+          <input id="q" type="search" placeholder="Buscar por título, institución o habilidad" data-i18n-ph="searchPh" autocomplete="off" maxlength="100">
         </div>
         <div class="sort">
-          <label for="sort">Orden</label>
+          <label for="sort" data-i18n="sort">Orden</label>
           <select id="sort">
-            <option value="date-desc">Más recientes</option>
-            <option value="date-asc">Más antiguos</option>
-            <option value="title-asc">Título A–Z</option>
+            <option value="date-desc" data-i18n="sortNew">Más recientes</option>
+            <option value="date-asc" data-i18n="sortOld">Más antiguos</option>
+            <option value="title-asc" data-i18n="sortTitle">Título A–Z</option>
           </select>
         </div>
       </div>
       <div class="result-row">
         <p class="result-count" id="count" role="status" aria-live="polite"></p>
         <label class="nested-toggle" id="nested-wrap" hidden><input type="checkbox" id="nested"><span id="nested-label"></span></label>
-        <button class="link-btn" id="clear" type="button" hidden>Limpiar filtros</button>
+        <button class="link-btn" id="clear" type="button" hidden data-i18n="clear">Limpiar filtros</button>
       </div>
       <div id="results"></div>
     </section>
   </main>
 
-  <footer class="site-footer"><div class="shell" id="footer">Generado automáticamente a partir de documentos fuente.</div></footer>
+  <footer class="site-footer"><div class="shell" id="footer" data-i18n="footer">Generado automáticamente a partir de documentos fuente.</div></footer>
 
   <dialog class="detail" id="detail" aria-labelledby="detail-title"></dialog>
-  <noscript><p class="shell">Este sitio necesita JavaScript para filtrar los certificados.</p></noscript>
+  <noscript><p class="shell" data-i18n="noscript">Este sitio necesita JavaScript para filtrar los certificados.</p></noscript>
 </body>
 </html>
