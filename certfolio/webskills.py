@@ -4,6 +4,7 @@ Todo es texto no confiable: pasa por clean_text, con tope de longitud y de canti
 este módulo solo analiza texto/HTML; la descarga vive en enrich.py."""
 from __future__ import annotations
 
+import json
 import re
 from html.parser import HTMLParser
 from urllib.parse import urlsplit
@@ -18,10 +19,11 @@ _TOOLS_H = re.compile(rf"^tools\s+you\s*(?:will|{_APOS}ll)\s+learn\s*:?$", re.I)
 _STOP = re.compile(
     rf"^(?:share\s+certificate|download\s+certificate|details\s+to\s+know|what\s+you{_APOS}ll\s+learn|about|instructors?|"
     r"course\s+certificates?\s+completed|syllabus|reviews?|offered\s+by|skills|tools|show\s+\d+\s+more|show\s+all.*|"
-    r"see\s+all.*|view\s+all.*|verify\s+this\s+certificate.*)$", re.I)
+    r"see\s+all.*|view\s+all.*|verify\s+this\s+certificate.*|coursera\s+footer)$", re.I)
 _HOSTS = {"coursera.org": "coursera", "edx.org": "edx"}
 _BLOCKED_TAGS = {"script", "style", "noscript", "template"}
 _HEADINGS = {"h1", "h2", "h3", "h4", "h5", "h6"}
+_EMARK = "\x00E\x00"  # fin de lista HTML: cierra la sección si ya tiene elementos
 _HMARK = "\x00H\x00"  # marca de encabezado HTML: cualquier otro encabezado cierra la sección en curso
 
 
@@ -72,6 +74,10 @@ def parse_text(text: str) -> dict:
     current = None
     for line in str(text or "").splitlines():
         s = line.strip()
+        if s == _EMARK:
+            if current and sections[current]:
+                current = None
+            continue
         heading = s.startswith(_HMARK)
         if heading:
             s = s[len(_HMARK):].strip()
@@ -100,11 +106,28 @@ class _TextExtractor(HTMLParser):
     def handle_endtag(self, tag):
         if tag in _BLOCKED_TAGS and self._skip:
             self._skip -= 1
-        self.lines.append("\n")
+        self.lines.append("\n" + (_EMARK + "\n" if tag in ("ul", "ol") else ""))
 
     def handle_data(self, data):
         if not self._skip:
             self.lines.append(data)
+
+
+_JSON_SKILLS = re.compile(r'"skills"\s*:\s*(\[[^\[\]]{0,4000}\])')
+
+
+def _json_skills(html: str) -> list[str]:
+    """Lista `"skills":[...]` embebida en el estado de la página (respaldo si el DOM no trae la sección)."""
+    for m in _JSON_SKILLS.finditer(html[:2_000_000]):
+        try:
+            arr = json.loads(m.group(1))
+        except ValueError:
+            continue
+        if isinstance(arr, list) and 0 < len(arr) <= 40:
+            items = _items([x for x in arr if isinstance(x, str)])
+            if items:
+                return items
+    return []
 
 
 def parse_html(html: str) -> dict:
@@ -114,7 +137,10 @@ def parse_html(html: str) -> dict:
         p.close()
     except Exception:  # HTML roto: se analiza lo que se haya leído
         pass
-    return parse_text("".join(p.lines))
+    got = parse_text("".join(p.lines))
+    if not got["skills"]:
+        got["skills"] = _json_skills(str(html or ""))
+    return got
 
 
 def parse_pasted(text: str) -> dict[str, dict]:
