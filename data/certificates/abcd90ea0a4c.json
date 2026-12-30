@@ -20,11 +20,21 @@
   "original": "originals/abcd90ea0a4c.pdf",
   "parents": [],
   "skills": [
+    "Data Modeling",
+    "Graphing",
+    "Calculus",
+    "Trigonometry",
+    "Applied Mathematics",
+    "Algebra",
+    "Mathematical Modeling"
+  ],
+  "skills_image": [
     "Calculus",
     "Data",
     "Modeling",
     "Precalculus"
   ],
+  "skills_source": "web",
   "source": {
     "name": null,
     "sha256": "abcd90ea0a4c99f487bed2f2c01a920249758f4aeee697409888b43769f555d1",
@@ -35,5 +45,6 @@
   "summary": "Certificado del curso en línea 'Calculus through Data & Modeling: Precalculus Review' emitido por Johns Hopkins University a través de Coursera.",
   "thumbnail": "thumbs/abcd90ea0a4c.webp",
   "title": "Calculus through Data & Modeling: Precalculus Review",
+  "tools": [],
   "verification_url": "https://coursera.org/verify/S79PJN32HTK2"
 }

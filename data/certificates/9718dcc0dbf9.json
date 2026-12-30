@@ -22,9 +22,23 @@
     "88b627e6227b"
   ],
   "skills": [
+    "Investment Management",
+    "Investments",
+    "Machine Learning",
+    "Financial Trading",
+    "Artificial Intelligence",
+    "Artificial Intelligence and Machine Learning (AI/ML)",
+    "Asset Management",
+    "FinTech",
+    "Artificial Neural Networks",
+    "Big Data",
+    "Wealth Management"
+  ],
+  "skills_image": [
     "Artificial Intelligence",
     "Investment Technology"
   ],
+  "skills_source": "web",
   "source": {
     "name": null,
     "sha256": "9718dcc0dbf921db6581e85157aa3f7f1f91d2f16ef23b34add58be5966d518d",
@@ -35,5 +49,6 @@
   "summary": "Certificado del curso en línea 'Innovations in Investment Technology: Artificial Intelligence' ofrecido por University of Michigan a través de Coursera.",
   "thumbnail": "thumbs/9718dcc0dbf9.webp",
   "title": "Innovations in Investment Technology: Artificial Intelligence",
+  "tools": [],
   "verification_url": "https://coursera.org/verify/T5J41LNORLWZ"
 }

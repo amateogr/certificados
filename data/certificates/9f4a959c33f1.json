@@ -20,9 +20,13 @@
   "original": "originals/9f4a959c33f1.pdf",
   "parents": [],
   "skills": [
+    "Algorithms"
+  ],
+  "skills_image": [
     "C",
     "Structured Programming"
   ],
+  "skills_source": "web",
   "source": {
     "name": null,
     "sha256": "9f4a959c33f106278b7b99fd4308464a848f317612e27391e49ea82f4b048a33",
@@ -33,5 +37,6 @@
   "summary": "Certificado del curso en línea \"C for Everyone, Part 2: Structured Programming\", ofrecido por University of California, Santa Cruz a través de Coursera.",
   "thumbnail": "thumbs/9f4a959c33f1.webp",
   "title": "C for Everyone, Part 2: Structured Programming",
+  "tools": [],
   "verification_url": "https://coursera.org/verify/G9WO1B42MNL9"
 }

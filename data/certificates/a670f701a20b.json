@@ -22,8 +22,23 @@
     "82939e4f17d3"
   ],
   "skills": [
+    "Team Leadership",
+    "Conflict Management",
+    "Resilience",
+    "Team Motivation",
+    "Leadership Development",
+    "Relationship Building",
+    "Self-Awareness",
+    "Personal Development",
+    "Emotional Intelligence",
+    "Influencing",
+    "Relationship Management",
     "Leadership"
   ],
+  "skills_image": [
+    "Leadership"
+  ],
+  "skills_source": "web",
   "source": {
     "name": null,
     "sha256": "a670f701a20b9f2ef7707c6f906f68825490db8af7f28709eb16a9ee3e4be0ea",
@@ -34,5 +49,6 @@
   "summary": "Ángel Mateo G. R. completó el curso en línea \"Becoming an Effective Leader\", autorizado por Harvard Business School Online a través de Coursera.",
   "thumbnail": "thumbs/a670f701a20b.webp",
   "title": "Becoming an Effective Leader",
+  "tools": [],
   "verification_url": "https://coursera.org/verify/Q4VRZ1Z8I1CI"
 }

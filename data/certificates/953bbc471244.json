@@ -22,9 +22,18 @@
     "3f3bd445bd39"
   ],
   "skills": [
+    "Computer Security Incident Management",
+    "AI Workflows",
+    "Artificial Intelligence",
+    "Cybersecurity",
+    "Technical Communication",
+    "Data Security"
+  ],
+  "skills_image": [
     "Cybersecurity",
     "Cybersecurity Jobs"
   ],
+  "skills_source": "web",
   "source": {
     "name": null,
     "sha256": "953bbc47124410b7be7b244a6c8e82297e20174038b9bfb3fbfecef86ed4d70b",
@@ -35,5 +44,6 @@
   "summary": "Certificado del curso en línea 'Put It to Work: Prepare for Cybersecurity Jobs', autorizado por Google y ofrecido a través de Coursera.",
   "thumbnail": "thumbs/953bbc471244.webp",
   "title": "Put It to Work: Prepare for Cybersecurity Jobs",
+  "tools": [],
   "verification_url": "https://coursera.org/verify/0MMZX1XMUN4W"
 }

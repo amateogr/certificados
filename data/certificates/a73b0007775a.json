@@ -22,8 +22,23 @@
     "9cc83e635174"
   ],
   "skills": [
+    "Psychology",
+    "Clinical Trials",
+    "Biology",
+    "Child Development",
+    "Business Economics",
+    "Clinical Research Ethics",
+    "Decision Making",
+    "Liberal Arts",
+    "Clinical Research",
+    "Human Development",
+    "Critical Thinking",
+    "Research"
+  ],
+  "skills_image": [
     "Biology"
   ],
+  "skills_source": "web",
   "source": {
     "name": null,
     "sha256": "a73b0007775ab1ca9ac58d0100db448911f496a02d2f60a04c34250f0e42778e",
@@ -34,5 +49,6 @@
   "summary": "Certificado de la Universidad de Colorado Boulder a través de Coursera por completar el curso en línea Specialty Topics: Biology Across Disciplines.",
   "thumbnail": "thumbs/a73b0007775a.webp",
   "title": "Specialty Topics: Biology Across Disciplines",
+  "tools": [],
   "verification_url": "https://coursera.org/verify/722B38PJZLZS"
 }

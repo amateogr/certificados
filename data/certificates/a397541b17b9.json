@@ -22,9 +22,23 @@
     "ff12df909d4b"
   ],
   "skills": [
+    "Stakeholder Analysis",
+    "Project Scoping",
+    "Project Documentation",
+    "Scope Management",
+    "Cost Benefit Analysis",
+    "Project Management Life Cycle",
+    "Goal Setting",
+    "Strategic Thinking",
+    "Stakeholder Management",
+    "Business Writing",
+    "Project Management"
+  ],
+  "skills_image": [
     "Project Initiation",
     "Project Management"
   ],
+  "skills_source": "web",
   "source": {
     "name": null,
     "sha256": "a397541b17b97c96e7c2a899948e688afbb0a4bf8323209238d176816cc9d4b1",
@@ -35,5 +49,6 @@
   "summary": "Ángel Mateo G. R. completó el curso en línea \"Project Initiation: Starting a Successful Project\" autorizado por Google y ofrecido a través de Coursera.",
   "thumbnail": "thumbs/a397541b17b9.webp",
   "title": "Project Initiation: Starting a Successful Project",
+  "tools": [],
   "verification_url": "https://coursera.org/verify/LZQCJ8X6VX96"
 }

@@ -22,8 +22,14 @@
     "4e776d268df8"
   ],
   "skills": [
+    "Game Theory",
+    "Mathematical Modeling",
+    "Problem Solving"
+  ],
+  "skills_image": [
     "Game Theory"
   ],
+  "skills_source": "web",
   "source": {
     "name": null,
     "sha256": "a1df68de6229e54ef4de38bbefc1b48926cb4974ec9cae28f72b644dbd90dedc",
@@ -34,5 +40,6 @@
   "summary": "Certificado del curso en línea 'Game Theory' ofrecido a través de Coursera y autorizado por Stanford University y The University of British Columbia.",
   "thumbnail": "thumbs/a1df68de6229.webp",
   "title": "Game Theory",
+  "tools": [],
   "verification_url": "https://coursera.org/verify/M7BFPQRIACCO"
 }

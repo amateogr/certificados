@@ -20,10 +20,25 @@
   "original": "originals/a28632c66674.pdf",
   "parents": [],
   "skills": [
+    "Human Capital",
+    "Employee Performance Management",
+    "People Management",
+    "Compensation Strategy",
+    "Decision Making",
+    "Organizational Leadership",
+    "HR Tech",
+    "Leadership and Management",
+    "Recruitment",
+    "Organizational Change",
+    "Constructive Feedback",
+    "Organizational Structure"
+  ],
+  "skills_image": [
     "Social Capital",
     "Human Capital",
     "Management"
   ],
+  "skills_source": "web",
   "source": {
     "name": null,
     "sha256": "a28632c666743608dc5f0128fd05bd8141af3763e7122457d63a7816ac5ae941",
@@ -34,5 +49,6 @@
   "summary": "Certificado de la Universidad de Pennsylvania a través de Coursera por completar el curso en línea Managing Social and Human Capital.",
   "thumbnail": "thumbs/a28632c66674.webp",
   "title": "Managing Social and Human Capital",
+  "tools": [],
   "verification_url": "https://coursera.org/verify/V2475W7IJCMI"
 }

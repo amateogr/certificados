@@ -22,9 +22,24 @@
     "4a38d7cbed20"
   ],
   "skills": [
+    "Business Management",
+    "Influencing",
+    "Organizational Change",
+    "Strategic Thinking",
+    "Leadership",
+    "Organizational Leadership",
+    "Strategic Leadership",
+    "Business Ethics",
+    "Decision Making",
+    "Leadership and Management",
+    "Ethical Standards And Conduct",
+    "Culture"
+  ],
+  "skills_image": [
     "Managing the Organization",
     "Management"
   ],
+  "skills_source": "web",
   "source": {
     "name": null,
     "sha256": "9b8ce435d69388c69d811a7d0013169e24c68ebe2cd445078355a2bb812d170d",
@@ -35,5 +50,6 @@
   "summary": "Certificado del curso en línea 'Managing the Organization', autorizado por la University of Illinois Urbana-Champaign a través de Coursera.",
   "thumbnail": "thumbs/9b8ce435d693.webp",
   "title": "Managing the Organization",
+  "tools": [],
   "verification_url": "https://coursera.org/verify/I56ANXVHBZUU"
 }
