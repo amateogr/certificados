@@ -7,3 +7,6 @@ report.json
 comment.md
 *.tmp
 .env
+enrich-report.json
+enrich-debug/
+enrich-summary.txt

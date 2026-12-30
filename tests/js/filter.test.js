@@ -125,3 +125,9 @@ test('kinds and showNested round-trip through the hash and are validated', () =>
   assert.equal(bad.showNested, false);
   assert.equal(stateToHash(emptyState()), '');
 });
+
+test('search also matches tools', () => {
+  const T = item({ id: 'd'.repeat(12), title: 'Fintech', skills: ['Finance'], tools: ['Blockchain'] });
+  assert.deepEqual(filterItems([A, T], st({ q: 'blockchain' })).map((i) => i.id), [T.id]);
+  assert.deepEqual(filterItems([A, T], st({ q: 'finance' })).map((i) => i.id), [T.id]);
+});

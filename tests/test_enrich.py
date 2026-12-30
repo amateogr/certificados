@@ -1,0 +1,126 @@
+import pytest
+
+from certfolio.enrich import find_course_link, run_enrich
+from certfolio.netguard import FetchError
+from certfolio.store import Store
+
+PAGE = "<h2>Skills you will gain</h2><ul><li>Generative AI</li><li>Data Ethics</li></ul><h2>Tools you'll learn</h2><span>Blockchain</span>"
+URL = "https://coursera.org/verify/specialization/FJXUNADCA0O9"
+
+
+def rec(i="aaaaaaaaaaaa", **kw):
+    r = {
+        "id": i, "title": "AI For Business", "issuer": "Wharton Online", "issue_date": "2026-12-28", "expiry_date": None,
+        "category": "Otro", "skills": ["Rule-based systems", "AI"], "credential_id": "FJXUNADCA0O9", "verification_url": URL,
+        "language": "en", "summary": None, "confidence": {}, "status": "ok", "issues": [],
+        "source": {"type": "file", "name": "a.pdf", "url": None, "sha256": i * 5 + "abcd"},
+        "thumbnail": None, "original": None, "added_at": "2026-12-28",
+    }
+    r.update(kw)
+    return r
+
+
+def store(tmp_path, *records):
+    st = Store(tmp_path)
+    for r in records:
+        st.save(r, None, None, None)
+    return st
+
+
+def fetcher(pages):
+    calls = []
+
+    def fetch(url):
+        calls.append(url)
+        page = pages.get(url)
+        if isinstance(page, Exception):
+            raise page
+        if page is None:
+            raise FetchError("HTTP 404")
+        return page
+    fetch.calls = calls
+    return fetch
+
+
+def test_web_skills_replace_image_skills_and_keep_the_old_ones_for_audit(tmp_path):
+    st = store(tmp_path, rec())
+    res = run_enrich(st, fetcher({URL: PAGE}), {}, apply=True)
+    r = st.load("aaaaaaaaaaaa")
+    assert r["skills"] == ["Generative AI", "Data Ethics"] and r["tools"] == ["Blockchain"]
+    assert r["skills_source"] == "web" and r["skills_image"] == ["Rule-based systems", "AI"]
+    assert res[0]["status"] == "updated"
+
+
+def test_dry_run_changes_nothing(tmp_path):
+    st = store(tmp_path, rec())
+    res = run_enrich(st, fetcher({URL: PAGE}), {}, apply=False)
+    assert res[0]["status"] == "updated" and st.load("aaaaaaaaaaaa")["skills"] == ["Rule-based systems", "AI"]
+
+
+def test_second_run_is_idempotent(tmp_path):
+    st = store(tmp_path, rec())
+    run_enrich(st, fetcher({URL: PAGE}), {}, apply=True)
+    assert run_enrich(st, fetcher({URL: PAGE}), {}, apply=True)[0]["status"] == "unchanged"
+    assert st.load("aaaaaaaaaaaa")["skills_image"] == ["Rule-based systems", "AI"]
+
+
+def test_pasted_text_wins_over_web_and_matches_by_credential_id_or_title(tmp_path):
+    st = store(tmp_path, rec(), rec("bbbbbbbbbbbb", title="Otro", credential_id=None, verification_url="https://coursera.org/verify/ZZZ"))
+    pasted = {"fjxunadca0o9": {"skills": ["SQL"], "tools": []}, "otro": {"skills": ["Excel"], "tools": ["Tableau"]}}
+    f = fetcher({})
+    run_enrich(st, f, pasted, apply=True)
+    assert f.calls == []
+    assert st.load("aaaaaaaaaaaa")["skills"] == ["SQL"] and st.load("aaaaaaaaaaaa")["skills_source"] == "manual"
+    assert st.load("bbbbbbbbbbbb")["tools"] == ["Tableau"]
+
+
+def test_manual_skills_are_never_overwritten_by_web(tmp_path):
+    st = store(tmp_path, rec(skills=["SQL"], skills_source="manual", skills_image=["x"]))
+    res = run_enrich(st, fetcher({URL: PAGE}), {}, apply=True)
+    assert res[0]["status"] == "skipped" and st.load("aaaaaaaaaaaa")["skills"] == ["SQL"]
+
+
+def test_fetch_error_keeps_record_and_continues_with_the_rest(tmp_path):
+    u2 = "https://coursera.org/verify/OK123456"
+    st = store(tmp_path, rec(), rec("bbbbbbbbbbbb", credential_id="OK123456", verification_url=u2, title="Dos"))
+    res = run_enrich(st, fetcher({URL: FetchError("HTTP 403"), u2: PAGE}), {}, apply=True)
+    by = {r["id"]: r for r in res}
+    assert by["aaaaaaaaaaaa"]["status"] == "error" and "403" in by["aaaaaaaaaaaa"]["message"]
+    assert st.load("aaaaaaaaaaaa")["skills"] == ["Rule-based systems", "AI"]
+    assert st.load("bbbbbbbbbbbb")["skills_source"] == "web"
+
+
+def test_page_without_sections_reports_no_official_and_changes_nothing(tmp_path):
+    st = store(tmp_path, rec())
+    res = run_enrich(st, fetcher({URL: "<html><div id='root'></div></html>"}), {}, apply=True)
+    assert res[0]["status"] == "no-official" and st.load("aaaaaaaaaaaa")["skills"] == ["Rule-based systems", "AI"]
+
+
+def test_follows_course_link_when_verify_page_has_no_sections(tmp_path):
+    course = "https://www.coursera.org/specializations/ai-for-business"
+    st = store(tmp_path, rec())
+    page = f'<a href="{course}">AI For Business</a>'
+    run_enrich(st, fetcher({URL: page, course: PAGE}), {}, apply=True)
+    assert st.load("aaaaaaaaaaaa")["skills"] == ["Generative AI", "Data Ethics"]
+
+
+def test_find_course_link_only_accepts_coursera_https_course_urls():
+    ok = '<a href="/learn/python-basics">x</a>'
+    assert find_course_link(ok, "https://www.coursera.org/verify/A") == "https://www.coursera.org/learn/python-basics"
+    bad = '<a href="https://evil.com/learn/x">x</a><a href="http://www.coursera.org/learn/y">y</a><a href="javascript:alert(1)">z</a>'
+    assert find_course_link(bad, "https://www.coursera.org/verify/A") is None
+
+
+def test_only_coursera_and_edx_records_are_touched_and_only_filter_works(tmp_path):
+    st = store(tmp_path, rec(), rec("bbbbbbbbbbbb", verification_url="https://www.hackerrank.com/certificates/x", title="H"),
+               rec("cccccccccccc", verification_url=None, title="N"))
+    f = fetcher({URL: PAGE})
+    res = run_enrich(st, f, {}, apply=True)
+    assert [r["id"] for r in res] == ["aaaaaaaaaaaa"] and f.calls == [URL]
+    assert run_enrich(st, f, {}, apply=True, only="bbbbbbbbbbbb") == []
+
+
+def test_debug_dir_saves_fetched_html(tmp_path):
+    st = store(tmp_path, rec())
+    run_enrich(st, fetcher({URL: PAGE}), {}, apply=False, debug_dir=tmp_path / "dbg")
+    assert (tmp_path / "dbg" / "aaaaaaaaaaaa.html").read_text("utf-8") == PAGE

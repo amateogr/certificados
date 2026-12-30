@@ -7,6 +7,7 @@ import os
 import re
 import shutil
 import sys
+import time
 from pathlib import Path
 
 from .config import load_config
@@ -16,7 +17,9 @@ from .llm import LLMError, make_provider
 from .netguard import FetchError, UnsafeURL, safe_fetch
 from .sanitize import clean_text
 from .sources import SourceError, load_file, load_url
+from .enrich import make_fetch, run_enrich
 from .store import Store
+from .webskills import parse_pasted
 
 MAX_ISSUE_URLS = 5
 _URL = re.compile(r"https://[^\s<>\"'\])]+")
@@ -63,15 +66,41 @@ class Pipeline:
             merged = dict(match)
             if record.get("status") == "ok":  # el archivo manda; si su lectura no es fiable, se conservan los datos previos
                 for key in FILE_PRIORITY_FIELDS:
+                    if key == "skills" and match.get("skills_source"):
+                        continue  # las habilidades oficiales (web/manual) nunca se sustituyen por las de la imagen
                     if record.get(key) not in (None, "", []):
                         merged[key] = record[key]
                 merged["confidence"] = {**match.get("confidence", {}), **record.get("confidence", {})}
             kept = self.store.save(merged, source.thumb_source, source.original, source.ext)
+            self.enrich_one(kept["id"])
             return {"source": label, "status": "merged", "id": kept["id"], "title": kept["title"],
                     "issuer": kept["issuer"], "issues": []}
         saved = self.store.save(record, source.thumb_source, source.original, source.ext)
+        self.enrich_one(cid)
+        saved = self.store.load(cid)
         return {"source": label, "status": saved["status"], "id": cid, "title": saved["title"],
                 "issuer": saved["issuer"], "issues": saved["issues"]}
+
+    def pasted(self) -> dict:
+        try:
+            return parse_pasted((self.store.data / "skills_paste.txt").read_text("utf-8"))
+        except OSError:
+            return {}
+
+    def web_fetch(self):
+        return make_fetch(self.cfg["url_allowlist"], fetch=self.fetch)
+
+    def enrich_one(self, cid: str) -> None:
+        """Habilidades oficiales para un registro recién guardado; cualquier fallo se ignora (queda lo de la imagen)."""
+        try:
+            pause = float(self.cfg.get("enrich_pause_seconds", 0))
+            last = getattr(self, "_last_enrich", None)
+            if last is not None and pause:
+                time.sleep(max(0.0, pause - (time.monotonic() - last)))
+            run_enrich(self.store, self.web_fetch(), self.pasted(), apply=True, only=cid)
+            self._last_enrich = time.monotonic()
+        except Exception:  # noqa: BLE001 - nunca romper la ingesta por esto
+            pass
 
     def _find_match(self, record: dict) -> dict | None:
         """Registro existente equivalente: mismo ID de credencial (tolerante a OCR) o, si el
@@ -196,6 +225,23 @@ def cmd_build(p: Pipeline, args) -> int:
     return 0
 
 
+def cmd_enrich_skills(p: Pipeline, args) -> int:
+    results = run_enrich(p.store, p.web_fetch(), p.pasted(), apply=args.apply, only=args.only,
+                         pause=float(p.cfg.get("enrich_pause_seconds", 0)), debug_dir=args.debug_dir)
+    for r in results:
+        extra = f" ({r['before']} -> {r['after']})" if r["after"] is not None else ""
+        note = f"  {r['message']}" if r["message"] else ""
+        print(f"{r['status']:<11} {r['id']}  {r['title'] or '-'}{extra}{note}")
+    counts = {}
+    for r in results:
+        counts[r["status"]] = counts.get(r["status"], 0) + 1
+    print(f"{len(results)} registro(s): " + ", ".join(f"{k}={v}" for k, v in sorted(counts.items()))
+          + ("" if args.apply else "  (simulación; usa --apply)"))
+    if args.report:
+        (p.root / args.report).write_text(json.dumps({"results": results}, ensure_ascii=False, indent=2) + "\n", "utf-8")
+    return 0
+
+
 def cmd_approve(p: Pipeline, args) -> int:
     try:
         p.store.set_status(args.id, "ok")
@@ -244,6 +290,11 @@ def build_parser() -> argparse.ArgumentParser:
     sp.add_argument("--out", default="public")
     sp.add_argument("--data-root")
     sp.add_argument("--demo", action="store_true")
+    sp = sub.add_parser("enrich-skills")
+    sp.add_argument("--apply", action="store_true")
+    sp.add_argument("--only")
+    sp.add_argument("--debug-dir")
+    sp.add_argument("--report")
     sp = sub.add_parser("approve")
     sp.add_argument("id")
     sub.add_parser("list")
@@ -253,7 +304,7 @@ def build_parser() -> argparse.ArgumentParser:
 
 COMMANDS = {
     "ingest-inbox": cmd_ingest_inbox, "ingest-url": cmd_ingest_url, "ingest-issue": cmd_ingest_issue,
-    "build": cmd_build, "approve": cmd_approve, "list": cmd_list, "validate": cmd_validate,
+    "build": cmd_build, "enrich-skills": cmd_enrich_skills, "approve": cmd_approve, "list": cmd_list, "validate": cmd_validate,
 }
 
 

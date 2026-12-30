@@ -27,3 +27,14 @@ def test_dedupe_tolerates_records_without_title_or_issuer(root):
     other.update(id="222222222222")
     st.save(other, None, b"%PDF-1.4", ".pdf")
     assert run(root, apply=False) == []
+
+
+def test_dedupe_keeps_official_skills_of_the_url_record(root):
+    _cv_record(root, credential_id="4d00dd48ad4f", skills=["Generative AI"], skills_source="web", tools=["X"])
+    st = Store(root)
+    dup = dict(st.load("abcdef012345"))
+    dup.update(id="111111111111", credential_id="4D0ODD48AD4F", skills=["Imagen"], skills_source=None, tools=[])
+    st.save(dup, None, b"%PDF-1.4", ".pdf")
+    run(root, apply=True)
+    k = st.load("abcdef012345")
+    assert k["skills"] == ["Generative AI"] and k["tools"] == ["X"] and k["skills_source"] == "web"

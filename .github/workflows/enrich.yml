@@ -1,0 +1,68 @@
+name: enrich-skills
+
+# Lee "Skills you will gain" / "Tools you'll learn" de las páginas públicas de Coursera/edX de cada registro,
+# aplica data/skills_paste.txt (manual, tiene prioridad), hace commit y lanza el pipeline para desplegar.
+# Uso: Actions -> enrich-skills -> Run workflow.
+on:
+  workflow_dispatch:
+    inputs:
+      only:
+        description: "Solo este id de registro (12 hex). Vacío = todos"
+        required: false
+        default: ""
+
+permissions: {}
+
+concurrency:
+  group: pipeline
+  cancel-in-progress: false
+
+jobs:
+  enrich:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    permissions:
+      contents: write
+      actions: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.repository.default_branch }}
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - name: Enrich skills
+        env:
+          ONLY: ${{ github.event.inputs.only }}   # por variable de entorno, nunca interpolado en el shell
+        run: |
+          args=(--apply --report enrich-report.json --debug-dir enrich-debug)
+          if [ -n "$ONLY" ]; then args+=(--only "$ONLY"); fi
+          python -m certfolio enrich-skills "${args[@]}" | tee enrich-summary.txt
+          { echo '### enrich-skills'; echo '```'; tail -n 40 enrich-summary.txt; echo '```'; } >> "$GITHUB_STEP_SUMMARY"
+      - name: Debug HTML (para ajustar el parser si hay errores)
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: enrich-debug
+          path: |
+            enrich-debug
+            enrich-report.json
+          retention-days: 3
+          if-no-files-found: ignore
+      - name: Commit and trigger deploy
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          git config user.name "certfolio-bot"
+          git config user.email "certfolio-bot@users.noreply.github.com"
+          git add -A data
+          if git diff --cached --quiet; then
+            echo "Nothing to commit"
+          else
+            git commit -m "chore: official skills from Coursera/edX"
+            git pull --rebase origin "${{ github.event.repository.default_branch }}"
+            git push origin "HEAD:${{ github.event.repository.default_branch }}"
+            gh workflow run pipeline.yml --ref "${{ github.event.repository.default_branch }}"
+          fi

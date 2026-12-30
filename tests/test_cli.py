@@ -289,3 +289,75 @@ def test_build_and_validate_use_curation_file(root):
     assert by["Curso X"]["parents"] == ["111111111111"] and by["Programa Y"]["kind"] == "specialization"
     (root / "data/curation.json").write_text("{roto", "utf-8")
     assert run(root, ["validate"]) == 1
+
+
+SKILLS_HTML = ("<h2>Skills you will gain</h2><ul><li>Generative AI</li><li>Data Ethics</li></ul>"
+               "<h2>Tools you'll learn</h2><span>Blockchain</span>").encode()
+
+
+def skills_fetch(url, **kw):
+    return FetchResult(url=url, content_type="text/html", body=SKILLS_HTML)
+
+
+def test_enrich_skills_dry_run_then_apply_uses_paste_file_and_web(root):
+    _cv_record(root, verification_url="https://coursera.org/verify/ABC123XYZ9")
+    assert run(root, ["enrich-skills"], fetch=skills_fetch) == 0
+    assert json.loads((root / f"data/certificates/{CV_ID}.json").read_text("utf-8"))["skills"] == ["Regresión"]
+    assert run(root, ["enrich-skills", "--apply", "--report", "r.json"], fetch=skills_fetch) == 0
+    rec = json.loads((root / f"data/certificates/{CV_ID}.json").read_text("utf-8"))
+    assert rec["skills"] == ["Generative AI", "Data Ethics"] and rec["tools"] == ["Blockchain"] and rec["skills_source"] == "web"
+    assert json.loads((root / "r.json").read_text("utf-8"))["results"][0]["status"] == "updated"
+    (root / "data/skills_paste.txt").write_text("## ABC123XYZ9\nSkills you will gain\nSQL\n", "utf-8")
+    run(root, ["enrich-skills", "--apply"], fetch=skills_fetch)
+    rec = json.loads((root / f"data/certificates/{CV_ID}.json").read_text("utf-8"))
+    assert rec["skills"] == ["SQL"] and rec["skills_source"] == "manual"
+
+
+def test_enrich_skills_network_failure_is_not_fatal(root):
+    from certfolio.netguard import FetchError
+
+    def boom(url, **kw):
+        raise FetchError("HTTP 403")
+
+    _cv_record(root, verification_url="https://coursera.org/verify/ABC123XYZ9")
+    assert run(root, ["enrich-skills", "--apply"], fetch=boom) == 0
+    assert json.loads((root / f"data/certificates/{CV_ID}.json").read_text("utf-8"))["skills"] == ["Regresión"]
+
+
+PAGE_WITH_META = b"<title>Machine Learning Specialization</title><body>DeepLearning.AI</body>" + SKILLS_HTML
+CVURL = "https://www.coursera.org/verify/ABC123XYZ9"
+
+
+def test_new_coursera_record_gets_official_skills_on_ingest(root):
+    def fetch(url, **kw):
+        return FetchResult(url=url, content_type="text/html", body=PAGE_WITH_META)
+
+    run(root, ["ingest-url", CVURL, "--report", "report.json"], fetch=fetch)
+    rec = json.loads(next((root / "data/certificates").glob("*.json")).read_text("utf-8"))
+    assert rec["skills"] == ["Generative AI", "Data Ethics"] and rec["skills_source"] == "web"
+
+
+def test_ingest_still_succeeds_when_skill_page_is_unreachable(root):
+    from certfolio.netguard import FetchError
+
+    calls = []
+
+    def fetch(url, **kw):
+        calls.append(url)
+        if len(calls) > 1:
+            raise FetchError("HTTP 429")
+        return FetchResult(url=url, content_type="text/html", body=PAGE_WITH_META)
+
+    run(root, ["ingest-url", CVURL, "--report", "report.json"], fetch=fetch)
+    assert report(root)["results"][0]["status"] == "ok"
+    rec = json.loads(next((root / "data/certificates").glob("*.json")).read_text("utf-8"))
+    assert rec["skills"] == ["Python", "Regression"]
+
+
+def test_merge_never_replaces_official_skills_with_image_skills(root):
+    _cv_record(root, skills=["Generative AI"], tools=["Blockchain"], skills_source="web")
+    (root / "inbox/ml.pdf").write_bytes(make_pdf())
+    run(root, ["ingest-inbox", "--report", "report.json"], provider=FakeProvider(_reply("abc123xyz9")))
+    assert report(root)["results"][0]["status"] == "merged"
+    rec = json.loads((root / f"data/certificates/{CV_ID}.json").read_text("utf-8"))
+    assert rec["skills"] == ["Generative AI"] and rec["tools"] == ["Blockchain"] and rec["skills_source"] == "web"

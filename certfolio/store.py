@@ -9,10 +9,11 @@ from pathlib import Path
 from .imaging import make_thumbnail
 from .curation import apply_curation
 from .schema import is_valid_id
+from .skillnorm import Normalizer, load_aliases
 
 ORIGINAL_EXTS = {".pdf", ".png", ".jpg", ".jpeg", ".webp"}
 PUBLIC_FIELDS = (
-    "id", "title", "issuer", "issue_date", "expiry_date", "category", "kind", "parents", "skills",
+    "id", "title", "issuer", "issue_date", "expiry_date", "category", "kind", "parents", "skills", "tools",
     "credential_id", "verification_url", "language", "summary", "added_at",
 )
 
@@ -124,6 +125,10 @@ class Store:
                     shutil.copyfile(src, dst)
                     item["original"] = f"assets/files/{rec['id']}{src.suffix}"
             items.append(item)
+        norm = Normalizer(load_aliases(self.data / "skill_aliases.json"), [i["skills"] or [] for i in items] + [i["tools"] or [] for i in items])
+        for it in items:
+            it["skills"] = norm.many(it["skills"])
+            it["tools"] = norm.many(it["tools"])
         published = {i["id"] for i in items}
         for it in items:  # un curso nunca se oculta porque su programa no esté publicado
             it["parents"] = [p for p in it["parents"] if p in published]

@@ -21,6 +21,7 @@ DEFAULTS = {
     },
     "min_confidence": 0.7,
     "publish_originals": False,
+    "enrich_pause_seconds": 3,
     "url_allowlist": [
         "coursera.org", "edx.org", "credly.com", "credential.net", "accredible.com", "badgr.com",
         "hackerrank.com", "leetcode.com", "kaggle.com", "datacamp.com", "udemy.com", "freecodecamp.org",

@@ -126,3 +126,14 @@ en el ID de credencial (O/0) o, si no hay ID, por mismo título + emisor.
 
 La interfaz está en es/en/pt/fr: se detecta con `navigator.languages`, se cambia en el selector (se guarda en `?lang=` y localStorage)
 y `<html lang>` se actualiza para que el traductor del navegador funcione sobre el contenido de cada certificado.
+
+## Habilidades oficiales de Coursera / edX
+
+Para registros cuyo `verification_url` es de Coursera o edX, las habilidades salen de la página ("Skills you will gain" y
+"Tools you'll learn"), no de la imagen. Prioridad: **manual > web > imagen** (las de imagen se guardan en `skills_image` y solo se muestran si no hay oficiales).
+
+- **Automático al ingerir:** cada registro nuevo de Coursera/edX intenta leer su página (pausa `enrich_pause_seconds`, 3 s). Si falla, queda lo de la imagen.
+- **Reprocesar todo lo existente:** *Actions → enrich-skills → Run workflow* (hace commit y lanza el deploy). Local: `python -m certfolio enrich-skills` (simulación) y `--apply`; `--only ID`, `--debug-dir DIR` (guarda el HTML descargado), `--report r.json`.
+- **Manual (si la web falla o bloquea):** crea `data/skills_paste.txt` con bloques `## <título | ID de credencial | id>` y, debajo, el texto copiado de la página (ver `docs/skills_paste.example.txt`). Gana sobre la web; luego ejecuta `enrich-skills --apply` (local) o el workflow.
+- **Duplicados/idiomas:** `certfolio/skill_aliases.json` unifica es/en, siglas, mayúsculas y guiones al construir el sitio. Añade los tuyos en `data/skill_aliases.json` (`{"alias": "Nombre canónico"}`; el tuyo manda).
+- **Límites:** solo páginas públicas por https de Coursera/edX; sin login ni evasión de bloqueos (403/429 se reportan y no se reintentan). El soporte de edX es de mejor esfuerzo.

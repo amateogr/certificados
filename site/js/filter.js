@@ -24,7 +24,7 @@ export const emptyState = () => ({
 });
 
 const haystack = (i) =>
-  foldText([i.title, i.issuer, i.category, i.credential_id, i.summary, ...(i.skills || [])].join(' \u0000 '));
+  foldText([i.title, i.issuer, i.category, i.credential_id, i.summary, ...(i.skills || []), ...(i.tools || [])].join(' \u0000 '));
 
 function valuesOf(item, facet) {
   switch (facet) {

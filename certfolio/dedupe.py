@@ -38,6 +38,8 @@ def merge_pair(store: Store, keeper: dict, dup: dict) -> dict:
     merged = dict(keeper)
     if dup.get("status") == "ok":
         for k in FILE_FIELDS:
+            if k == "skills" and keeper.get("skills_source"):
+                continue
             if dup.get(k) not in (None, "", []):
                 merged[k] = dup[k]
         merged["confidence"] = {**keeper.get("confidence", {}), **dup.get("confidence", {})}

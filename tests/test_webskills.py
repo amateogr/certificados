@@ -1,0 +1,61 @@
+from certfolio.webskills import parse_html, parse_pasted, parse_text, provider_of
+
+PAGE = """AI For Business
+Skills you will gain
+Artificial Intelligence and Machine Learning (AI/ML)
+Generative AI
+Data Management
+generative ai
+Tools you'll learn
+Blockchain
+Share Certificate
+Download Certificate
+"""
+
+
+def test_provider_of_detects_coursera_and_edx_only():
+    assert provider_of("https://coursera.org/verify/ABC123DEF456") == "coursera"
+    assert provider_of("https://www.coursera.org/account/accomplishments/verify/X") == "coursera"
+    assert provider_of("https://credentials.edx.org/credentials/abcdef/") == "edx"
+    assert provider_of("https://www.edx.org/learn/python") == "edx"
+    assert provider_of("https://evil-coursera.org/verify/x") is None
+    assert provider_of("https://coursera.org.evil.com/x") is None
+    assert provider_of("http://coursera.org/verify/x") is None
+    assert provider_of(None) is None
+
+
+def test_parse_text_reads_both_sections_dedupes_and_stops_at_next_section():
+    got = parse_text(PAGE)
+    assert got["skills"] == ["Artificial Intelligence and Machine Learning (AI/ML)", "Generative AI", "Data Management"]
+    assert got["tools"] == ["Blockchain"]
+
+
+def test_parse_text_accepts_apostrophe_and_wording_variants():
+    got = parse_text("Skills you'll gain\nSQL\nPython\n\nTools you will learn\nTableau\n")
+    assert got == {"skills": ["SQL", "Python"], "tools": ["Tableau"]}
+
+
+def test_parse_text_without_sections_returns_empty():
+    assert parse_text("nothing useful here") == {"skills": [], "tools": []}
+
+
+def test_parse_text_ignores_long_sentences_and_caps_items():
+    long = "x" * 120
+    got = parse_text("Skills you will gain\nSQL\n" + long + "\n" + "\n".join(f"S{i}" for i in range(60)))
+    assert got["skills"][0] == "SQL" and len(got["skills"]) <= 25 and long not in got["skills"]
+
+
+def test_parse_html_strips_markup_scripts_and_never_keeps_tags():
+    html = ("<html><script>var skills='Skills you will gain\\nEVIL'</script><div><h2>Skills you will gain</h2>"
+            "<ul><li><span>Data &amp; Analytics</span></li><li>&lt;b&gt;Bold&lt;/b&gt;</li></ul>"
+            "<h2>Tools you'll learn</h2><span>Excel</span></div></html>")
+    got = parse_html(html)
+    assert got["skills"] == ["Data & Analytics", "Bold"]
+    assert got["tools"] == ["Excel"]
+
+
+def test_parse_pasted_blocks_by_reference():
+    text = "## AI For Business\nSkills you will gain\nGenerative AI\nTools you'll learn\nBlockchain\n\n## FJXUNADCA0O9\nSkills you will gain\nSQL\n"
+    got = parse_pasted(text)
+    assert got["AI For Business"] == {"skills": ["Generative AI"], "tools": ["Blockchain"]}
+    assert got["FJXUNADCA0O9"]["skills"] == ["SQL"]

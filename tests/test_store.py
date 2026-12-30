@@ -131,3 +131,15 @@ def test_build_index_applies_curation_and_drops_parents_that_are_not_published(t
     assert by["cccccccccccc"]["parents"] == []          # el padre no existe: nunca ocultar un curso por eso
     idx2 = st.build_index(tmp_path / "public2", False, {}, False)
     assert [i["id"] for i in idx2["items"]] == ["bbbbbbbbbbbb", "cccccccccccc"] or len(idx2["items"]) == 2
+
+
+def test_build_index_unifies_skills_and_publishes_tools(tmp_path):
+    st = Store(tmp_path)
+    st.save(record("aaaaaaaaaaaa", title="A", skills=["AI", "Ciberseguridad", "python"], tools=["Excel"]), None, None, None)
+    st.save(record("bbbbbbbbbbbb", title="B", skills=["Artificial Intelligence", "Python", "Python"]), None, None, None)
+    (tmp_path / "data" / "skill_aliases.json").write_text('{"excel": "Microsoft Excel"}', "utf-8")
+    idx = st.build_index(tmp_path / "public", False, {}, False)
+    by = {i["id"]: i for i in idx["items"]}
+    assert by["aaaaaaaaaaaa"]["skills"] == ["Artificial Intelligence", "Cybersecurity", "Python"]
+    assert by["bbbbbbbbbbbb"]["skills"] == ["Artificial Intelligence", "Python"]
+    assert by["aaaaaaaaaaaa"]["tools"] == ["Microsoft Excel"] and by["bbbbbbbbbbbb"]["tools"] == []
