@@ -22,10 +22,16 @@
     "0f2c9a9be143"
   ],
   "skills": [
+    "Language Competency",
+    "English Language",
+    "Oral Comprehension"
+  ],
+  "skills_image": [
     "TOEFL",
     "Speaking",
     "Writing"
   ],
+  "skills_source": "web",
   "source": {
     "name": null,
     "sha256": "390aecec781ee2a90d8678d8c602499c861ba42d208f41da388e178a3ea9a17e",
@@ -36,5 +42,6 @@
   "summary": "Certificado de finalización del curso en línea \"TOEFL Speaking and Writing Sections Skills Mastery\", ofrecido por la University of California, Irvine a través de Coursera.",
   "thumbnail": "thumbs/390aecec781e.webp",
   "title": "TOEFL Speaking and Writing Sections Skills Mastery",
+  "tools": [],
   "verification_url": "https://coursera.org/verify/ALMMH4R9HSLM"
 }

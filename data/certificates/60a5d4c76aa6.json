@@ -20,9 +20,18 @@
   "original": "originals/60a5d4c76aa6.pdf",
   "parents": [],
   "skills": [
+    "Cyber Security Policies",
+    "Technical Communication",
+    "Data Ethics",
+    "General Data Protection Regulation (GDPR)",
+    "Computer Security",
+    "Information Systems Security"
+  ],
+  "skills_image": [
     "Ethical Hacking",
     "Cybersecurity"
   ],
+  "skills_source": "web",
   "source": {
     "name": null,
     "sha256": "60a5d4c76aa6d456cf5d61248dc1b86c5e1566acf4b87a12b04662413366dde3",
@@ -33,5 +42,6 @@
   "summary": "Certificado de finalización del curso en línea \"Introduction to Ethical Hacking Principles\", ofrecido por SkillUp a través de Coursera y completado por Ángel Mateo G. R.",
   "thumbnail": "thumbs/60a5d4c76aa6.webp",
   "title": "Introduction to Ethical Hacking Principles",
+  "tools": [],
   "verification_url": "https://coursera.org/verify/RRFJ5NW5DYXP"
 }

@@ -22,10 +22,19 @@
     "f35c5c4b0940"
   ],
   "skills": [
+    "Java Programming",
+    "File I/O",
+    "Data Structures",
+    "Program Development",
+    "Java",
+    "Software Design"
+  ],
+  "skills_image": [
     "Java",
     "Programming",
     "Recommendation System"
   ],
+  "skills_source": "web",
   "source": {
     "name": null,
     "sha256": "26324f33e23536745f071948f6b7c9e2f187e01b7aec9bd2c0e3b38d37458ace",
@@ -36,5 +45,6 @@
   "summary": "Ángel Mateo G. R. completó el curso en línea \"Java Programming: Build a Recommendation System\", autorizado por Duke University y ofrecido a través de Coursera.",
   "thumbnail": "thumbs/26324f33e235.webp",
   "title": "Java Programming: Build a Recommendation System",
+  "tools": [],
   "verification_url": "https://coursera.org/verify/6DSL5YHP40IH"
 }

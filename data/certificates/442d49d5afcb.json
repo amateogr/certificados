@@ -22,8 +22,23 @@
     "3f3bd445bd39"
   ],
   "skills": [
+    "Risk Mitigation",
+    "Open Web Application Security Project (OWASP)",
+    "Security Controls",
+    "Cyber Risk",
+    "Risk Analysis",
+    "Threat Management",
+    "Auditing",
+    "Incident Response",
+    "Security Information and Event Management (SIEM)",
+    "Risk Management",
+    "Vulnerability Management",
+    "Cybersecurity"
+  ],
+  "skills_image": [
     "Security Risks"
   ],
+  "skills_source": "web",
   "source": {
     "name": null,
     "sha256": "442d49d5afcb25ca1988ab0eb3d0635eacdf24d583939f4b0efb820ef6131c30",
@@ -34,5 +49,6 @@
   "summary": "Ángel Mateo G. R. completó el curso en línea \"Play It Safe: Manage Security Risks\", autorizado por Google y ofrecido a través de Coursera.",
   "thumbnail": "thumbs/442d49d5afcb.webp",
   "title": "Play It Safe: Manage Security Risks",
+  "tools": [],
   "verification_url": "https://coursera.org/verify/8JQIGXG1Z76K"
 }

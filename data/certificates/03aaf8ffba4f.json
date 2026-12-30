@@ -22,8 +22,23 @@
     "6a521a3b3153"
   ],
   "skills": [
+    "Business Strategies",
+    "Corporate Strategy",
+    "Journey Mapping",
+    "Strategic Partnership",
+    "Revenue Management",
+    "Business Modeling",
+    "Market Dynamics",
+    "Business Relationship Management",
+    "Business Strategy",
+    "Customer Analysis",
+    "Relationship Management",
+    "Strategic Thinking"
+  ],
+  "skills_image": [
     "Competitive Advantage"
   ],
+  "skills_source": "web",
   "source": {
     "name": null,
     "sha256": "03aaf8ffba4f43c2d52e4dad858c47a598629a91c1e42c4f0bb62917bd836b5e",
@@ -34,5 +49,6 @@
   "summary": "Ángel Mateo G. R. completó el curso en línea Building Competitive Advantage, autorizado por Harvard Business School Online a través de Coursera.",
   "thumbnail": "thumbs/03aaf8ffba4f.webp",
   "title": "Building Competitive Advantage",
+  "tools": [],
   "verification_url": "https://coursera.org/verify/F7EJBDPBCZQY"
 }

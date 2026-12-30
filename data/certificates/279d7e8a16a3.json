@@ -22,9 +22,24 @@
     "3f3bd445bd39"
   ],
   "skills": [
+    "Network Protocols",
+    "Network Architecture",
+    "General Networking",
+    "Computer Networking",
+    "Network Security",
+    "Security Controls",
+    "Hardening",
+    "Virtual Private Networks (VPN)",
+    "Cloud Computing",
+    "TCP/IP",
+    "Firewall",
+    "Cloud Infrastructure"
+  ],
+  "skills_image": [
     "Networks",
     "Network Security"
   ],
+  "skills_source": "web",
   "source": {
     "name": null,
     "sha256": "279d7e8a16a3e184e7f30e4483e31155d3f489263d1a68baf69baafdca3c35d0",
@@ -35,5 +50,6 @@
   "summary": "Certificado de la realización del curso en línea \"Connect and Protect: Networks and Network Security\" emitido por Google a través de Coursera.",
   "thumbnail": "thumbs/279d7e8a16a3.webp",
   "title": "Connect and Protect: Networks and Network Security",
+  "tools": [],
   "verification_url": "https://coursera.org/verify/99GA0Z1O4YMS"
 }

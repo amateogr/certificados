@@ -20,10 +20,25 @@
   "original": "originals/1be0020c9a2d.pdf",
   "parents": [],
   "skills": [
+    "Cybersecurity",
+    "Intrusion Detection and Prevention",
+    "Machine Learning",
+    "Machine Learning Methods",
+    "Machine Learning Algorithms",
+    "Artificial Neural Networks",
+    "Computer Security Incident Management",
+    "Incident Response",
+    "Threat Detection",
+    "Applied Machine Learning",
+    "Network Architecture",
+    "Model Evaluation"
+  ],
+  "skills_image": [
     "Machine Learning",
     "Cybersecurity",
     "Emerging Technologies"
   ],
+  "skills_source": "web",
   "source": {
     "name": "Coursera M8MLCQZXYJT8.pdf",
     "sha256": "1be0020c9a2dc197ae39f6ef719fa353392dc4d842c7114317461935ed814e76",
@@ -34,5 +49,6 @@
   "summary": "Certificado del curso en línea 'Machine Learning and Emerging Technologies in Cybersecurity', autorizado por Johns Hopkins University y ofrecido a través de Coursera.",
   "thumbnail": "thumbs/1be0020c9a2d.webp",
   "title": "Machine Learning and Emerging Technologies in Cybersecurity",
+  "tools": [],
   "verification_url": "https://coursera.org/verify/M8MLCQZXYJT8"
 }

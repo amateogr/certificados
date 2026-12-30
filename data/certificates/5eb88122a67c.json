@@ -20,12 +20,24 @@
   "original": "originals/5eb88122a67c.pdf",
   "parents": [],
   "skills": [
+    "Sustainable Technologies",
+    "Language Learning",
+    "Climate Change Mitigation",
+    "Language Competency",
+    "Vocabulary",
+    "Research",
+    "Environmental Science",
+    "English Language",
+    "Grammar"
+  ],
+  "skills_image": [
     "English",
     "Science",
     "Technology",
     "Engineering",
     "Mathematics"
   ],
+  "skills_source": "web",
   "source": {
     "name": null,
     "sha256": "5eb88122a67c968715343cbd3b6a875a5eed63f62aecd0ece22f24197fe76de8",
@@ -36,5 +48,6 @@
   "summary": "Certificado de la Universidad de Pennsylvania a través de Coursera para el curso en línea de inglés para ciencia, tecnología, ingeniería y matemáticas.",
   "thumbnail": "thumbs/5eb88122a67c.webp",
   "title": "English for Science, Technology, Engineering, and Mathematics",
+  "tools": [],
   "verification_url": "https://coursera.org/verify/AXOP4OED7YWE"
 }

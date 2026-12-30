@@ -20,8 +20,17 @@
   "original": "originals/182b14db8767.pdf",
   "parents": [],
   "skills": [
+    "Language Learning",
+    "Language Competency",
+    "Communication",
+    "Grammar",
+    "Vocabulary",
+    "Oral Expression"
+  ],
+  "skills_image": [
     "Chinese"
   ],
+  "skills_source": "web",
   "source": {
     "name": null,
     "sha256": "182b14db876781ba3d24a7d4c5bc59402d0935e7bc00505c3afb3b4660b41b03",
@@ -32,5 +41,6 @@
   "summary": "Certificado de finalización del curso en línea \"Chinese for Beginners\" otorgado por la Universidad de Pekín a través de Coursera.",
   "thumbnail": "thumbs/182b14db8767.webp",
   "title": "Chinese for Beginners",
+  "tools": [],
   "verification_url": "https://coursera.org/verify/OQS44R9S28KS"
 }

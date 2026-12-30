@@ -22,10 +22,18 @@
     "b324bc1cf5a0"
   ],
   "skills": [
+    "Mathematical Modeling",
+    "Advanced Mathematics",
+    "Probability & Statistics",
+    "Graphing",
+    "Algebra"
+  ],
+  "skills_image": [
     "Algebra",
     "Equations",
     "Inequalities"
   ],
+  "skills_source": "web",
   "source": {
     "name": null,
     "sha256": "04d32e55000abc34cc2b1e0c4be75e35bbb1ead157cc984b2013b41f5d217602",
@@ -36,5 +44,6 @@
   "summary": "Certificado del curso en línea 'Algebra: Elementary to Advanced - Equations & Inequalities' emitido por Johns Hopkins University a través de Coursera.",
   "thumbnail": "thumbs/04d32e55000a.webp",
   "title": "Algebra: Elementary to Advanced - Equations & Inequalities",
+  "tools": [],
   "verification_url": "https://coursera.org/verify/WPM3XTOJAWLJ"
 }

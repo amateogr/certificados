@@ -22,10 +22,18 @@
     "b324bc1cf5a0"
   ],
   "skills": [
+    "Arithmetic",
+    "Applied Mathematics",
+    "Mathematical Modeling",
+    "Algebra",
+    "Graphing"
+  ],
+  "skills_image": [
     "Algebra",
     "Functions",
     "Applications"
   ],
+  "skills_source": "web",
   "source": {
     "name": null,
     "sha256": "4a5a2f7143e28d6e6ffa767c0307547da98438f8c1fc3c19d81803a5286706d9",
@@ -36,5 +44,6 @@
   "summary": "Certificado otorgado a Ángel Mateo G. R. por completar el curso en línea de álgebra y funciones de Johns Hopkins University a través de Coursera.",
   "thumbnail": "thumbs/4a5a2f7143e2.webp",
   "title": "Algebra: Elementary to Advanced - Functions & Applications",
+  "tools": [],
   "verification_url": "https://coursera.org/verify/PRAQZOIICOTF"
 }

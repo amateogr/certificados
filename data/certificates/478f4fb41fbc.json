@@ -22,11 +22,22 @@
     "88b627e6227b"
   ],
   "skills": [
+    "Logistic Regression",
+    "Consumer Lending",
+    "Fundraising and Crowdsourcing",
+    "Banking Services",
+    "Fundraising",
+    "Banking",
+    "FinTech",
+    "Financial Inclusion"
+  ],
+  "skills_image": [
     "Raising Capital",
     "Credit Tech",
     "Coin Offerings",
     "Crowdfunding"
   ],
+  "skills_source": "web",
   "source": {
     "name": null,
     "sha256": "478f4fb41fbc9637dd8c172ff61359a6308cdd478ff586592827c951b946d92a",
@@ -37,5 +48,6 @@
   "summary": "Certificado del curso en línea \"Raising Capital: Credit Tech, Coin Offerings, and Crowdfunding\" ofrecido por la University de Michigan a través de Coursera.",
   "thumbnail": "thumbs/478f4fb41fbc.webp",
   "title": "Raising Capital: Credit Tech, Coin Offerings, and Crowdfunding",
+  "tools": [],
   "verification_url": "https://coursera.org/verify/RBRF268TUL45"
 }

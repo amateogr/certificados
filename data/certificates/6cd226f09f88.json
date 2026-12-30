@@ -22,9 +22,19 @@
     "4f2cad54d747"
   ],
   "skills": [
+    "Data Security",
+    "Generative AI",
+    "Critical Thinking",
+    "Analysis",
+    "AI literacy",
+    "AI Security",
+    "Social Impact"
+  ],
+  "skills_image": [
     "AI",
     "Responsible AI"
   ],
+  "skills_source": "web",
   "source": {
     "name": null,
     "sha256": "6cd226f09f8885a1a933959c2e571aabd65731bb9b58e8f4da4642eea0bba4c7",
@@ -35,5 +45,6 @@
   "summary": "Certificado de la realización del curso en línea \"Use AI Responsibly\", autorizado por Google y ofrecido a través de Coursera.",
   "thumbnail": "thumbs/6cd226f09f88.webp",
   "title": "Use AI Responsibly",
+  "tools": [],
   "verification_url": "https://coursera.org/verify/RHTK609K43GK"
 }

@@ -22,12 +22,27 @@
     "f35c5c4b0940"
   ],
   "skills": [
+    "Algorithms",
+    "Web Servers",
+    "Data Structures",
+    "Cryptography",
+    "Computer Programming",
+    "File I/O",
+    "Encryption",
+    "Object Oriented Design",
+    "Object Oriented Programming (OOP)",
+    "Software Engineering",
+    "Java",
+    "Java Programming"
+  ],
+  "skills_image": [
     "Java",
     "Programming",
     "Arrays",
     "Lists",
     "Structured Data"
   ],
+  "skills_source": "web",
   "source": {
     "name": null,
     "sha256": "5da1f9207e207afe98be9443a781b2ce4693a518cfcac54e9761975b0bfabe74",
@@ -38,5 +53,6 @@
   "summary": "Certificado del curso en línea 'Java Programming: Arrays, Lists, and Structured Data' emitido por Duke University a través de Coursera.",
   "thumbnail": "thumbs/5da1f9207e20.webp",
   "title": "Java Programming: Arrays, Lists, and Structured Data",
+  "tools": [],
   "verification_url": "https://coursera.org/verify/9RHNNF8PYYUZ"
 }

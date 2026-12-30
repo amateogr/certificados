@@ -20,11 +20,26 @@
   "original": "originals/2c791102c52d.pdf",
   "parents": [],
   "skills": [
+    "Development Environment",
+    "Web Development Tools",
+    "Frontend Performance",
+    "Server Side",
+    "Ajax",
+    "Web Applications",
+    "Web Development",
+    "Computer Programming Tools",
+    "Cascading Style Sheets (CSS)",
+    "HTML and CSS",
+    "Hypertext Markup Language (HTML)",
+    "Javascript"
+  ],
+  "skills_image": [
     "HTML",
     "CSS",
     "Javascript",
     "Web Development"
   ],
+  "skills_source": "web",
   "source": {
     "name": null,
     "sha256": "2c791102c52d43cccc85c545b2c8efc8d62c387b66f988b8a3306b9dbb1b4c24",
@@ -35,5 +50,6 @@
   "summary": "Certificado del curso en línea HTML, CSS, and Javascript for Web Developers emitido por Johns Hopkins University a través de Coursera.",
   "thumbnail": "thumbs/2c791102c52d.webp",
   "title": "HTML, CSS, and Javascript for Web Developers",
+  "tools": [],
   "verification_url": "https://coursera.org/verify/G9TR9SNBDG1W"
 }

@@ -22,9 +22,16 @@
     "0f2c9a9be143"
   ],
   "skills": [
+    "Grammar",
+    "Oral Comprehension",
+    "English Language",
+    "Vocabulary"
+  ],
+  "skills_image": [
     "TOEFL",
     "Test-Taking Strategies"
   ],
+  "skills_source": "web",
   "source": {
     "name": null,
     "sha256": "2f6e539151ef2e3fbd6782ddffc154822bc793fa92cedc9816cf8811a934c35b",
@@ -35,5 +42,6 @@
   "summary": "Certificado de finalización del curso en línea \"TOEFL Test-Taking Strategies\", autorizado por la University of California, Irvine a través de Coursera.",
   "thumbnail": "thumbs/2f6e539151ef.webp",
   "title": "TOEFL Test-Taking Strategies",
+  "tools": [],
   "verification_url": "https://coursera.org/verify/346ZBP6CBRNX"
 }

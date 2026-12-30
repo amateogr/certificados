@@ -20,8 +20,13 @@
   "original": "originals/752a1ea6ade5.pdf",
   "parents": [],
   "skills": [
+    "Case Law",
+    "Court Systems"
+  ],
+  "skills_image": [
     "English Common Law"
   ],
+  "skills_source": "web",
   "source": {
     "name": null,
     "sha256": "752a1ea6ade5662d54a9156faf4ed86f8738f8566751fac95bb2d61c3b45dc5d",
@@ -32,5 +37,6 @@
   "summary": "Certificado de finalización del curso en línea \"Introduction to English Common Law\" impartido por la University of London a través de Coursera.",
   "thumbnail": "thumbs/752a1ea6ade5.webp",
   "title": "Introduction to English Common Law",
+  "tools": [],
   "verification_url": "https://coursera.org/verify/F20A362E0554"
 }

@@ -22,9 +22,15 @@
     "4e776d268df8"
   ],
   "skills": [
+    "Resource Allocation",
+    "Game Theory",
+    "Decision Making"
+  ],
+  "skills_image": [
     "Game Theory",
     "Advanced Applications"
   ],
+  "skills_source": "web",
   "source": {
     "name": null,
     "sha256": "30b2bbdddb2735d7a97f35b526c6ea7d6c22bc22b2028f88ed4909decd7194cb",
@@ -35,5 +41,6 @@
   "summary": "Certificado de completado del curso en línea 'Game Theory II: Advanced Applications', autorizado por Stanford University y The University of British Columbia a través de Coursera.",
   "thumbnail": "thumbs/30b2bbdddb27.webp",
   "title": "Game Theory II: Advanced Applications",
+  "tools": [],
   "verification_url": "https://coursera.org/verify/QLMMG1J02ZUA"
 }

@@ -20,9 +20,24 @@
   "original": "originals/6d0049aefd09.pdf",
   "parents": [],
   "skills": [
+    "Banking",
+    "Innovation",
+    "Financial Data",
+    "Finance",
+    "Payment Systems",
+    "Consumer Lending",
+    "Financial Services",
+    "FinTech",
+    "Risk Management",
+    "Digital Assets",
+    "Capital Markets",
+    "Financial Regulations"
+  ],
+  "skills_image": [
     "Software",
     "Finance"
   ],
+  "skills_source": "web",
   "source": {
     "name": null,
     "sha256": "6d0049aefd09b689b1344b2453ea0e582821f15f292ed37c2b59b795e4204dea",
@@ -33,5 +48,6 @@
   "summary": "Certificado del curso en línea 'How Software Ate Finance', autorizado por Stanford Online y ofrecido a través de Coursera.",
   "thumbnail": "thumbs/6d0049aefd09.webp",
   "title": "How Software Ate Finance",
+  "tools": [],
   "verification_url": "https://coursera.org/verify/28OH8IGUF26J"
 }

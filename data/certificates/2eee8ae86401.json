@@ -20,9 +20,18 @@
   "original": "originals/2eee8ae86401.pdf",
   "parents": [],
   "skills": [
+    "Data Science",
+    "Linear Algebra",
+    "Machine Learning",
+    "Data Transformation",
+    "Data Manipulation",
+    "Applied Mathematics"
+  ],
+  "skills_image": [
     "Mathematics for Machine Learning",
     "Linear Algebra"
   ],
+  "skills_source": "web",
   "source": {
     "name": null,
     "sha256": "2eee8ae86401a291cecbe57605c57d77303271a450838fe70a2b41bb996b4344",
@@ -33,5 +42,6 @@
   "summary": "Certificado del curso en línea \"Mathematics for Machine Learning: Linear Algebra\" emitido por Imperial College London a través de Coursera.",
   "thumbnail": "thumbs/2eee8ae86401.webp",
   "title": "Mathematics for Machine Learning: Linear Algebra",
+  "tools": [],
   "verification_url": "https://coursera.org/verify/E0K0WL5D7Y9H"
 }

@@ -22,10 +22,19 @@
     "b324bc1cf5a0"
   ],
   "skills": [
+    "Applied Mathematics",
+    "Geometry",
+    "Mathematical Modeling",
+    "Analytical Skills",
+    "Algebra",
+    "Deductive Reasoning"
+  ],
+  "skills_image": [
     "Algebra",
     "Polynomials",
     "Roots"
   ],
+  "skills_source": "web",
   "source": {
     "name": null,
     "sha256": "730da9a335e773b016a74e710d1b51798ef6a02eca37d4cb5363e2781cc760ca",
@@ -36,5 +45,6 @@
   "summary": "Certificado de finalización del curso en línea \"Algebra: Elementary to Advanced - Polynomials and Roots\", ofrecido por Johns Hopkins University a través de Coursera.",
   "thumbnail": "thumbs/730da9a335e7.webp",
   "title": "Algebra: Elementary to Advanced - Polynomials and Roots",
+  "tools": [],
   "verification_url": "https://coursera.org/verify/N9GSNDMHYYE0"
 }

@@ -20,8 +20,16 @@
   "original": "originals/197a16742cab.pdf",
   "parents": [],
   "skills": [
+    "Critical Thinking",
+    "Deductive Reasoning",
+    "Calculus",
+    "Mathematical Theory & Analysis",
+    "Logical Reasoning"
+  ],
+  "skills_image": [
     "Mathematical Thinking"
   ],
+  "skills_source": "web",
   "source": {
     "name": null,
     "sha256": "197a16742cabd5cf9107376e1d1fca234f5266ef1290d352c16ccb61e870e225",
@@ -32,5 +40,6 @@
   "summary": "Certificado del curso en línea \"Introduction to Mathematical Thinking\", ofrecido por Stanford University a través de Coursera.",
   "thumbnail": "thumbs/197a16742cab.webp",
   "title": "Introduction to Mathematical Thinking",
+  "tools": [],
   "verification_url": "https://coursera.org/verify/BKLPSI13YOHM"
 }

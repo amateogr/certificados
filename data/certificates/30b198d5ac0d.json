@@ -20,11 +20,26 @@
   "original": "originals/30b198d5ac0d.pdf",
   "parents": [],
   "skills": [
+    "Mediation",
+    "Court Systems",
+    "Risk Management",
+    "Public Policies",
+    "Commercial Laws",
+    "Business Ethics",
+    "Law, Regulation, and Compliance",
+    "Legal Risk",
+    "Litigation and Civil Justice",
+    "Arbitration",
+    "Regulation and Legal Compliance",
+    "Regulatory Compliance"
+  ],
+  "skills_image": [
     "Business Law",
     "Contracts",
     "Liability",
     "Regulation"
   ],
+  "skills_source": "web",
   "source": {
     "name": null,
     "sha256": "30b198d5ac0d1a472577cc19d01a4e6f6ce6d4f16826c7553cdf85589be8fe2b",
@@ -35,5 +50,6 @@
   "summary": "Certificado de finalización del curso en línea \"Business Law: Contracts, Liability, and Regulation\" emitido por Coursera y la University of California, Santa Barbara a nombre de Ángel Mateo G. R.",
   "thumbnail": "thumbs/30b198d5ac0d.webp",
   "title": "Business Law: Contracts, Liability, and Regulation",
+  "tools": [],
   "verification_url": "https://coursera.org/verify/620XCYICYV6C"
 }

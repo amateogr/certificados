@@ -22,8 +22,19 @@
     "bc95d63ca270"
   ],
   "skills": [
+    "Curiosity",
+    "Diversity Awareness",
+    "Team Leadership",
+    "Decision Making",
+    "Drive Engagement",
+    "Organizational Leadership",
+    "Workplace inclusivity",
+    "Diversity and Inclusion"
+  ],
+  "skills_image": [
     "Inclusive Leadership"
   ],
+  "skills_source": "web",
   "source": {
     "name": null,
     "sha256": "0ee33089e3f1ced5b909d03d21d7d47ac3485ded9b008259afc3b6b0173060b1",
@@ -34,5 +45,6 @@
   "summary": "Certificado del curso en línea \"Developing Inclusive Leadership Practices\" emitido por Harvard Business School Online a través de Coursera.",
   "thumbnail": "thumbs/0ee33089e3f1.webp",
   "title": "Developing Inclusive Leadership Practices",
+  "tools": [],
   "verification_url": "https://coursera.org/verify/S5H82KAIO2SM"
 }

@@ -20,9 +20,20 @@
   "original": "originals/0c8db9f46abd.pdf",
   "parents": [],
   "skills": [
+    "Machine Learning",
+    "Human Resources",
+    "Employee Engagement",
+    "Data-Driven Decision-Making",
+    "Blockchain",
+    "Artificial Intelligence",
+    "Applied Machine Learning",
+    "HR Tech"
+  ],
+  "skills_image": [
     "AI Applications",
     "People Management"
   ],
+  "skills_source": "web",
   "source": {
     "name": "Coursera 8W9QNSCGCLGE.pdf",
     "sha256": "0c8db9f46abd24882ff778c238f0066905b4df360215b694fe0f388213bd9c4a",
@@ -33,5 +44,6 @@
   "summary": "Certificado del curso en línea 'AI Applications in People Management' ofrecido por la University of Pennsylvania a través de Coursera y completado por Ángel Mateo G. R.",
   "thumbnail": "thumbs/0c8db9f46abd.webp",
   "title": "AI Applications in People Management",
+  "tools": [],
   "verification_url": "https://coursera.org/verify/8W9QNSCGCLGE"
 }

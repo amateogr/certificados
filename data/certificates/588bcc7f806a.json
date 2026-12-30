@@ -22,9 +22,24 @@
     "3f3bd445bd39"
   ],
   "skills": [
+    "Authorization (Computing)",
+    "Relational Databases",
+    "File Management",
+    "Linux Commands",
+    "Linux",
+    "Databases",
+    "Authentications",
+    "Operating Systems",
+    "Command-Line Interface",
+    "User Interface (UI)",
+    "File Systems",
+    "SQL"
+  ],
+  "skills_image": [
     "Linux",
     "SQL"
   ],
+  "skills_source": "web",
   "source": {
     "name": null,
     "sha256": "588bcc7f806ae5b545219ce9f24077d491209f339dca69dfac7b3de4a0ea4054",
@@ -35,5 +50,6 @@
   "summary": "Certificado del curso en línea 'Tools of the Trade: Linux and SQL' autorizado por Google y ofrecido a través de Coursera a Ángel Mateo G. R.",
   "thumbnail": "thumbs/588bcc7f806a.webp",
   "title": "Tools of the Trade: Linux and SQL",
+  "tools": [],
   "verification_url": "https://coursera.org/verify/29D04OLJUEJ4"
 }

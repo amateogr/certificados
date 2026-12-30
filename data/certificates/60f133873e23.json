@@ -20,8 +20,23 @@
   "original": "originals/60f133873e23.pdf",
   "parents": [],
   "skills": [
+    "Data Management",
+    "Generative AI",
+    "Machine Learning Algorithms",
+    "Model Optimization",
+    "Data Analysis",
+    "Algorithms",
+    "Big Data",
+    "Autoencoders",
+    "Artificial Intelligence and Machine Learning (AI/ML)",
+    "Model Evaluation",
+    "Artificial Neural Networks",
+    "Deep Learning"
+  ],
+  "skills_image": [
     "AI Fundamentals"
   ],
+  "skills_source": "web",
   "source": {
     "name": "Coursera YNG6ANM3KV1N.pdf",
     "sha256": "60f133873e2335b1fc976bb15ae323aed99fc424e76faa1b7efdd6f6d4d6497a",
@@ -32,5 +47,6 @@
   "summary": "Certificado del curso en línea \"AI Fundamentals for Non-Data Scientists\" emitido por la University of Pennsylvania a través de Coursera.",
   "thumbnail": "thumbs/60f133873e23.webp",
   "title": "AI Fundamentals for Non-Data Scientists",
+  "tools": [],
   "verification_url": "https://coursera.org/verify/YNG6ANM3KV1N"
 }

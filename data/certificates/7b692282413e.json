@@ -20,10 +20,25 @@
   "original": "originals/7b692282413e.pdf",
   "parents": [],
   "skills": [
+    "Governance Risk Management and Compliance",
+    "Responsible AI",
+    "Compliance Management",
+    "Artificial Intelligence and Machine Learning (AI/ML)",
+    "Auditing",
+    "Supplier Risk Management",
+    "Regulation and Legal Compliance",
+    "Legal Risk",
+    "Regulatory Requirements",
+    "Regulatory Compliance",
+    "Governance",
+    "Risk Management Framework"
+  ],
+  "skills_image": [
     "AI Legal Compliance",
     "Rules and Standards",
     "Third-Party Risk"
   ],
+  "skills_source": "web",
   "source": {
     "name": "Coursera AK1ZZEULUMFM.pdf",
     "sha256": "7b692282413ec1e2ae59058a390ce582d4597832cf2e92196ca56156ea10d56a",
@@ -34,5 +49,6 @@
   "summary": "Certificado del curso en línea 'AI Legal Compliance: Rules, Standards, and Third-Party Risk' emitido por la Universidad de Illinois Urbana-Champaign a través de Coursera.",
   "thumbnail": "thumbs/7b692282413e.webp",
   "title": "AI Legal Compliance: Rules, Standards, and Third-Party Risk",
+  "tools": [],
   "verification_url": "https://coursera.org/verify/AK1ZZEULUMFM"
 }

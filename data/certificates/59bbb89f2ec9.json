@@ -20,8 +20,15 @@
   "original": "originals/59bbb89f2ec9.pdf",
   "parents": [],
   "skills": [
+    "Economics",
+    "Analysis",
+    "Forecasting",
+    "Storytelling"
+  ],
+  "skills_image": [
     "Narrative Economics"
   ],
+  "skills_source": "web",
   "source": {
     "name": null,
     "sha256": "59bbb89f2ec9e7145d4d2d713e272c607ef009a8fe686eccfa0b0fcd76da73e8",
@@ -32,5 +39,6 @@
   "summary": "Certificado del curso en línea \"Narrative Economics\" impartido por la Universidad de Yale a través de Coursera y completado por Ángel Mateo G. R.",
   "thumbnail": "thumbs/59bbb89f2ec9.webp",
   "title": "Narrative Economics",
+  "tools": [],
   "verification_url": "https://coursera.org/verify/UN2ABW76SSJL"
 }

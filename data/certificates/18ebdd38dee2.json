@@ -22,10 +22,25 @@
     "4a38d7cbed20"
   ],
   "skills": [
+    "Workplace inclusivity",
+    "Safety Culture",
+    "Business Ethics",
+    "Diversity and Inclusion",
+    "Creativity",
+    "Team Motivation",
+    "Problem Solving",
+    "Leadership Development",
+    "Team Leadership",
+    "Culture",
+    "Teamwork",
+    "Motivational Skills"
+  ],
+  "skills_image": [
     "Leading Teams",
     "Team Cultures",
     "Business Administration"
   ],
+  "skills_source": "web",
   "source": {
     "name": null,
     "sha256": "18ebdd38dee22eecd8f48b67e5b1dea8d2c05af4af52a14231083829f6e51a26",
@@ -36,5 +51,6 @@
   "summary": "Certificado de finalización del curso en línea \"Leading Teams: Building Effective Team Cultures\", autorizado por la University of Illinois Urbana-Champaign a través de Coursera.",
   "thumbnail": "thumbs/18ebdd38dee2.webp",
   "title": "Leading Teams: Building Effective Team Cultures",
+  "tools": [],
   "verification_url": "https://coursera.org/verify/96KWS5SRI1C8"
 }

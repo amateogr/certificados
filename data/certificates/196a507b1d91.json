@@ -22,9 +22,24 @@
     "4a38d7cbed20"
   ],
   "skills": [
+    "Analysis",
+    "Strategic Thinking",
+    "Organizational Strategy",
+    "Organizational Structure",
+    "Team Building",
+    "Business Strategy",
+    "Business Leadership",
+    "Leadership Development",
+    "Growth Strategies",
+    "Business Planning",
+    "Team Management",
+    "Business Strategies"
+  ],
+  "skills_image": [
     "Strategic Leadership",
     "Management"
   ],
+  "skills_source": "web",
   "source": {
     "name": null,
     "sha256": "196a507b1d9128e6cb20e29696da1c86017fe9533a5f2faeef0275da49a8f895",
@@ -35,5 +50,6 @@
   "summary": "Certificado del curso en línea Strategic Leadership and Management Capstone emitido por University of Illinois Urbana-Champaign a través de Coursera.",
   "thumbnail": "thumbs/196a507b1d91.webp",
   "title": "Strategic Leadership and Management Capstone",
+  "tools": [],
   "verification_url": "https://coursera.org/verify/3K6N4A9AAR8W"
 }

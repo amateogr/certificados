@@ -22,10 +22,15 @@
     "623e1829848a"
   ],
   "skills": [
+    "Algorithms",
+    "Graph Theory"
+  ],
+  "skills_image": [
     "Graph Theory",
     "Mathematics",
     "Computer Science"
   ],
+  "skills_source": "web",
   "source": {
     "name": null,
     "sha256": "2ff656342badfb1f638a5b370e6ab546324bc87cafdfeef38250813f61422098",
@@ -36,5 +41,6 @@
   "summary": "Ángel Mateo G. R. completó el curso en línea 'Introduction to Graph Theory' autorizado por la Universidad de California en San Diego a través de Coursera.",
   "thumbnail": "thumbs/2ff656342bad.webp",
   "title": "Introduction to Graph Theory",
+  "tools": [],
   "verification_url": "https://coursera.org/verify/2MLWH4Z5NM2M"
 }

@@ -22,8 +22,15 @@
     "9cc83e635174"
   ],
   "skills": [
+    "Chemistry",
+    "Biology",
+    "General Science and Research",
+    "Scientific Methods"
+  ],
+  "skills_image": [
     "Biology"
   ],
+  "skills_source": "web",
   "source": {
     "name": null,
     "sha256": "12a0ddeedc7b550bd51d02ba13bdde59d2989f72640c3912646319ec4ad81025",
@@ -34,5 +41,6 @@
   "summary": "Ángel Mateo G. R. completó con éxito el curso en línea \"Biology Everywhere Foundations\", autorizado por la University of Colorado Boulder a través de Coursera.",
   "thumbnail": "thumbs/12a0ddeedc7b.webp",
   "title": "Biology Everywhere Foundations",
+  "tools": [],
   "verification_url": "https://coursera.org/verify/EMRWMSVJ9BXI"
 }

@@ -20,8 +20,21 @@
   "original": "originals/2cb4c195fa36.pdf",
   "parents": [],
   "skills": [
+    "Human Development",
+    "Critical Thinking",
+    "Problem Solving",
+    "Cognitive Behavioral Therapy",
+    "Learning Theory",
+    "Psychology",
+    "Child Development",
+    "Mental Health Diseases and Disorders",
+    "Psychotherapy",
+    "Human Learning"
+  ],
+  "skills_image": [
     "Psychology"
   ],
+  "skills_source": "web",
   "source": {
     "name": null,
     "sha256": "2cb4c195fa36bde5908430728979191d00c4fc0ad0ebc4a33bcd9cdc2aeb07ac",
@@ -32,5 +45,6 @@
   "summary": "Certificado de finalización del curso en línea \"Introduction to Psychology\", autorizado por Yale University y ofrecido a través de Coursera.",
   "thumbnail": "thumbs/2cb4c195fa36.webp",
   "title": "Introduction to Psychology",
+  "tools": [],
   "verification_url": "https://coursera.org/verify/8XQMSY8NQUHO"
 }

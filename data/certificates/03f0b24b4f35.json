@@ -20,10 +20,25 @@
   "original": "originals/03f0b24b4f35.pdf",
   "parents": [],
   "skills": [
+    "Marketing Analytics",
+    "Fraud detection",
+    "Risk Analysis",
+    "Driving engagement",
+    "Credit Risk",
+    "Customer Engagement",
+    "Applied Machine Learning",
+    "Consumer Behaviour",
+    "Risk Management",
+    "Artificial Intelligence and Machine Learning (AI/ML)",
+    "Data-Driven Decision-Making",
+    "Customer experience improvement"
+  ],
+  "skills_image": [
     "AI Applications",
     "Marketing",
     "Finance"
   ],
+  "skills_source": "web",
   "source": {
     "name": "Coursera SOIKLO6TXQ25.pdf",
     "sha256": "03f0b24b4f35a38fdd52fc613300bcf06c1bc6122110a78c79adb33cc5a8c1ac",
@@ -34,5 +49,6 @@
   "summary": "Certificado del curso en línea \"AI Applications in Marketing and Finance\", ofrecido por University of Pennsylvania a través de Coursera.",
   "thumbnail": "thumbs/03f0b24b4f35.webp",
   "title": "AI Applications in Marketing and Finance",
+  "tools": [],
   "verification_url": "https://coursera.org/verify/SOIKLO6TXQ25"
 }

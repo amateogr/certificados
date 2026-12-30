@@ -22,8 +22,19 @@
     "4a38d7cbed20"
   ],
   "skills": [
+    "Business Modeling",
+    "Strategic Thinking",
+    "Business Planning",
+    "Business Strategies",
+    "Strategic Decision-Making",
+    "Strategic Leadership",
+    "Competitive Analysis",
     "Business Strategy"
   ],
+  "skills_image": [
+    "Business Strategy"
+  ],
+  "skills_source": "web",
   "source": {
     "name": null,
     "sha256": "0060110e23d99b639c47058ce791329990f2ab4f6f9a156300c2f66b62f1f9f9",
@@ -34,5 +45,6 @@
   "summary": "Ángel Mateo G. R. completó el curso en línea \"Business Strategy\", autorizado por la University of Illinois Urbana-Champaign a través de Coursera.",
   "thumbnail": "thumbs/0060110e23d9.webp",
   "title": "Business Strategy",
+  "tools": [],
   "verification_url": "https://coursera.org/verify/Y8ISPDJTYNYZ"
 }

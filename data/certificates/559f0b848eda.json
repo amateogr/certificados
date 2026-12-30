@@ -22,8 +22,23 @@
     "4a38d7cbed20"
   ],
   "skills": [
+    "Organizational Development",
+    "Organizational Strategy",
+    "Strategic Thinking",
+    "Organizational Change",
+    "Organizational Structure",
+    "Growth Strategies",
+    "Innovation",
+    "Business Strategies",
+    "Business Management",
+    "Business",
+    "Governance",
+    "Organizational Effectiveness"
+  ],
+  "skills_image": [
     "Designing the Organization"
   ],
+  "skills_source": "web",
   "source": {
     "name": null,
     "sha256": "559f0b848eda6372437a6db280963f04d6ae1f50a88c69b6075b06648b829d8d",
@@ -34,5 +49,6 @@
   "summary": "Certificado del curso en línea \"Designing the Organization\" emitido por University of Illinois Urbana-Champaign a través de Coursera.",
   "thumbnail": "thumbs/559f0b848eda.webp",
   "title": "Designing the Organization",
+  "tools": [],
   "verification_url": "https://coursera.org/verify/OVOOSCZW8XX8"
 }

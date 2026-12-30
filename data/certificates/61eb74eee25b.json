@@ -22,10 +22,17 @@
     "89a866db65bd"
   ],
   "skills": [
+    "Data Structures",
+    "Algorithms",
+    "Graph Theory",
+    "Social Network Analysis"
+  ],
+  "skills_image": [
     "Graph Search",
     "Shortest Paths",
     "Data Structures"
   ],
+  "skills_source": "web",
   "source": {
     "name": null,
     "sha256": "61eb74eee25b1a159499e22105298f5a5d12008e34102702fd44ac46384e6b87",
@@ -36,5 +43,6 @@
   "summary": "Ángel Mateo G. R. completó el curso en línea \"Graph Search, Shortest Paths, and Data Structures\" autorizado por la Universidad de Stanford a través de Coursera.",
   "thumbnail": "thumbs/61eb74eee25b.webp",
   "title": "Graph Search, Shortest Paths, and Data Structures",
+  "tools": [],
   "verification_url": "https://coursera.org/verify/KVXO0OE5D249"
 }

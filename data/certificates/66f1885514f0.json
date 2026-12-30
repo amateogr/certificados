@@ -20,8 +20,17 @@
   "original": "originals/66f1885514f0.pdf",
   "parents": [],
   "skills": [
+    "File Systems",
+    "Data Science",
+    "Data Analysis",
+    "Big Data",
+    "Apache Hadoop",
+    "Scalability"
+  ],
+  "skills_image": [
     "Big Data"
   ],
+  "skills_source": "web",
   "source": {
     "name": null,
     "sha256": "66f1885514f08ac23f60650a9c78a139a773a316a9b325ab73ecfb72738cfcfe",
@@ -32,5 +41,6 @@
   "summary": "Certificado del curso en línea 'Introduction to Big Data' emitido por University of California San Diego a través de Coursera.",
   "thumbnail": "thumbs/66f1885514f0.webp",
   "title": "Introduction to Big Data",
+  "tools": [],
   "verification_url": "https://coursera.org/verify/J9MESKNB539R"
 }

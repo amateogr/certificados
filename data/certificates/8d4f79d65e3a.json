@@ -20,9 +20,13 @@
   "original": "originals/8d4f79d65e3a.pdf",
   "parents": [],
   "skills": [
+    "Language Learning"
+  ],
+  "skills_image": [
     "Français",
     "Français Élémentaire A2"
   ],
+  "skills_source": "web",
   "source": {
     "name": null,
     "sha256": "8d4f79d65e3acc9b3556d10fd4893ed67b65e813cfb23a70320a5682a24c1b56",
@@ -33,5 +37,6 @@
   "summary": "Certificado de superación del curso online de francés elemental A2, ofrecido por la Università di Napoli Federico II a través de Coursera.",
   "thumbnail": "thumbs/8d4f79d65e3a.webp",
   "title": "Français Élémentaire A2",
+  "tools": [],
   "verification_url": "https://coursera.org/verify/9PN32JJFPAFV"
 }

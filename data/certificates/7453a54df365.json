@@ -23,9 +23,18 @@
     "ff12df909d4b"
   ],
   "skills": [
+    "Google Gemini",
+    "Branding",
+    "Web Presence",
+    "Interviewing Skills",
+    "AI literacy",
+    "Generative AI"
+  ],
+  "skills_image": [
     "AI",
     "Job Search"
   ],
+  "skills_source": "web",
   "source": {
     "name": null,
     "sha256": "7453a54df365752857c52950c769d38e66261f3a8d9ae06bc309adc49db73565",
@@ -36,5 +45,6 @@
   "summary": "Certificado de finalización del curso en línea \"Accelerate Your Job Search with AI\", autorizado por Google y ofrecido a través de Coursera.",
   "thumbnail": "thumbs/7453a54df365.webp",
   "title": "Accelerate Your Job Search with AI",
+  "tools": [],
   "verification_url": "https://coursera.org/verify/2J7FJGB2ZT3P"
 }

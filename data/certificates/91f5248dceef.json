@@ -20,9 +20,17 @@
   "original": "originals/91f5248dceef.pdf",
   "parents": [],
   "skills": [
+    "Machine Learning",
+    "AI literacy",
+    "Generative AI",
+    "ChatGPT",
+    "Artificial Intelligence and Machine Learning (AI/ML)"
+  ],
+  "skills_image": [
     "Generative AI",
     "Artificial Intelligence"
   ],
+  "skills_source": "web",
   "source": {
     "name": null,
     "sha256": "91f5248dceef7d5114d5b7e5b3d9f9d0d5189dbc95ae733a52940b8e7986ee70",
@@ -33,5 +41,6 @@
   "summary": "Certificado del curso en línea 'Generative AI Essentials: From Fundamentals to Real-World Applications' ofrecido por IBM a través de Coursera.",
   "thumbnail": "thumbs/91f5248dceef.webp",
   "title": "Generative AI Essentials: From Fundamentals to Real-World Applications",
+  "tools": [],
   "verification_url": "https://coursera.org/verify/KDD3B0NR5895"
 }

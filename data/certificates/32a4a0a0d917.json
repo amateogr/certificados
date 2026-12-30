@@ -22,9 +22,18 @@
     "4f2cad54d747"
   ],
   "skills": [
+    "AI literacy",
+    "Generative AI",
+    "AI Integrations",
+    "Strategic Thinking",
+    "Lifelong Learning",
+    "Analysis"
+  ],
+  "skills_image": [
     "AI",
     "Artificial Intelligence"
   ],
+  "skills_source": "web",
   "source": {
     "name": null,
     "sha256": "32a4a0a0d9178f21e294aa3223c2de45e239385801da96b57aee55a48ecdb8b9",
@@ -35,5 +44,6 @@
   "summary": "Certificado de finalización del curso en línea 'Stay Ahead of the AI Curve' emitido por Google a través de Coursera y otorgado a Ángel Mateo G. R.",
   "thumbnail": "thumbs/32a4a0a0d917.webp",
   "title": "Stay Ahead of the AI Curve",
+  "tools": [],
   "verification_url": "https://coursera.org/verify/W2AHE37AZJN1"
 }

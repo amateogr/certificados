@@ -23,8 +23,15 @@
   ],
   "skills": [
     "Cybersecurity",
+    "Security Controls",
+    "Security Information and Event Management (SIEM)",
+    "Cyber Attacks"
+  ],
+  "skills_image": [
+    "Cybersecurity",
     "Foundations of Cybersecurity"
   ],
+  "skills_source": "web",
   "source": {
     "name": null,
     "sha256": "0b34666e9957569671a7a8e2437393633c34bf48ac32557af055964722d91fac",
@@ -35,5 +42,6 @@
   "summary": "Certificado del curso en línea \"Foundations of Cybersecurity\", autorizado por Google y ofrecido a través de Coursera a Ángel Mateo G. R.",
   "thumbnail": "thumbs/0b34666e9957.webp",
   "title": "Foundations of Cybersecurity",
+  "tools": [],
   "verification_url": "https://coursera.org/verify/HRK40BH8NA1P"
 }

@@ -20,8 +20,15 @@
   "original": "originals/1f48743ac440.pdf",
   "parents": [],
   "skills": [
+    "Biology",
+    "Political Sciences",
+    "Game Theory",
+    "Analysis"
+  ],
+  "skills_image": [
     "Game Theory"
   ],
+  "skills_source": "web",
   "source": {
     "name": null,
     "sha256": "1f48743ac4407011fd11f9d2bfcf922e1b061feb705b3b4a24440dc1e1481716",
@@ -32,5 +39,6 @@
   "summary": "Certificado de finalización del curso en línea 'Game Theory' emitido por The University of Tokyo a través de Coursera.",
   "thumbnail": "thumbs/1f48743ac440.webp",
   "title": "Game Theory",
+  "tools": [],
   "verification_url": "https://coursera.org/verify/W9567UX079YM"
 }

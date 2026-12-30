@@ -22,10 +22,17 @@
     "89a866db65bd"
   ],
   "skills": [
+    "Graph Theory",
+    "Algorithms",
+    "Probability",
+    "Analysis"
+  ],
+  "skills_image": [
     "Divide and Conquer",
     "Sorting and Searching",
     "Randomized Algorithms"
   ],
+  "skills_source": "web",
   "source": {
     "name": null,
     "sha256": "3028f20b2c07089dd5ed892d5568afaf565d0ad37024883a9251f2649ae2a0dd",
@@ -36,5 +43,6 @@
   "summary": "Certificado de finalización del curso en línea 'Divide and Conquer, Sorting and Searching, and Randomized Algorithms' impartido por Stanford University a través de Coursera.",
   "thumbnail": "thumbs/3028f20b2c07.webp",
   "title": "Divide and Conquer, Sorting and Searching, and Randomized Algorithms",
+  "tools": [],
   "verification_url": "https://coursera.org/verify/27WUCWEQSYXM"
 }

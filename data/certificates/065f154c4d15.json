@@ -23,8 +23,23 @@
   ],
   "skills": [
     "Java Programming",
+    "Algorithms",
+    "Data Manipulation",
+    "Program Development",
+    "Computer Programming",
+    "Software Testing",
+    "Data Analysis",
+    "File I/O",
+    "Problem Solving",
+    "Data Processing",
+    "Software Design",
+    "Java"
+  ],
+  "skills_image": [
+    "Java Programming",
     "Software"
   ],
+  "skills_source": "web",
   "source": {
     "name": null,
     "sha256": "065f154c4d15ac1563c345b14dbb9aab7f790cc870c6ababf6ec7e1a35da5922",
@@ -35,5 +50,6 @@
   "summary": "Certificado de la Universidad de Duke en Coursera que acredita que Ángel Mateo G. R. completó el curso de programación en Java.",
   "thumbnail": "thumbs/065f154c4d15.webp",
   "title": "Java Programming: Solving Problems with Software",
+  "tools": [],
   "verification_url": "https://coursera.org/verify/BNU5RP2W3WQE"
 }

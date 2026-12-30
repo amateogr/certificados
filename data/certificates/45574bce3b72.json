@@ -22,10 +22,17 @@
     "0f2c9a9be143"
   ],
   "skills": [
+    "Literacy",
+    "Oral Comprehension",
+    "English Language",
+    "Vocabulary"
+  ],
+  "skills_image": [
     "TOEFL",
     "Reading",
     "Listening"
   ],
+  "skills_source": "web",
   "source": {
     "name": null,
     "sha256": "45574bce3b722eae16dadfc24f64663bd7314a57ea196071c2c982cdb40ef81e",
@@ -36,5 +43,6 @@
   "summary": "Certificado del curso en línea TOEFL Reading and Listening Sections Skills Mastery autorizado por University of California, Irvine y ofrecido a través de Coursera.",
   "thumbnail": "thumbs/45574bce3b72.webp",
   "title": "TOEFL Reading and Listening Sections Skills Mastery",
+  "tools": [],
   "verification_url": "https://coursera.org/verify/3SXP9US168OL"
 }

@@ -22,9 +22,19 @@
     "88b627e6227b"
   ],
   "skills": [
+    "Digital Assets",
+    "Business Analysis",
+    "Payment Systems",
+    "Business Solutions",
+    "Algorithms",
+    "Blockchain",
+    "Market Dynamics"
+  ],
+  "skills_image": [
     "Blockchain",
     "Cryptocurrency"
   ],
+  "skills_source": "web",
   "source": {
     "name": null,
     "sha256": "7e752cbd11754f16f0d1179af87316f25dc9f38c384672d6fd1c880ffd9c9369",
@@ -35,5 +45,6 @@
   "summary": "Certificado del curso en línea \"Blockchain and Cryptocurrency Explained\" ofrecido por la University of Michigan a través de Coursera.",
   "thumbnail": "thumbs/7e752cbd1175.webp",
   "title": "Blockchain and Cryptocurrency Explained",
+  "tools": [],
   "verification_url": "https://coursera.org/verify/6RZJZL77Y15L"
 }

@@ -22,9 +22,22 @@
     "6fb2ed859024"
   ],
   "skills": [
+    "Language Learning",
+    "Vocabulary",
+    "Analytical Skills",
+    "Critical Thinking and Problem Solving",
+    "Verbal Communication Skills",
+    "Communication",
+    "Language Competency",
+    "English Language",
+    "Critical Thinking",
+    "Problem Solving"
+  ],
+  "skills_image": [
     "Problem-Solving",
     "Predictions"
   ],
+  "skills_source": "web",
   "source": {
     "name": null,
     "sha256": "6c89be6918ce169b856849ba782835c03b88262b92a3423347e7e39461136ba9",
@@ -35,5 +48,6 @@
   "summary": "Certificado de finalización del curso en línea \"Problem-Solving and Predictions\" ofrecido por Arizona State University a través de Coursera.",
   "thumbnail": "thumbs/6c89be6918ce.webp",
   "title": "Problem-Solving and Predictions",
+  "tools": [],
   "verification_url": "https://coursera.org/verify/RF7AFBSEADPU"
 }

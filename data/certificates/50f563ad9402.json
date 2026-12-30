@@ -20,8 +20,18 @@
   "original": "originals/50f563ad9402.pdf",
   "parents": [],
   "skills": [
+    "Finance",
+    "Financial Market",
+    "Economics",
+    "Decision Making",
+    "Consumer Behaviour",
+    "Behavioral Economics",
+    "Psychology"
+  ],
+  "skills_image": [
     "Behavioral Finance"
   ],
+  "skills_source": "web",
   "source": {
     "name": null,
     "sha256": "50f563ad9402fe26db619513d16facd367c23194926413ddf46560d866fdc84b",
@@ -32,5 +42,6 @@
   "summary": "Certificado del curso online en Behavioral Finance ofrecido por Duke University a través de Coursera y completado por Ángel Mateo G. R.",
   "thumbnail": "thumbs/50f563ad9402.webp",
   "title": "Behavioral Finance",
+  "tools": [],
   "verification_url": "https://coursera.org/verify/JP0Q3BUXX032"
 }

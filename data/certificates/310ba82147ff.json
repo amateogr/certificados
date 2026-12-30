@@ -22,9 +22,17 @@
     "623e1829848a"
   ],
   "skills": [
+    "Algorithms",
+    "Python Programming",
+    "Deductive Reasoning",
+    "Computer Programming",
+    "Logical Reasoning"
+  ],
+  "skills_image": [
     "Mathematical Thinking",
     "Computer Science"
   ],
+  "skills_source": "web",
   "source": {
     "name": null,
     "sha256": "310ba82147ff03539ec98217a625eb140ec90d1a574171f020e6606a0d3a3a23",
@@ -35,5 +43,6 @@
   "summary": "Certificado de la Universidad de California San Diego en Mathematical Thinking in Computer Science a través de Coursera para Ángel Mateo G. R.",
   "thumbnail": "thumbs/310ba82147ff.webp",
   "title": "Mathematical Thinking in Computer Science",
+  "tools": [],
   "verification_url": "https://coursera.org/verify/SXKBSPQQM0N8"
 }

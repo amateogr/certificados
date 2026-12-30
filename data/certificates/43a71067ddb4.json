@@ -22,9 +22,19 @@
     "623e1829848a"
   ],
   "skills": [
+    "Cryptography",
+    "Algorithms",
+    "Cryptographic Protocols",
+    "Key Management",
+    "Arithmetic",
+    "Encryption",
+    "Python Programming"
+  ],
+  "skills_image": [
     "Number Theory",
     "Cryptography"
   ],
+  "skills_source": "web",
   "source": {
     "name": null,
     "sha256": "43a71067ddb4bce9d8dfd6a8c7db7a1974936b316df34a8c0fb1636ed9493e79",
@@ -35,5 +45,6 @@
   "summary": "Certificado del curso en línea 'Number Theory and Cryptography' ofrecido por University of California San Diego a través de Coursera y completado por Ángel Mateo G. R.",
   "thumbnail": "thumbs/43a71067ddb4.webp",
   "title": "Number Theory and Cryptography",
+  "tools": [],
   "verification_url": "https://coursera.org/verify/KXA0DSIF8X0Y"
 }

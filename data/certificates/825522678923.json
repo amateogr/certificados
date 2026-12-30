@@ -22,11 +22,25 @@
     "3f3bd445bd39"
   ],
   "skills": [
+    "Vulnerability Assessments",
+    "Threat Modeling",
+    "Cybersecurity",
+    "Cryptography",
+    "Encryption",
+    "Data Security",
+    "Cyber Risk",
+    "Security Controls",
+    "Vulnerability Management",
+    "Authorization (Computing)",
+    "Authentications"
+  ],
+  "skills_image": [
     "Assets",
     "Threats",
     "Vulnerabilities",
     "Ciberseguridad"
   ],
+  "skills_source": "web",
   "source": {
     "name": null,
     "sha256": "825522678923c3d4ad180196c20e1d780667e0a777b3bcd46ec54599b57ffcfe",
@@ -37,5 +51,6 @@
   "summary": "Certificado de finalización del curso en línea 'Assets, Threats, and Vulnerabilities' autorizado por Google a través de Coursera.",
   "thumbnail": "thumbs/825522678923.webp",
   "title": "Assets, Threats, and Vulnerabilities",
+  "tools": [],
   "verification_url": "https://coursera.org/verify/HA285YHJBQ82"
 }

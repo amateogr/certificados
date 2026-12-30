@@ -22,8 +22,23 @@
     "ff12df909d4b"
   ],
   "skills": [
+    "Project Management",
+    "Stakeholder Management",
+    "Meeting Facilitation",
+    "Project Planning",
+    "Project Documentation",
+    "Project Estimation",
+    "Quality Assessment",
+    "Stakeholder Analysis",
+    "Milestones (Project Management)",
+    "Interviewing Skills",
+    "Problem Solving",
+    "Discussion Facilitation"
+  ],
+  "skills_image": [
     "Project Management"
   ],
+  "skills_source": "web",
   "source": {
     "name": null,
     "sha256": "3530e426fad8b4655835180b69cfe9f0a7f6d2cad2e380996bf8d8a7cb3995a1",
@@ -34,5 +49,6 @@
   "summary": "Certificado del curso en línea \"Capstone: Applying Project Management in the Real World\", ofrecido por Google a través de Coursera y completado por Ángel Mateo G. R.",
   "thumbnail": "thumbs/3530e426fad8.webp",
   "title": "Capstone: Applying Project Management in the Real World",
+  "tools": [],
   "verification_url": "https://coursera.org/verify/JT9W9BAWDYT3"
 }

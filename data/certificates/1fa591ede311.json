@@ -20,8 +20,18 @@
   "original": "originals/1fa591ede311.pdf",
   "parents": [],
   "skills": [
+    "Security Strategy",
+    "Security Management",
+    "Data Security",
+    "Artificial Intelligence",
+    "AI Security",
+    "Infrastructure Security",
+    "Information Systems Security"
+  ],
+  "skills_image": [
     "Seguridad de IA"
   ],
+  "skills_source": "web",
   "source": {
     "name": "Coursera_4OMGQIDRA4QG.pdf",
     "sha256": "1fa591ede3113623f1efc40e227d6c2b9b28e8d5a0b93addca97512853431681",
@@ -32,5 +42,6 @@
   "summary": "Curso en línea autorizado por Google Cloud e impartido a través de Coursera.",
   "thumbnail": "thumbs/1fa591ede311.webp",
   "title": "Introduction to Security in the World of AI",
+  "tools": [],
   "verification_url": "https://coursera.org/verify/4OMGQIDRA4QG"
 }

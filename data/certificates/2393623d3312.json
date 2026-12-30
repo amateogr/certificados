@@ -23,8 +23,23 @@
   ],
   "skills": [
     "Leadership",
+    "Team Leadership",
+    "Emotional Intelligence",
+    "Decision Making",
+    "People Development",
+    "Self-Awareness",
+    "Relationship Building",
+    "Ethical Standards And Conduct",
+    "Courage",
+    "Curiosity",
+    "Negotiation",
+    "Leadership Development"
+  ],
+  "skills_image": [
+    "Leadership",
     "Team Development"
   ],
+  "skills_source": "web",
   "source": {
     "name": null,
     "sha256": "2393623d331264f3c8822713fe0b19ec9ce24a0f246de630d90308b9343227ca",
@@ -35,5 +50,6 @@
   "summary": "Certificado del curso en línea 'Leading Teams: Developing as a Leader', autorizado por la University of Illinois Urbana-Champaign y ofrecido a través de Coursera.",
   "thumbnail": "thumbs/2393623d3312.webp",
   "title": "Leading Teams: Developing as a Leader",
+  "tools": [],
   "verification_url": "https://coursera.org/verify/U84EQBA8OJN0"
 }

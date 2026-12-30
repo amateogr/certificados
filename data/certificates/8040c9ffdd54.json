@@ -20,9 +20,14 @@
   "original": "originals/8040c9ffdd54.pdf",
   "parents": [],
   "skills": [
+    "Liberal Arts",
+    "Ancient History"
+  ],
+  "skills_image": [
     "The Talmud",
     "Religious Studies"
   ],
+  "skills_source": "web",
   "source": {
     "name": null,
     "sha256": "8040c9ffdd543e7c170f810297bea6f814ecad02fbf00c927ec72e111626a1cf",
@@ -33,5 +38,6 @@
   "summary": "Certificado de finalización del curso en línea 'The Talmud: A Methodological Introduction', ofrecido por Northwestern University a través de Coursera.",
   "thumbnail": "thumbs/8040c9ffdd54.webp",
   "title": "The Talmud: A Methodological Introduction",
+  "tools": [],
   "verification_url": "https://coursera.org/verify/LL7VYV7EZNEJ"
 }

@@ -22,9 +22,22 @@
     "0222979a1409"
   ],
   "skills": [
+    "Risk Mitigation",
+    "Target Market",
+    "Risk Management",
+    "Market Analysis",
+    "Business Risk Management",
+    "Decision Making",
+    "Business Strategies",
+    "Franchising",
+    "Mergers & Acquisitions",
+    "Business Strategy"
+  ],
+  "skills_image": [
     "International Business",
     "Business Entry Strategies"
   ],
+  "skills_source": "web",
   "source": {
     "name": null,
     "sha256": "57a993dce90a0662fe3fbaae2950141261c0a919fb583fea9bb4a06459182e52",
@@ -35,5 +48,6 @@
   "summary": "Certificado del curso en línea 'International Business Entry Strategies' autorizado por la University of Colorado Boulder y ofrecido a través de Coursera.",
   "thumbnail": "thumbs/57a993dce90a.webp",
   "title": "International Business Entry Strategies",
+  "tools": [],
   "verification_url": "https://coursera.org/verify/ATLDCMFHWO4R"
 }

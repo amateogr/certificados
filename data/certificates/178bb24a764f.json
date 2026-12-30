@@ -21,9 +21,21 @@
   "parents": [],
   "skills": [
     "Negotiation",
+    "Strategic Decision-Making",
+    "Game Theory",
+    "Collaboration",
+    "Relationship Building",
+    "Persuasive Communication",
+    "Influencing",
+    "Decision Making",
+    "Strategic Thinking"
+  ],
+  "skills_image": [
+    "Negotiation",
     "Strategic Playbook",
     "Persuasion"
   ],
+  "skills_source": "web",
   "source": {
     "name": null,
     "sha256": "178bb24a764fcf2622e8806d47a7d1eb7079ad15da77272ac06063f4ecd1494c",
@@ -34,5 +46,6 @@
   "summary": "Certificado de la Universidad de Yale a través de Coursera por completar el curso Introduction to Negotiation: A Strategic Playbook for Becoming a Principled and Persuasive Negotiator.",
   "thumbnail": "thumbs/178bb24a764f.webp",
   "title": "Introduction to Negotiation: A Strategic Playbook for Becoming a Principled and Persuasive Negotiator",
+  "tools": [],
   "verification_url": "https://coursera.org/verify/RYB7PYOC97FX"
 }

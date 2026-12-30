@@ -20,9 +20,18 @@
   "original": "originals/5241cdca00aa.pdf",
   "parents": [],
   "skills": [
+    "Responsible AI",
+    "Retrieval-Augmented Generation",
+    "AI literacy",
+    "Generative AI",
+    "Agentic systems",
+    "Natural Language Processing"
+  ],
+  "skills_image": [
     "AI Foundations",
     "Artificial Intelligence"
   ],
+  "skills_source": "web",
   "source": {
     "name": null,
     "sha256": "5241cdca00aa390b934d453fd1ae7b1f7664c464d903ef1af8b8c547b4f37ada",
@@ -33,5 +42,6 @@
   "summary": "Certificado de finalización del curso en línea 'AI Foundations: How Artificial Intelligence Works', autorizado por IBM y ofrecido a través de Coursera.",
   "thumbnail": "thumbs/5241cdca00aa.webp",
   "title": "AI Foundations: How Artificial Intelligence Works",
+  "tools": [],
   "verification_url": "https://coursera.org/verify/2A7IGH0QQ8HR"
 }

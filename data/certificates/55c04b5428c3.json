@@ -22,8 +22,17 @@
     "88b627e6227b"
   ],
   "skills": [
+    "Payment Systems",
+    "Payment Processing",
+    "FinTech",
+    "Emerging Technologies",
+    "Value Propositions",
+    "Financial Inclusion"
+  ],
+  "skills_image": [
     "Payment Technologies"
   ],
+  "skills_source": "web",
   "source": {
     "name": null,
     "sha256": "55c04b5428c38aeaa36621f70c8c90d4b9177838a269d94f5a6da39625ab5e2d",
@@ -34,5 +43,6 @@
   "summary": "Certificado de finalización del curso en línea \"The Future of Payment Technologies\", ofrecido por la University of Michigan a través de Coursera.",
   "thumbnail": "thumbs/55c04b5428c3.webp",
   "title": "The Future of Payment Technologies",
+  "tools": [],
   "verification_url": "https://coursera.org/verify/MG8OQ881O8X1"
 }

@@ -20,11 +20,24 @@
   "original": "originals/86cbcad34576.pdf",
   "parents": [],
   "skills": [
+    "AI Integrations",
+    "AI literacy",
+    "Threat Management",
+    "Law, Regulation, and Compliance",
+    "Business Ethics",
+    "Cybersecurity",
+    "Information Privacy",
+    "Responsible AI",
+    "Generative AI",
+    "AI Security"
+  ],
+  "skills_image": [
     "Generative AI",
     "Cybersecurity",
     "Privacy",
     "Leadership"
   ],
+  "skills_source": "web",
   "source": {
     "name": "Coursera D5JJ6EXUJN1R.pdf",
     "sha256": "86cbcad34576c33730cbb90e6736623ab5c62bfe201d07661d2e3dc88b099b5f",
@@ -35,5 +48,6 @@
   "summary": "Certificado del curso en línea 'Generative AI Cybersecurity & Privacy for Leaders: A Primer' emitido por Vanderbilt University a través de Coursera.",
   "thumbnail": "thumbs/86cbcad34576.webp",
   "title": "Generative AI Cybersecurity & Privacy for Leaders: A Primer",
+  "tools": [],
   "verification_url": "https://coursera.org/verify/D5JJ6EXUJN1R"
 }

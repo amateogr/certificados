@@ -22,10 +22,15 @@
     "89a866db65bd"
   ],
   "skills": [
+    "Bioinformatics",
+    "Algorithms"
+  ],
+  "skills_image": [
     "Greedy Algorithms",
     "Minimum Spanning Trees",
     "Dynamic Programming"
   ],
+  "skills_source": "web",
   "source": {
     "name": null,
     "sha256": "00451881344f06885ae1814ac2adba87498dc4bf56d175741591ef1caf1f8c1d",
@@ -36,5 +41,6 @@
   "summary": "Certificado del curso en línea Greedy Algorithms, Minimum Spanning Trees, and Dynamic Programming ofrecido por Stanford University a través de Coursera.",
   "thumbnail": "thumbs/00451881344f.webp",
   "title": "Greedy Algorithms, Minimum Spanning Trees, and Dynamic Programming",
+  "tools": [],
   "verification_url": "https://coursera.org/verify/T8E5D28ETDYE"
 }

@@ -20,6 +20,24 @@
   "original": "originals/3f3bd445bd39.pdf",
   "parents": [],
   "skills": [
+    "Threat Management",
+    "Cybersecurity",
+    "Threat Detection",
+    "Network Architecture",
+    "Web Presence",
+    "Hardening",
+    "Incident Response",
+    "Network Protocols",
+    "Computer Security Incident Management",
+    "Vulnerability Assessments",
+    "Network Security",
+    "Threat Modeling",
+    "Intrusion Detection and Prevention",
+    "Debugging",
+    "Vulnerability Management",
+    "Cloud Security"
+  ],
+  "skills_image": [
     "Python",
     "Linux",
     "SQL",
@@ -29,6 +47,7 @@
     "Network Security",
     "Risk Management"
   ],
+  "skills_source": "web",
   "source": {
     "name": null,
     "sha256": "3f3bd445bd3939755342122fd630567d0c893f6c7709b07e8bfc3c502874bf96",
@@ -39,5 +58,11 @@
   "summary": "Certificado profesional de Google Cybersecurity completado en línea a través de Coursera por Ángel Mateo G. R.",
   "thumbnail": "thumbs/3f3bd445bd39.webp",
   "title": "Google Cybersecurity",
+  "tools": [
+    "Operating Systems",
+    "SQL",
+    "Python Programming",
+    "Linux"
+  ],
   "verification_url": "https://coursera.org/verify/professional-cert/228BKTRV045D"
 }

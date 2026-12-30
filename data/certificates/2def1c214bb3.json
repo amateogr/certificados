@@ -22,10 +22,18 @@
     "0222979a1409"
   ],
   "skills": [
+    "Logistics Management",
+    "Manufacturing Operations",
+    "Transportation, Supply Chain, and Logistics",
+    "Transportation Operations",
+    "Supply Chain Planning"
+  ],
+  "skills_image": [
     "Supply Chains",
     "Logistics",
     "International Supply Chains"
   ],
+  "skills_source": "web",
   "source": {
     "name": null,
     "sha256": "2def1c214bb380566aad2de40e16826214d0fcdf0840f2b49d5963235f71be76",
@@ -36,5 +44,6 @@
   "summary": "Certificado de la Universidad de Colorado Boulder a través de Coursera por completar el curso en línea International Supply Chains and Logistics.",
   "thumbnail": "thumbs/2def1c214bb3.webp",
   "title": "International Supply Chains and Logistics",
+  "tools": [],
   "verification_url": "https://coursera.org/verify/HCHMKMETOGNI"
 }

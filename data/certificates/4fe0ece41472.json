@@ -20,8 +20,21 @@
   "original": "originals/4fe0ece41472.pdf",
   "parents": [],
   "skills": [
+    "Computer Hardware",
+    "Enterprise Security",
+    "Mainframe Technologies",
+    "Mainframe Computing",
+    "Cryptography",
+    "Computer Architecture",
+    "Transaction Processing",
+    "Hardware Architecture",
+    "z/OS",
+    "Virtualization"
+  ],
+  "skills_image": [
     "Enterprise Computing"
   ],
+  "skills_source": "web",
   "source": {
     "name": "Coursera WCJ0GMM808SU.pdf",
     "sha256": "4fe0ece414727cffde4394b9e027a3bff8338e65f1a8a0c48bb99ae7b047f221",
@@ -32,5 +45,6 @@
   "summary": "Certificado del curso en línea \"Introduction to Enterprise Computing\" ofrecido por IBM a través de Coursera y completado por Ángel Mateo G. R.",
   "thumbnail": "thumbs/4fe0ece41472.webp",
   "title": "Introduction to Enterprise Computing",
+  "tools": [],
   "verification_url": "https://coursera.org/verify/WCJ0GMM808SU"
 }

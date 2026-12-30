@@ -20,8 +20,23 @@
   "original": "originals/7d86f1b12204.pdf",
   "parents": [],
   "skills": [
+    "Regression Analysis",
+    "Model Optimization",
+    "Risk Analysis",
+    "Vocabulary",
+    "Forecasting",
+    "Mathematical Modeling",
+    "Business Modeling",
+    "Business Mathematics",
+    "Predictive Analytics",
+    "Predictive Modeling",
+    "Logistic Regression",
+    "Probability"
+  ],
+  "skills_image": [
     "Quantitative Modeling"
   ],
+  "skills_source": "web",
   "source": {
     "name": null,
     "sha256": "7d86f1b12204e78f7d82ffa4acc9563e30ad4383da75b3bb481d23b95dbb51bb",
@@ -32,5 +47,6 @@
   "summary": "Certificado de finalización del curso en línea 'Fundamentals of Quantitative Modeling', ofrecido por University of Pennsylvania a través de Coursera.",
   "thumbnail": "thumbs/7d86f1b12204.webp",
   "title": "Fundamentals of Quantitative Modeling",
+  "tools": [],
   "verification_url": "https://coursera.org/verify/8QU4CBCGRG0C"
 }

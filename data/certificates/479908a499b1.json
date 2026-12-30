@@ -22,10 +22,25 @@
     "bc95d63ca270"
   ],
   "skills": [
+    "Team Collaboration",
+    "Adaptability",
+    "Culture Transformation",
+    "Team Building",
+    "Cross-Functional Team Leadership",
+    "Team Leadership",
+    "Teamwork",
+    "Coordinating",
+    "Discussion Facilitation",
+    "Organizational Leadership",
+    "Cross-Functional Collaboration",
+    "Organizational Change"
+  ],
+  "skills_image": [
     "Psychological Safety",
     "Team Management",
     "Leadership"
   ],
+  "skills_source": "web",
   "source": {
     "name": null,
     "sha256": "479908a499b122164f42cee3d162e977c69c33684445c9b8366b8038669ad518",
@@ -36,5 +51,6 @@
   "summary": "Certificado del curso en línea 'Building Psychological Safety in Teams', emitido por Harvard Business School Online a través de Coursera.",
   "thumbnail": "thumbs/479908a499b1.webp",
   "title": "Building Psychological Safety in Teams",
+  "tools": [],
   "verification_url": "https://coursera.org/verify/MZGQ2DZ1RBA5"
 }

@@ -22,9 +22,22 @@
     "4f2cad54d747"
   ],
   "skills": [
+    "Complex Problem Solving",
+    "AI Enablement",
+    "Gemini",
+    "Google Workspace",
+    "AI Integrations",
+    "Google Gemini",
+    "Generative AI",
+    "Google Sheets",
+    "AI literacy",
+    "Business Workflow Analysis"
+  ],
+  "skills_image": [
     "AI Tools",
     "Productivity"
   ],
+  "skills_source": "web",
   "source": {
     "name": null,
     "sha256": "1c67d859a5d7aae4e3fe459f2a41143d58275159ddb78b215c0c282e5125d7cb",
@@ -35,5 +48,6 @@
   "summary": "Certificado del curso en línea \"Maximize Productivity With AI Tools\" autorizado por Google y ofrecido a través de Coursera.",
   "thumbnail": "thumbs/1c67d859a5d7.webp",
   "title": "Maximize Productivity With AI Tools",
+  "tools": [],
   "verification_url": "https://coursera.org/verify/R87ZGU4UMVI0"
 }

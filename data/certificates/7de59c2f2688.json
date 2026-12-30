@@ -20,9 +20,23 @@
   "original": "originals/7de59c2f2688.pdf",
   "parents": [],
   "skills": [
+    "Threat Modeling",
+    "Incident Response",
+    "AI Security",
+    "AI Integrations",
+    "Security Information and Event Management (SIEM)",
+    "Cybersecurity",
+    "Threat Detection",
+    "Generative AI",
+    "Vulnerability Management",
+    "Malware Protection",
+    "Cyber Threat Intelligence"
+  ],
+  "skills_image": [
     "IA generativa",
     "Ciberseguridad"
   ],
+  "skills_source": "web",
   "source": {
     "name": "Coursera_VQJ3Y9ORQWYA.pdf",
     "sha256": "7de59c2f26888e25bf282d6ce1cce8f42e48b17172823da1852e357916407cc5",
@@ -33,5 +47,6 @@
   "summary": "Curso en línea autorizado por IBM e impartido a través de Coursera.",
   "thumbnail": "thumbs/7de59c2f2688.webp",
   "title": "Generative AI: Boost Your Cybersecurity Career",
+  "tools": [],
   "verification_url": "https://coursera.org/verify/VQJ3Y9ORQWYA"
 }

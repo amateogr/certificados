@@ -22,9 +22,23 @@
     "6a521a3b3153"
   ],
   "skills": [
+    "Business Analysis",
+    "Financial Analysis",
+    "Consumer Behaviour",
+    "Return On Investment",
+    "Branding",
+    "Customer Analysis",
+    "Business Strategy",
+    "Customer Insights",
+    "Financial Acumen",
+    "Strategic Thinking",
+    "Business Strategies"
+  ],
+  "skills_image": [
     "Customer Value",
     "Business"
   ],
+  "skills_source": "web",
   "source": {
     "name": null,
     "sha256": "6eb670b4581e6dd318695c364369f73208217d109eeb2954ab9ca46d670ed7ed",
@@ -35,5 +49,6 @@
   "summary": "Certificado del curso en línea \"Creating Customer Value\" ofrecido por Harvard Business School Online a través de Coursera y completado por Ángel Mateo G. R.",
   "thumbnail": "thumbs/6eb670b4581e.webp",
   "title": "Creating Customer Value",
+  "tools": [],
   "verification_url": "https://coursera.org/verify/634S582LA03P"
 }

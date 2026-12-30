@@ -22,9 +22,24 @@
     "f35c5c4b0940"
   ],
   "skills": [
+    "Java",
+    "Programming Principles",
+    "Computer Programming",
+    "Application Programming Interface (API)",
+    "Performance Testing",
+    "Software Engineering",
+    "Debugging",
+    "File I/O",
+    "Algorithms",
+    "Object Oriented Programming (OOP)",
+    "Software Design",
+    "Java Programming"
+  ],
+  "skills_image": [
     "Java Programming",
     "Software Design"
   ],
+  "skills_source": "web",
   "source": {
     "name": null,
     "sha256": "450cfcaf163f72c450818e68a427d359894e6d36a1f33c56d7f6f9763bf963c6",
@@ -35,5 +50,6 @@
   "summary": "Certificado de finalización del curso en línea \"Java Programming: Principles of Software Design\", autorizado por Duke University y ofrecido a través de Coursera.",
   "thumbnail": "thumbs/450cfcaf163f.webp",
   "title": "Java Programming: Principles of Software Design",
+  "tools": [],
   "verification_url": "https://coursera.org/verify/ARY49MIXUUV0"
 }
