@@ -1,0 +1,52 @@
+{
+  "added_at": "2026-12-30",
+  "category": "Ingeniería de software",
+  "confidence": {
+    "category": 0.9,
+    "expiry_date": 1.0,
+    "issue_date": 1.0,
+    "issuer": 1.0,
+    "skills": 0.9,
+    "title": 1.0
+  },
+  "credential_id": "Y4B1KV4WXMXC",
+  "expiry_date": null,
+  "id": "779b7a899480",
+  "issue_date": "2026-12-30",
+  "issuer": "IBM",
+  "issues": [],
+  "kind": "certificate",
+  "language": "en",
+  "original": "originals/779b7a899480.pdf",
+  "parents": [],
+  "skills": [
+    "Infrastructure As A Service (IaaS)",
+    "Cloud Deployment",
+    "DevOps",
+    "Cloud Computing Architecture",
+    "Public Cloud",
+    "Cloud-Native Computing",
+    "Cloud Development",
+    "Cloud Storage",
+    "Cloud Engineering",
+    "Application Deployment",
+    "Docker (Software)",
+    "Cloud Security"
+  ],
+  "skills_image": [
+    "Cloud Computing"
+  ],
+  "skills_source": "web",
+  "source": {
+    "name": "Coursera Y4B1KV4WXMXC.pdf",
+    "sha256": "779b7a8994801485b9418c5baa3d5633282cc5db485483a31c7b3c49e5d535cd",
+    "type": "file",
+    "url": null
+  },
+  "status": "ok",
+  "summary": "Certificado de la finalización del curso en línea \"Introduction to Cloud Computing\", autorizado por IBM y ofrecido a través de Coursera.",
+  "thumbnail": "thumbs/779b7a899480.webp",
+  "title": "Introduction to Cloud Computing",
+  "tools": [],
+  "verification_url": "https://coursera.org/verify/Y4B1KV4WXMXC"
+}
