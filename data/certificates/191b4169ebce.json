@@ -22,6 +22,33 @@
   "original": "originals/191b4169ebce.pdf",
   "parents": [],
   "skills": [
+    "Responsible AI",
+    "Application Development",
+    "Artificial Intelligence",
+    "Debugging",
+    "Presentations",
+    "Vibe coding",
+    "Machine Learning",
+    "Data Visualization",
+    "Brainstorming",
+    "Report Writing",
+    "Application Design",
+    "Content Creation",
+    "Data Analysis",
+    "Planning",
+    "AI powered creativity",
+    "Business Communication",
+    "Project Management",
+    "Data Wrangling",
+    "Research",
+    "Generative AI",
+    "Category: Generative AI",
+    "Category: AI literacy",
+    "AI literacy",
+    "Category: Google Workspace",
+    "Google Workspace"
+  ],
+  "skills_image": [
     "AI Fundamentals for Non-Data Scientists",
     "AI Applications in Marketing and Finance",
     "AI Applications in People Management",
@@ -35,6 +62,7 @@
     "Natural language processing",
     "Data management tools"
   ],
+  "skills_source": "web",
   "source": {
     "name": "Coursera FJXUNADCA0O9.pdf",
     "sha256": "191b4169ebcecb5aff1db87fd68a3b698db1c0aa3617f8657f49eb31ec6cb2f3",
@@ -45,5 +73,6 @@
   "summary": "Ángel Mateo G. R. completó la especialización en línea 'AI For Business', aprendiendo sobre IA, aprendizaje automático, Big Data y transformación digital.",
   "thumbnail": "thumbs/191b4169ebce.webp",
   "title": "AI For Business",
+  "tools": [],
   "verification_url": "https://coursera.org/verify/specialization/FJXUNADCA0O9"
 }
