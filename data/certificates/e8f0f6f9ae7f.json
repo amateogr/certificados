@@ -1,0 +1,38 @@
+{
+  "added_at": "2026-12-30",
+  "category": "Negocios",
+  "confidence": {
+    "category": 0.8,
+    "expiry_date": 1.0,
+    "issue_date": 1.0,
+    "issuer": 0.4,
+    "skills": 0.9,
+    "title": 1.0
+  },
+  "credential_id": "bc415f21-f737-406e-b9ea-5cf54c935802",
+  "expiry_date": null,
+  "id": "e8f0f6f9ae7f",
+  "issue_date": "2025-07-02",
+  "issuer": null,
+  "issues": [
+    "issuer: missing"
+  ],
+  "kind": "certificate",
+  "language": "es",
+  "original": "originals/e8f0f6f9ae7f.pdf",
+  "parents": [],
+  "skills": [
+    "Comunicación efectiva"
+  ],
+  "source": {
+    "name": "document(9).pdf",
+    "sha256": "e8f0f6f9ae7f1e1469ba2e93f0699beb4a6e5ea749ac05ad30291f0ee36a0915",
+    "type": "file",
+    "url": null
+  },
+  "status": "needs-review",
+  "summary": "Certificado de participación en el taller Comunicación efectiva: de la idea a la acción, con duración de 12 horas, emitido el 2 de julio de 2025.",
+  "thumbnail": "thumbs/e8f0f6f9ae7f.webp",
+  "title": "Comunicación efectiva: de la idea a la acción",
+  "verification_url": null
+}
