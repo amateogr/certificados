@@ -20,17 +20,44 @@ _COURSE_PATHS = ("/learn/", "/specializations/", "/professional-certificates/", 
 MAX_PAGE_BYTES = 2_000_000
 
 
-def find_course_link(html: str, base: str) -> str | None:
-    """Primer enlace https a una página de curso/especialización de Coursera o edX."""
+def _tokens(text) -> set[str]:
+    return set(fold(str(text or "").replace("-", " ")).split())
+
+
+def _jaccard(a: set, b: set) -> float:
+    return len(a & b) / len(a | b) if a | b else 0.0
+
+
+def find_course_link(html: str, base: str, title: str | None = None) -> str | None:
+    """Enlace https a la página de curso/especialización de Coursera o edX. Con `title`, solo se acepta
+    un enlace cuyo slug se parezca al título (nunca 'el primero que aparezca': suele ser un curso recomendado)."""
+    best, best_score = None, 0.0
     for m in _HREF.finditer(str(html or "")[:MAX_PAGE_BYTES]):
         try:
             url = urljoin(base, m.group(1))
             parts = urlsplit(url)
         except ValueError:
             continue
-        if provider_of(url) and parts.path.startswith(_COURSE_PATHS):
+        if not (provider_of(url) and parts.path.startswith(_COURSE_PATHS)):
+            continue
+        if title is None:
             return url
-    return None
+        slug = parts.path.rstrip("/").rsplit("/", 1)[-1]
+        score = _jaccard(_tokens(slug), _tokens(title))
+        if score > best_score:
+            best, best_score = url, score
+    return best if best_score >= 0.6 else None
+
+
+_TITLE = re.compile(r"<title[^>]*>(.*?)</title>", re.I | re.S)
+
+
+def _page_title(html: str) -> str | None:
+    m = _TITLE.search(html[:200_000])
+    if not m:
+        return None
+    t = re.sub(r"\s*[|\-–]\s*(coursera|edx).*$", "", re.sub(r"<[^>]+>", "", m.group(1)), flags=re.I).strip()
+    return t or None
 
 
 def make_fetch(allowlist, *, max_bytes: int = MAX_PAGE_BYTES, fetch=safe_fetch):
@@ -59,12 +86,15 @@ def _web(rec: dict, fetch, debug_dir) -> dict:
         (Path(debug_dir) / f"{rec['id']}.html").write_text(html, "utf-8")
     got = parse_html(html)
     if not got["skills"] and not got["tools"]:
-        link = find_course_link(html, url)
+        link = find_course_link(html, url, rec.get("title"))
         if link and link != url:
             html2 = fetch(link)
             if debug_dir:
                 (Path(debug_dir) / f"{rec['id']}.course.html").write_text(html2, "utf-8")
-            got = parse_html(html2)
+            page_title = _page_title(html2)
+            # la página seguida debe ser la de ESTE curso; si declara otro título, se descarta
+            if page_title is None or _jaccard(_tokens(page_title), _tokens(rec.get("title"))) >= 0.5:
+                got = parse_html(html2)
     return got
 
 
@@ -97,7 +127,14 @@ def run_enrich(store: Store, fetch, pasted: dict, *, apply: bool, only: str | No
                 out.update(status="error", message=str(exc)[:200])
                 continue
         if not official["skills"] and not official["tools"]:
-            out.update(status="no-official", message="la página no trae 'Skills you will gain' ni 'Tools you'll learn'")
+            out.update(status="no-official", message="la página no trae 'Skills you will gain' ni 'Tools you'll learn' de este curso")
+            if source == "web" and rec.get("skills_source") == "web" and rec.get("skills_image") is not None:
+                # datos web de una versión anterior que ya no se pueden confirmar: mejor lo de la imagen que algo dudoso
+                out["status"] = "reverted"
+                if apply:
+                    back = {k: v for k, v in rec.items() if k != "skills_source"}
+                    back.update(skills=list(rec["skills_image"]), tools=[])
+                    store._write(back)
             continue
         new = dict(rec)
         if official["skills"]:

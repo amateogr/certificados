@@ -124,3 +124,40 @@ def test_debug_dir_saves_fetched_html(tmp_path):
     st = store(tmp_path, rec())
     run_enrich(st, fetcher({URL: PAGE}), {}, apply=False, debug_dir=tmp_path / "dbg")
     assert (tmp_path / "dbg" / "aaaaaaaaaaaa.html").read_text("utf-8") == PAGE
+
+
+def test_course_link_must_match_the_record_title_not_just_be_the_first_link():
+    html = ('<a href="/learn/google-ai-essentials">x</a><a href="/specializations/ai-for-business">y</a>')
+    base = "https://www.coursera.org/verify/A"
+    assert find_course_link(html, base, "AI For Business") == "https://www.coursera.org/specializations/ai-for-business"
+    assert find_course_link('<a href="/learn/google-ai-essentials">x</a>', base, "AI For Business") is None
+
+
+def test_followed_page_about_another_course_is_rejected(tmp_path):
+    course = "https://www.coursera.org/specializations/ai-for-business"
+    other = "<title>Google AI Essentials | Coursera</title>" + PAGE
+    st = store(tmp_path, rec())
+    res = run_enrich(st, fetcher({URL: f'<a href="{course}">AI For Business</a>', course: other}), {}, apply=True)
+    assert res[0]["status"] == "no-official" and st.load("aaaaaaaaaaaa")["skills"] == ["Rule-based systems", "AI"]
+
+
+def test_followed_page_with_matching_title_is_accepted(tmp_path):
+    course = "https://www.coursera.org/specializations/ai-for-business"
+    good = "<title>AI For Business | Coursera</title>" + PAGE
+    st = store(tmp_path, rec())
+    run_enrich(st, fetcher({URL: f'<a href="{course}">x</a>', course: good}), {}, apply=True)
+    assert st.load("aaaaaaaaaaaa")["skills"] == ["Generative AI", "Data Ethics"]
+
+
+def test_bad_web_data_from_a_previous_run_reverts_to_image_skills(tmp_path):
+    st = store(tmp_path, rec(skills=["Basura", "Vibe coding"], tools=["X"], skills_source="web", skills_image=["Rule-based systems", "AI"]))
+    res = run_enrich(st, fetcher({URL: "<div id='root'></div>"}), {}, apply=True)
+    r = st.load("aaaaaaaaaaaa")
+    assert res[0]["status"] == "reverted"
+    assert r["skills"] == ["Rule-based systems", "AI"] and r["tools"] == [] and "skills_source" not in r
+
+
+def test_network_error_does_not_revert_previous_web_data(tmp_path):
+    st = store(tmp_path, rec(skills=["Generative AI"], skills_source="web", skills_image=["x"]))
+    res = run_enrich(st, fetcher({URL: FetchError("HTTP 429")}), {}, apply=True)
+    assert res[0]["status"] == "error" and st.load("aaaaaaaaaaaa")["skills"] == ["Generative AI"]

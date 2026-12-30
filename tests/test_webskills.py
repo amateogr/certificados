@@ -59,3 +59,46 @@ def test_parse_pasted_blocks_by_reference():
     got = parse_pasted(text)
     assert got["AI For Business"] == {"skills": ["Generative AI"], "tools": ["Blockchain"]}
     assert got["FJXUNADCA0O9"]["skills"] == ["SQL"]
+
+
+RECOMMENDED = """AI For Business
+Skills you'll gain
+Category: Generative AI
+Generative AI
+Category: AI literacy
+AI literacy
+Machine Learning
+Tools you'll learn
+Blockchain
+Syllabus
+Module 1
+Skills you'll gain
+Vibe coding
+Google Workspace
+Recommended for you
+Google AI Essentials
+Skills you'll gain
+Presentations
+"""
+
+
+def test_only_first_section_of_each_kind_is_used_recommended_courses_are_ignored():
+    got = parse_text(RECOMMENDED)
+    assert got["skills"] == ["Generative AI", "AI literacy", "Machine Learning"]
+    assert got["tools"] == ["Blockchain"]
+
+
+def test_category_prefix_is_stripped_and_duplicates_collapse():
+    got = parse_text("Skills you'll gain\nCategory: Generative AI\nGenerative AI\nCategory: AI literacy\nai literacy\n")
+    assert got["skills"] == ["Generative AI", "AI literacy"]
+
+
+def test_a_sentence_ends_the_section():
+    got = parse_text("Skills you will gain\nSQL\nLearn how to build dashboards and share insights with your whole team today.\nPython\n")
+    assert got["skills"] == ["SQL"]
+
+
+def test_category_label_in_its_own_html_node_is_not_a_skill():
+    html = ("<h2>Skills you'll gain</h2><ul><li><span class='sr'>Category:</span> <span>AI literacy</span></li>"
+            "<li><span>Category: </span><span>Google Workspace</span></li></ul><h2>Recommended</h2>")
+    assert parse_html(html)["skills"] == ["AI literacy", "Google Workspace"]

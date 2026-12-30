@@ -21,6 +21,8 @@ _STOP = re.compile(
     r"see\s+all.*|view\s+all.*|verify\s+this\s+certificate.*)$", re.I)
 _HOSTS = {"coursera.org": "coursera", "edx.org": "edx"}
 _BLOCKED_TAGS = {"script", "style", "noscript", "template"}
+_HEADINGS = {"h1", "h2", "h3", "h4", "h5", "h6"}
+_HMARK = "\x00H\x00"  # marca de encabezado HTML: cualquier otro encabezado cierra la sección en curso
 
 
 def provider_of(url) -> str | None:
@@ -38,10 +40,14 @@ def provider_of(url) -> str | None:
     return None
 
 
+_PREFIX = re.compile(r"^(?:category|categoría|skill|tool)\s*:\s*", re.I)
+
+
 def _items(lines: list[str]) -> list[str]:
     out, seen = [], set()
     for raw in lines:
         s = clean_text(raw.strip().lstrip("•·-–*▪ ").strip(), 400)
+        s = clean_text(_PREFIX.sub("", s), 400) if s else None
         if not s or len(s) > MAX_ITEM_LEN:
             continue
         key = s.casefold()
@@ -54,16 +60,26 @@ def _items(lines: list[str]) -> list[str]:
     return out
 
 
+def _is_sentence(s: str) -> bool:
+    words = s.split()
+    return len(words) >= 8 or (len(words) >= 4 and s.endswith((".", "!", "?")))
+
+
 def parse_text(text: str) -> dict:
+    """Solo la PRIMERA sección de cada tipo: la página trae después cursos recomendados y módulos con sus propias listas."""
     sections: dict[str, list[str]] = {"skills": [], "tools": []}
+    seen_kinds: set[str] = set()
     current = None
     for line in str(text or "").splitlines():
         s = line.strip()
-        if _SKILLS_H.match(s):
-            current = "skills"
-        elif _TOOLS_H.match(s):
-            current = "tools"
-        elif current and s and _STOP.match(s):
+        heading = s.startswith(_HMARK)
+        if heading:
+            s = s[len(_HMARK):].strip()
+        kind = "skills" if _SKILLS_H.match(s) else "tools" if _TOOLS_H.match(s) else None
+        if kind:
+            current = kind if kind not in seen_kinds else None
+            seen_kinds.add(kind)
+        elif current and s and (heading or _STOP.match(s) or _is_sentence(s)):
             current = None
         elif current and s:
             sections[current].append(s)
@@ -79,7 +95,7 @@ class _TextExtractor(HTMLParser):
     def handle_starttag(self, tag, attrs):
         if tag in _BLOCKED_TAGS:
             self._skip += 1
-        self.lines.append("\n")
+        self.lines.append("\n" + (_HMARK if tag in _HEADINGS else ""))
 
     def handle_endtag(self, tag):
         if tag in _BLOCKED_TAGS and self._skip:
