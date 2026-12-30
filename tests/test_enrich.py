@@ -161,3 +161,12 @@ def test_network_error_does_not_revert_previous_web_data(tmp_path):
     st = store(tmp_path, rec(skills=["Generative AI"], skills_source="web", skills_image=["x"]))
     res = run_enrich(st, fetcher({URL: FetchError("HTTP 429")}), {}, apply=True)
     assert res[0]["status"] == "error" and st.load("aaaaaaaaaaaa")["skills"] == ["Generative AI"]
+
+
+def test_pending_only_skips_records_that_already_have_official_skills(tmp_path):
+    u2 = "https://coursera.org/verify/OK123456"
+    st = store(tmp_path, rec(skills=["Generative AI"], skills_source="web", skills_image=["x"]),
+               rec("bbbbbbbbbbbb", credential_id="OK123456", verification_url=u2, title="Dos"))
+    f = fetcher({URL: PAGE, u2: PAGE})
+    res = run_enrich(st, f, {}, apply=True, pending=True)
+    assert [r["id"] for r in res] == ["bbbbbbbbbbbb"] and f.calls == [u2]

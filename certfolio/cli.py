@@ -227,7 +227,7 @@ def cmd_build(p: Pipeline, args) -> int:
 
 def cmd_enrich_skills(p: Pipeline, args) -> int:
     results = run_enrich(p.store, p.web_fetch(), p.pasted(), apply=args.apply, only=args.only,
-                         pause=float(p.cfg.get("enrich_pause_seconds", 0)), debug_dir=args.debug_dir)
+                         pause=float(p.cfg.get("enrich_pause_seconds", 0)), debug_dir=args.debug_dir, pending=args.pending)
     for r in results:
         extra = f" ({r['before']} -> {r['after']})" if r["after"] is not None else ""
         note = f"  {r['message']}" if r["message"] else ""
@@ -294,6 +294,7 @@ def build_parser() -> argparse.ArgumentParser:
     sp.add_argument("--apply", action="store_true")
     sp.add_argument("--only")
     sp.add_argument("--debug-dir")
+    sp.add_argument("--pending", action="store_true")
     sp.add_argument("--report")
     sp = sub.add_parser("approve")
     sp.add_argument("id")

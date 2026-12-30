@@ -99,11 +99,13 @@ def _web(rec: dict, fetch, debug_dir) -> dict:
 
 
 def run_enrich(store: Store, fetch, pasted: dict, *, apply: bool, only: str | None = None,
-               pause: float = 0.0, debug_dir=None) -> list[dict]:
+               pause: float = 0.0, debug_dir=None, pending: bool = False) -> list[dict]:
     results = []
     first_fetch = True
     for rec in sorted(store.load_all(), key=lambda r: r["id"]):
         if only and rec["id"] != only:
+            continue
+        if pending and rec.get("skills_source"):
             continue
         manual = _paste_match(rec, pasted)
         provider = provider_of(rec.get("verification_url"))
