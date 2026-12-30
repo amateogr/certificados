@@ -20,9 +20,24 @@
   "original": "originals/be5f70fb4d7c.pdf",
   "parents": [],
   "skills": [
+    "Programming Principles",
+    "Version Control",
+    "Code Reusability",
+    "GitHub",
+    "Python Programming",
+    "Jupyter",
+    "Algorithms",
+    "Git (Version Control System)",
+    "Scripting",
+    "Computational Logic",
+    "Unit Testing",
+    "Maintainability"
+  ],
+  "skills_image": [
     "Python Programming",
     "Programming Fundamentals"
   ],
+  "skills_source": "web",
   "source": {
     "name": null,
     "sha256": "be5f70fb4d7c2307bf40d5996615349a926f43e083082b1f0c8bda40cfc3bcd8",
@@ -33,5 +48,6 @@
   "summary": "Ángel Mateo G. R. completó exitosamente el curso en línea \"Python Programming Fundamentals\", autorizado por Microsoft y ofrecido a través de Coursera.",
   "thumbnail": "thumbs/be5f70fb4d7c.webp",
   "title": "Python Programming Fundamentals",
+  "tools": [],
   "verification_url": "https://coursera.org/verify/8TIORLC2OU3D"
 }

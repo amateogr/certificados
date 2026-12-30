@@ -6,6 +6,7 @@ from __future__ import annotations
 
 import re
 import time
+from collections import Counter
 from pathlib import Path
 from urllib.parse import urljoin, urlsplit
 
@@ -18,6 +19,9 @@ from .webskills import parse_html, provider_of
 _HREF = re.compile(r"""href\s*=\s*["']([^"'<>\s]{1,500})["']""", re.I)
 _COURSE_PATHS = ("/learn/", "/specializations/", "/professional-certificates/", "/projects/", "/course/")
 MAX_PAGE_BYTES = 2_000_000
+PROGRAM_KINDS = ("specialization", "professional-certificate")
+OFFICIAL = ("web", "manual")
+MAX_DERIVED = 25
 
 
 def _tokens(text) -> set[str]:
@@ -78,30 +82,82 @@ def _paste_match(rec: dict, pasted: dict) -> dict | None:
     return None
 
 
+_CRED = re.compile(r"^[A-Z0-9]{8,16}$")
+_H = re.compile(r"<h[1-3][^>]*>(.*?)</h[1-3]>", re.I | re.S)
+_SKILL_KEY = re.compile(r'"([A-Za-z_]*[Ss]kill[A-Za-z_]*)"\s*:')
+_TAGS = re.compile(r"<[^>]+>")
+
+
+def candidate_urls(rec: dict) -> list[str]:
+    """URL registrada y, para Coursera, las reconstruidas con el ID de credencial (el PDF suele cortar la URL en dos líneas)."""
+    urls: list[str] = []
+    url = rec.get("verification_url")
+    if provider_of(url):
+        urls.append(url)
+    cred = str(rec.get("credential_id") or "").strip().upper()
+    if _CRED.match(cred) and (provider_of(url) == "coursera" or (not url and rec.get("issuer"))):
+        kind = rec.get("kind")
+        segs = {"specialization": ["specialization/", "", "professional-cert/"],
+                "professional-certificate": ["professional-cert/", "specialization/", ""]}.get(kind, ["", "specialization/", "professional-cert/"])
+        for seg in segs:
+            cand = f"https://coursera.org/verify/{seg}{cred}"
+            if cand not in urls:
+                urls.append(cand)
+    return urls
+
+
+def diagnose(rec: dict, url: str, html: str) -> str:
+    """Resumen corto de una página sin habilidades detectadas, para pegarlo en un reporte (sin el HTML completo)."""
+    title = _page_title(html) or "-"
+    heads = [re.sub(r"\s+", " ", _TAGS.sub("", h)).strip()[:60] for h in _H.findall(html[:1_500_000])][:12]
+    keys = sorted(set(_SKILL_KEY.findall(html[:2_000_000])))[:8]
+    text = re.sub(r"\s+", " ", _TAGS.sub(" ", re.sub(r"(?is)<(script|style)[^>]*>.*?</\1>", " ", html[:1_500_000])))
+    snippets = [text[max(0, m.start() - 40):m.start() + 100] for m in re.finditer(r"(?i)skill", text)][:4]
+    return (f"## {rec['id']} | {rec.get('title')} | {rec.get('kind')}\nurl: {url}\nbytes: {len(html)} | title: {title}\n"
+            f"headings: {heads}\njson-keys: {keys}\nsnippets: {snippets}\n")
+
+
 def _web(rec: dict, fetch, debug_dir) -> dict:
-    url = rec["verification_url"]
-    html = fetch(url)
+    first_error, last_html, last_url = None, None, None
+    for url in candidate_urls(rec):
+        try:
+            html = fetch(url)
+        except (FetchError, UnsafeURL, OSError) as exc:
+            first_error = first_error or exc
+            continue
+        last_html, last_url = html, url
+        if debug_dir:
+            Path(debug_dir).mkdir(parents=True, exist_ok=True)
+            (Path(debug_dir) / f"{rec['id']}.html").write_text(html, "utf-8")
+        got = parse_html(html)
+        if not got["skills"] and not got["tools"]:
+            link = find_course_link(html, url, rec.get("title"))
+            if link and link != url:
+                html2 = fetch(link)
+                if debug_dir:
+                    (Path(debug_dir) / f"{rec['id']}.course.html").write_text(html2, "utf-8")
+                page_title = _page_title(html2)
+                # la página seguida debe ser la de ESTE curso; si declara otro título, se descarta
+                if page_title is None or _jaccard(_tokens(page_title), _tokens(rec.get("title"))) >= 0.5:
+                    got = parse_html(html2)
+        if got["skills"] or got["tools"]:
+            return got
+    if last_html is None:
+        if first_error:
+            raise first_error
+        raise FetchError("sin URL de verificación utilizable")
     if debug_dir:
-        Path(debug_dir).mkdir(parents=True, exist_ok=True)
-        (Path(debug_dir) / f"{rec['id']}.html").write_text(html, "utf-8")
-    got = parse_html(html)
-    if not got["skills"] and not got["tools"]:
-        link = find_course_link(html, url, rec.get("title"))
-        if link and link != url:
-            html2 = fetch(link)
-            if debug_dir:
-                (Path(debug_dir) / f"{rec['id']}.course.html").write_text(html2, "utf-8")
-            page_title = _page_title(html2)
-            # la página seguida debe ser la de ESTE curso; si declara otro título, se descarta
-            if page_title is None or _jaccard(_tokens(page_title), _tokens(rec.get("title"))) >= 0.5:
-                got = parse_html(html2)
-    return got
+        with open(Path(debug_dir) / "diagnostico.txt", "a", encoding="utf-8") as fh:
+            fh.write(diagnose(rec, last_url, last_html) + "\n")
+    return {"skills": [], "tools": []}
 
 
 def run_enrich(store: Store, fetch, pasted: dict, *, apply: bool, only: str | None = None,
                pause: float = 0.0, debug_dir=None, pending: bool = False) -> list[dict]:
     results = []
     first_fetch = True
+    overlay: dict[str, dict] = {}  # habilidades oficiales leídas en esta corrida (también en simulación)
+    to_derive: list[tuple[dict, dict]] = []
     for rec in sorted(store.load_all(), key=lambda r: r["id"]):
         if only and rec["id"] != only:
             continue
@@ -130,6 +186,8 @@ def run_enrich(store: Store, fetch, pasted: dict, *, apply: bool, only: str | No
                 continue
         if not official["skills"] and not official["tools"]:
             out.update(status="no-official", message="la página no trae 'Skills you will gain' ni 'Tools you'll learn' de este curso")
+            if source == "web" and rec.get("kind") in PROGRAM_KINDS:
+                to_derive.append((rec, out))
             if source == "web" and rec.get("skills_source") == "web" and rec.get("skills_image") is not None:
                 # datos web de una versión anterior que ya no se pueden confirmar: mejor lo de la imagen que algo dudoso
                 out["status"] = "reverted"
@@ -138,6 +196,7 @@ def run_enrich(store: Store, fetch, pasted: dict, *, apply: bool, only: str | No
                     back.update(skills=list(rec["skills_image"]), tools=[])
                     store._write(back)
             continue
+        overlay[rec["id"]] = official
         new = dict(rec)
         if official["skills"]:
             if "skills_image" not in new and not rec.get("skills_source"):
@@ -152,4 +211,45 @@ def run_enrich(store: Store, fetch, pasted: dict, *, apply: bool, only: str | No
         out["status"] = "updated"
         if apply:
             store._write(new)
+    _derive_programs(store, to_derive, overlay, apply)
     return results
+
+
+def _ranked(per_child: list[list[str]]) -> list[str]:
+    """Unión sin repetidos (sin distinguir mayúsculas), más frecuentes primero; en empate, orden de aparición."""
+    count: Counter = Counter()
+    names: dict[str, str] = {}
+    for items in per_child:
+        for item in items:
+            key = item.casefold()
+            names.setdefault(key, item)
+            count[key] += 1
+    return [names[k] for k in sorted(names, key=lambda k: -count[k])][:MAX_DERIVED]
+
+
+def _derive_programs(store: Store, pending: list[tuple[dict, dict]], overlay: dict, apply: bool) -> None:
+    """Una especialización cuya página no trae lista propia muestra la unión de las habilidades OFICIALES de sus cursos."""
+    if not pending:
+        return
+    everyone = store.load_all()
+    for rec, out in pending:
+        offs = []
+        for child in everyone:
+            if rec["id"] not in (child.get("parents") or []):
+                continue
+            off = overlay.get(child["id"])
+            if off is None and child.get("skills_source") in OFFICIAL:
+                off = {"skills": child.get("skills") or [], "tools": child.get("tools") or []}
+            if off:
+                offs.append(off)
+        skills = _ranked([o["skills"] for o in offs])
+        if not skills:
+            continue
+        new = dict(rec)
+        if "skills_image" not in new and not rec.get("skills_source"):
+            new["skills_image"] = list(rec.get("skills") or [])
+        new.update(skills=skills, tools=_ranked([o["tools"] for o in offs]), skills_source="web-courses")
+        out.update(status="derived", source="web-courses", after=len(skills),
+                   message="unión de las habilidades oficiales de sus cursos")
+        if apply:
+            store._write(new)

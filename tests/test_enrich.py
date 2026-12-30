@@ -170,3 +170,74 @@ def test_pending_only_skips_records_that_already_have_official_skills(tmp_path):
     f = fetcher({URL: PAGE, u2: PAGE})
     res = run_enrich(st, f, {}, apply=True, pending=True)
     assert [r["id"] for r in res] == ["bbbbbbbbbbbb"] and f.calls == [u2]
+
+
+def test_truncated_verification_url_is_rebuilt_from_the_credential_id(tmp_path):
+    good = "https://coursera.org/verify/specialization/FJXUNADCA0O9"
+    st = store(tmp_path, rec(verification_url="https://coursera.org/verify/specializat", kind="specialization"))
+    f = fetcher({good: PAGE})
+    res = run_enrich(st, f, {}, apply=True)
+    assert res[0]["status"] == "updated" and good in f.calls
+    assert st.load("aaaaaaaaaaaa")["skills_source"] == "web"
+
+
+def test_course_url_is_rebuilt_without_the_specialization_segment(tmp_path):
+    good = "https://coursera.org/verify/FJXUNADCA0O9"
+    st = store(tmp_path, rec(verification_url="https://coursera.org/verif", kind="course"))
+    run_enrich(st, fetcher({good: PAGE}), {}, apply=True)
+    assert st.load("aaaaaaaaaaaa")["skills_source"] == "web"
+
+
+def test_no_official_writes_a_compact_diagnosis_file(tmp_path):
+    html = "<html><title>Algo | Coursera</title><body><h2>Overview</h2><p>Skills</p><script>{\"skillTags\":[\"A\"]}</script></body></html>"
+    st = store(tmp_path, rec())
+    run_enrich(st, fetcher({URL: html}), {}, apply=False, debug_dir=tmp_path / "dbg")
+    diag = (tmp_path / "dbg" / "diagnostico.txt").read_text("utf-8")
+    assert "aaaaaaaaaaaa" in diag and "Algo" in diag and "skillTags" in diag and "Overview" in diag
+
+
+EMPTY = "<html><title>X | Coursera</title><body><h2>Overview</h2></body></html>"
+
+
+def _program_and_children(tmp_path, child_pages):
+    p_url = "https://coursera.org/verify/specialization/PROG12345678"
+    recs = [rec("aaaaaaaaaaaa", kind="specialization", title="Programa", credential_id="PROG12345678", verification_url=p_url)]
+    pages = {p_url: EMPTY}
+    for n, (cid, html) in enumerate(child_pages.items()):
+        u = f"https://coursera.org/verify/{cid}"
+        recs.append(rec(f"{n + 1:012d}", kind="course", title=f"Curso {n}", credential_id=cid, verification_url=u, parents=["aaaaaaaaaaaa"]))
+        pages[u] = html
+    return store(tmp_path, *recs), fetcher(pages)
+
+
+def _page(*skills):
+    return "<h2>Skills you will gain</h2><ul>" + "".join(f"<li>{s}</li>" for s in skills) + "</ul>"
+
+
+def test_specialization_without_own_list_gets_union_of_its_courses_official_skills(tmp_path):
+    st, f = _program_and_children(tmp_path, {"CHILD0000001": _page("SQL", "Python"), "CHILD0000002": _page("Python", "Statistics")})
+    res = {r["id"]: r for r in run_enrich(st, f, {}, apply=True)}
+    r = st.load("aaaaaaaaaaaa")
+    assert res["aaaaaaaaaaaa"]["status"] == "derived"
+    assert r["skills"] == ["Python", "SQL", "Statistics"] and r["skills_source"] == "web-courses"
+    assert r["skills_image"] == ["Rule-based systems", "AI"]
+
+
+def test_specialization_stays_without_skills_if_no_course_has_official_ones(tmp_path):
+    st, f = _program_and_children(tmp_path, {"CHILD0000001": EMPTY})
+    res = {r["id"]: r for r in run_enrich(st, f, {}, apply=True)}
+    assert res["aaaaaaaaaaaa"]["status"] == "no-official" and "skills_source" not in st.load("aaaaaaaaaaaa")
+
+
+def test_derived_skills_are_replaced_when_the_page_later_has_its_own_list(tmp_path):
+    st, f = _program_and_children(tmp_path, {"CHILD0000001": _page("SQL")})
+    run_enrich(st, f, {}, apply=True)
+    p_url = "https://coursera.org/verify/specialization/PROG12345678"
+    run_enrich(st, fetcher({p_url: _page("Propia"), "https://coursera.org/verify/CHILD0000001": _page("SQL")}), {}, apply=True)
+    assert st.load("aaaaaaaaaaaa")["skills"] == ["Propia"] and st.load("aaaaaaaaaaaa")["skills_source"] == "web"
+
+
+def test_dry_run_reports_derived_without_writing(tmp_path):
+    st, f = _program_and_children(tmp_path, {"CHILD0000001": _page("SQL")})
+    res = {r["id"]: r for r in run_enrich(st, f, {}, apply=False)}
+    assert res["aaaaaaaaaaaa"]["status"] == "derived" and "skills_source" not in st.load("aaaaaaaaaaaa")

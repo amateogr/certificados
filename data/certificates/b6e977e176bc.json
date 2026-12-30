@@ -20,8 +20,23 @@
   "original": "originals/b6e977e176bc.pdf",
   "parents": [],
   "skills": [
+    "Risk Management",
+    "Governance",
+    "Financial Industry Regulatory Authorities",
+    "Financial Market",
+    "Banking",
+    "Investment Banking",
+    "Equities",
+    "Behavioral Economics",
+    "Portfolio Management",
+    "Financial Regulations",
+    "Finance",
+    "Insurance"
+  ],
+  "skills_image": [
     "Financial Markets"
   ],
+  "skills_source": "web",
   "source": {
     "name": null,
     "sha256": "b6e977e176bceef9fe819b75bca0a45d88a5e6bd10644eef408183d07a84d8e1",
@@ -32,5 +47,6 @@
   "summary": "Certificado del curso en línea 'Financial Markets' ofrecido por Yale University a través de Coursera y completado por Ángel Mateo G. R.",
   "thumbnail": "thumbs/b6e977e176bc.webp",
   "title": "Financial Markets",
+  "tools": [],
   "verification_url": "https://coursera.org/verify/OIEC9L42DARN"
 }

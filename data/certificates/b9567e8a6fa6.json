@@ -22,9 +22,18 @@
     "0222979a1409"
   ],
   "skills": [
+    "Tax",
+    "Financial Systems",
+    "Accounting Systems",
+    "Payment Processing",
+    "Generally Accepted Accounting Principles (GAAP)",
+    "Risk Mitigation"
+  ],
+  "skills_image": [
     "International Finance",
     "Accounting"
   ],
+  "skills_source": "web",
   "source": {
     "name": null,
     "sha256": "b9567e8a6fa68d4e9b41ea00e20e27cfa39ecb13e1f7b027d000aa5dcbccbaa2",
@@ -35,5 +44,6 @@
   "summary": "Ángel Mateo G. R. completó el curso en línea \"International Finance and Accounting\", autorizado por University de Colorado Boulder a través de Coursera.",
   "thumbnail": "thumbs/b9567e8a6fa6.webp",
   "title": "International Finance and Accounting",
+  "tools": [],
   "verification_url": "https://coursera.org/verify/Q5XXMIZQYPJ4"
 }

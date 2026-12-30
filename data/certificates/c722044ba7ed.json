@@ -22,10 +22,21 @@
     "9cc83e635174"
   ],
   "skills": [
+    "Biochemistry",
+    "Ethical Standards And Conduct",
+    "Biotechnology",
+    "Biology",
+    "Respiration",
+    "Food and Beverage",
+    "Molecular Biology",
+    "Cell Biology"
+  ],
+  "skills_image": [
     "Energy",
     "Cells",
     "Genetics"
   ],
+  "skills_source": "web",
   "source": {
     "name": null,
     "sha256": "c722044ba7ed5594fec748e2d8a9131594eee65d8255cc73e2e1062e0918bfe9",
@@ -36,5 +47,6 @@
   "summary": "Certificado de completado del curso en línea \"The Little Stuff: Energy, Cells, and Genetics\" ofrecido por la University of Colorado Boulder a través de Coursera.",
   "thumbnail": "thumbs/c722044ba7ed.webp",
   "title": "The Little Stuff: Energy, Cells, and Genetics",
+  "tools": [],
   "verification_url": "https://coursera.org/verify/MFF8B50ZRWTN"
 }

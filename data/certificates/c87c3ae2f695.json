@@ -20,9 +20,13 @@
   "original": "originals/c87c3ae2f695.pdf",
   "parents": [],
   "skills": [
+    "Programming Principles"
+  ],
+  "skills_image": [
     "C programming",
     "Programming Fundamentals"
   ],
+  "skills_source": "web",
   "source": {
     "name": null,
     "sha256": "c87c3ae2f69500505e8ebd3a8f31c442e7d90fa87fe9cad700f206cde412dbef",
@@ -33,5 +37,6 @@
   "summary": "Certificado de finalización del curso en línea 'C for Everyone, Part 1: Programming Fundamentals' emitido a través de Coursera y ofrecido por la University of California, Santa Cruz.",
   "thumbnail": "thumbs/c87c3ae2f695.webp",
   "title": "C for Everyone, Part 1: Programming Fundamentals",
+  "tools": [],
   "verification_url": "https://coursera.org/verify/OMPO0CBKQEDZ"
 }

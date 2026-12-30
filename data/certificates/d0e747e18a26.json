@@ -20,8 +20,23 @@
   "original": "originals/d0e747e18a26.pdf",
   "parents": [],
   "skills": [
+    "Cash Flow Forecasting",
+    "Financial Modeling",
+    "Financial Forecasting",
+    "Return On Investment",
+    "Cash Flows",
+    "Finance",
+    "Financial Analysis",
+    "Corporate Finance",
+    "Forecasting",
+    "Loans",
+    "Capital Budgeting",
+    "General Finance"
+  ],
+  "skills_image": [
     "Corporate Finance"
   ],
+  "skills_source": "web",
   "source": {
     "name": null,
     "sha256": "d0e747e18a262b6abca4637b36a4ca110d6999e15b7a405717d7c44dec78d56e",
@@ -32,5 +47,6 @@
   "summary": "Certificado del curso en línea 'Introduction to Corporate Finance' ofrecido por la Universidad de Pensilvania a través de Coursera.",
   "thumbnail": "thumbs/d0e747e18a26.webp",
   "title": "Introduction to Corporate Finance",
+  "tools": [],
   "verification_url": "https://coursera.org/verify/MYO68W6YBQZ4"
 }

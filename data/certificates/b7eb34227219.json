@@ -20,8 +20,23 @@
   "original": "originals/b7eb34227219.pdf",
   "parents": [],
   "skills": [
+    "Process Optimization",
+    "Capacity Planning",
+    "Operational Excellence",
+    "Operations Management",
+    "Quality Management",
+    "Supply Chain Management",
+    "Process Management",
+    "Root Cause Analysis",
+    "Process Improvement and Optimization",
+    "Process Analysis",
+    "Continuous Improvement Process",
+    "Operational Efficiency"
+  ],
+  "skills_image": [
     "Operations Management"
   ],
+  "skills_source": "web",
   "source": {
     "name": null,
     "sha256": "b7eb34227219be961e4c67d7a080c31e7a068d489199491997bf89244bff2585",
@@ -32,5 +47,6 @@
   "summary": "Certificado del curso en línea Introduction to Operations Management, ofrecido por University of Pennsylvania a través de Coursera y completado por Ángel Mateo G. R.",
   "thumbnail": "thumbs/b7eb34227219.webp",
   "title": "Introduction to Operations Management",
+  "tools": [],
   "verification_url": "https://coursera.org/verify/V7JT1FCJC6XV"
 }

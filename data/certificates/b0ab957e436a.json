@@ -20,9 +20,21 @@
   "original": "originals/b0ab957e436a.pdf",
   "parents": [],
   "skills": [
+    "Responsible AI",
+    "Law, Regulation, and Compliance",
+    "Big Data",
+    "Innovation",
+    "Artificial Intelligence",
+    "Business Transformation",
+    "Data Ethics",
+    "Business Strategies",
+    "Governance"
+  ],
+  "skills_image": [
     "AI Strategy",
     "Governance"
   ],
+  "skills_source": "web",
   "source": {
     "name": "Coursera HHZ8I1EBDM6D.pdf",
     "sha256": "b0ab957e436adc2a34b09adbb8c6bd3d3643bf005bd9758a4e38adb45dca7610",
@@ -33,5 +45,6 @@
   "summary": "Certificado del curso en línea \"AI Strategy and Governance\" ofrecido por la University of Pennsylvania a través de Coursera y completado por Ángel Mateo G. R.",
   "thumbnail": "thumbs/b0ab957e436a.webp",
   "title": "AI Strategy and Governance",
+  "tools": [],
   "verification_url": "https://coursera.org/verify/HHZ8I1EBDM6D"
 }

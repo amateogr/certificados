@@ -20,9 +20,17 @@
   "original": "originals/d7940b1c8393.pdf",
   "parents": [],
   "skills": [
+    "Bash (Scripting Language)",
+    "Network Monitoring",
+    "System Configuration",
+    "Digital Forensics",
+    "Linux Administration"
+  ],
+  "skills_image": [
     "Ethical Hacking",
     "Kali Linux"
   ],
+  "skills_source": "web",
   "source": {
     "name": null,
     "sha256": "d7940b1c83931f40ecda8622ece53df908facae26db4085329159b8ded326aee",
@@ -33,5 +41,6 @@
   "summary": "Certificado de finalización del curso en línea \"Ethical Hacking with Kali Linux\", ofrecido por IBM a través de Coursera y completado por Ángel Mateo G. R.",
   "thumbnail": "thumbs/d7940b1c8393.webp",
   "title": "Ethical Hacking with Kali Linux",
+  "tools": [],
   "verification_url": "https://coursera.org/verify/22VW23UWZ2LN"
 }

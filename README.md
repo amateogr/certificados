@@ -141,3 +141,7 @@ Para registros cuyo `verification_url` es de Coursera o edX, las habilidades sal
 
 **Regla importante:** en registros de Coursera/edX solo se publican habilidades oficiales (`skills_source` = web/manual). Las deducidas por el modelo desde la imagen
 no se muestran (siguen guardadas en el registro). Hasta que corra `enrich-skills` con éxito, esas tarjetas salen sin habilidades.
+
+**Especializaciones sin lista propia:** si la página de verificación de una especialización no trae "Skills you will gain", se muestra la unión (sin repetidos, más frecuentes primero) de las habilidades **oficiales** de sus cursos (`skills_source: web-courses`). Si luego la página sí la trae, esa reemplaza a la derivada.
+`--debug-dir DIR` guarda además `DIR/diagnostico.txt` (resumen corto de las páginas sin habilidades) para reportar fallos sin subir el HTML completo.
+URLs cortadas por el PDF se reconstruyen con el ID de credencial.

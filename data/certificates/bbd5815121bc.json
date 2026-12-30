@@ -22,8 +22,15 @@
     "4f2cad54d747"
   ],
   "skills": [
+    "Content Creation",
+    "Large Language Modeling",
+    "Prompt Engineering",
+    "AI literacy"
+  ],
+  "skills_image": [
     "Prompting"
   ],
+  "skills_source": "web",
   "source": {
     "name": null,
     "sha256": "bbd5815121bc135d37855e4e41cca85a4c5283d4aaf92901cb8b8ad5926a1fcb",
@@ -34,5 +41,6 @@
   "summary": "Certificado de finalización del curso en línea \"Discover the Art de Prompting\", ofrecido por Google a través de Coursera y completado por Ángel Mateo G. R.",
   "thumbnail": "thumbs/bbd5815121bc.webp",
   "title": "Discover the Art of Prompting",
+  "tools": [],
   "verification_url": "https://coursera.org/verify/KHWQ567BGX90"
 }

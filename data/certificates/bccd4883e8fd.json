@@ -20,10 +20,25 @@
   "original": "originals/bccd4883e8fd.pdf",
   "parents": [],
   "skills": [
+    "Ethical Standards And Conduct",
+    "Data Ethics",
+    "Regulatory Compliance",
+    "Data Governance",
+    "Internal Auditing",
+    "Model Evaluation",
+    "Cloud Security",
+    "Compliance Management",
+    "Decision Making",
+    "Responsible AI",
+    "Governance",
+    "Audit Working Papers"
+  ],
+  "skills_image": [
     "Responsible AI",
     "AI Ethics",
     "Data Practice"
   ],
+  "skills_source": "web",
   "source": {
     "name": "Coursera R1HN6LOB2TD3.pdf",
     "sha256": "bccd4883e8fddb4ab7a5f52cf6c71c852db023d316e03b40aa2403eacf0d5ec1",
@@ -34,5 +49,6 @@
   "summary": "Certificado del curso en línea \"Responsible AI Ethics and Data Practice\", ofrecido por Microsoft a través de Coursera y completado por Ángel Mateo G. R.",
   "thumbnail": "thumbs/bccd4883e8fd.webp",
   "title": "Responsible AI Ethics and Data Practice",
+  "tools": [],
   "verification_url": "https://coursera.org/verify/R1HN6LOB2TD3"
 }

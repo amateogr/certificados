@@ -22,8 +22,23 @@
     "ff12df909d4b"
   ],
   "skills": [
+    "Project Documentation",
+    "Document Management",
+    "Project Risk Management",
+    "Budgeting",
+    "Project Planning",
+    "Estimation",
+    "Risk Management",
+    "Project Estimation",
+    "Milestones (Project Management)",
+    "Project Management Life Cycle",
+    "Strategic Thinking",
+    "Communication Planning"
+  ],
+  "skills_image": [
     "Project Planning"
   ],
+  "skills_source": "web",
   "source": {
     "name": null,
     "sha256": "d46c630adebd816bd76e72cdf9fe4430fa2c956540869de9733f018cc17bbbb6",
@@ -34,5 +49,6 @@
   "summary": "Certificado del curso en línea \"Project Planning: Putting It All Together\" ofrecido por Google a través de Coursera y completado por Ángel Mateo G. R.",
   "thumbnail": "thumbs/d46c630adebd.webp",
   "title": "Project Planning: Putting It All Together",
+  "tools": [],
   "verification_url": "https://coursera.org/verify/I705B9GGMCKF"
 }

@@ -22,9 +22,24 @@
     "0222979a1409"
   ],
   "skills": [
+    "Culture",
+    "B2B Sales",
+    "Team Management",
+    "Business Management",
+    "Global Marketing",
+    "Marketing Strategies",
+    "People Management",
+    "Target Market",
+    "Staff Management",
+    "Cultural Diversity",
+    "Business Marketing",
+    "Organizational Structure"
+  ],
+  "skills_image": [
     "International Marketing",
     "Management"
   ],
+  "skills_source": "web",
   "source": {
     "name": null,
     "sha256": "c84714dc86e8e4a0cf18a1b735f5b3e8ff9e45ecb88b495e2d88664430f85ece",
@@ -35,5 +50,6 @@
   "summary": "Certificado de la Universidad de Colorado Boulder en International Marketing and Management a través de Coursera.",
   "thumbnail": "thumbs/c84714dc86e8.webp",
   "title": "International Marketing and Management",
+  "tools": [],
   "verification_url": "https://coursera.org/verify/Y4HJ40KQ7JYG"
 }
