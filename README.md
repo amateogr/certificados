@@ -137,3 +137,6 @@ Para registros cuyo `verification_url` es de Coursera o edX, las habilidades sal
 - **Manual (si la web falla o bloquea):** crea `data/skills_paste.txt` con bloques `## <título | ID de credencial | id>` y, debajo, el texto copiado de la página (ver `docs/skills_paste.example.txt`). Gana sobre la web; luego ejecuta `enrich-skills --apply` (local) o el workflow.
 - **Duplicados/idiomas:** `certfolio/skill_aliases.json` unifica es/en, siglas, mayúsculas y guiones al construir el sitio. Añade los tuyos en `data/skill_aliases.json` (`{"alias": "Nombre canónico"}`; el tuyo manda).
 - **Límites:** solo páginas públicas por https de Coursera/edX; sin login ni evasión de bloqueos (403/429 se reportan y no se reintentan). El soporte de edX es de mejor esfuerzo.
+
+**Regla importante:** en registros de Coursera/edX solo se publican habilidades oficiales (`skills_source` = web/manual). Las deducidas por el modelo desde la imagen
+no se muestran (siguen guardadas en el registro). Hasta que corra `enrich-skills` con éxito, esas tarjetas salen sin habilidades.

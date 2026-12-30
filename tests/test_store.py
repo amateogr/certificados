@@ -143,3 +143,17 @@ def test_build_index_unifies_skills_and_publishes_tools(tmp_path):
     assert by["aaaaaaaaaaaa"]["skills"] == ["Artificial Intelligence", "Cybersecurity", "Python"]
     assert by["bbbbbbbbbbbb"]["skills"] == ["Artificial Intelligence", "Python"]
     assert by["aaaaaaaaaaaa"]["tools"] == ["Microsoft Excel"] and by["bbbbbbbbbbbb"]["tools"] == []
+
+
+def test_coursera_and_edx_records_never_publish_model_guessed_skills(tmp_path):
+    st = Store(tmp_path)
+    st.save(record("aaaaaaaaaaaa", title="C1", skills=["Inventada"], tools=["X"], verification_url="https://coursera.org/verify/ABC123"), None, None, None)
+    st.save(record("bbbbbbbbbbbb", title="C2", skills=["Oficial"], skills_source="web", verification_url="https://coursera.org/verify/DEF456"), None, None, None)
+    st.save(record("cccccccccccc", title="E1", skills=["Inventada edX"], verification_url="https://credentials.edx.org/credentials/abc/"), None, None, None)
+    st.save(record("dddddddddddd", title="H1", skills=["SQL"], verification_url="https://www.hackerrank.com/certificates/x"), None, None, None)
+    by = {i["id"]: i for i in st.build_index(tmp_path / "public", False, {}, False)["items"]}
+    assert by["aaaaaaaaaaaa"]["skills"] == [] and by["aaaaaaaaaaaa"]["tools"] == []
+    assert by["bbbbbbbbbbbb"]["skills"] == ["Oficial"]
+    assert by["cccccccccccc"]["skills"] == []
+    assert by["dddddddddddd"]["skills"] == ["SQL"]
+    assert st.load("aaaaaaaaaaaa")["skills"] == ["Inventada"]  # el registro guardado no se toca

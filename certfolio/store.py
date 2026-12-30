@@ -10,6 +10,7 @@ from .imaging import make_thumbnail
 from .curation import apply_curation
 from .schema import is_valid_id
 from .skillnorm import Normalizer, load_aliases
+from .webskills import provider_of
 
 ORIGINAL_EXTS = {".pdf", ".png", ".jpg", ".jpeg", ".webp"}
 PUBLIC_FIELDS = (
@@ -103,6 +104,12 @@ class Store:
         records = self.load_all()
         if curation:
             records, _ = apply_curation(records, curation)
+        # Coursera/edX publican su lista oficial de habilidades: las deducidas por el modelo desde la imagen
+        # no se publican nunca (siguen guardadas en el registro, sin tocar).
+        records = [
+            {**r, "skills": [], "tools": []} if provider_of(r.get("verification_url")) and not r.get("skills_source") else r
+            for r in records
+        ]
         for rec in records:
             if rec.get("status") != "ok":
                 continue
