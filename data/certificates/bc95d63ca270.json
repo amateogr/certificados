@@ -20,10 +20,31 @@
   "original": "originals/bc95d63ca270.pdf",
   "parents": [],
   "skills": [
+    "Team Leadership",
+    "Organizational Leadership",
+    "Curiosity",
+    "Diversity Awareness",
+    "Decision Making",
+    "Drive Engagement",
+    "Workplace inclusivity",
+    "Diversity and Inclusion",
+    "Team Collaboration",
+    "Adaptability",
+    "Culture Transformation",
+    "Team Building",
+    "Cross-Functional Team Leadership",
+    "Teamwork",
+    "Coordinating",
+    "Discussion Facilitation",
+    "Cross-Functional Collaboration",
+    "Organizational Change"
+  ],
+  "skills_image": [
     "Building Psychological Safety in Teams",
     "Developing Inclusive Leadership Practices",
     "Dynamic Teaming"
   ],
+  "skills_source": "web-courses",
   "source": {
     "name": null,
     "sha256": "bc95d63ca27057d18cc8bcb42e82dce31b9a91348cb8cdbc7b8f96a5674ff691",
@@ -34,5 +55,6 @@
   "summary": "Certificado de finalización de la especialización en línea 'Introduction to Dynamic Teaming' otorgado por Harvard Business School Online a través de Coursera.",
   "thumbnail": "thumbs/bc95d63ca270.webp",
   "title": "Introduction to Dynamic Teaming",
+  "tools": [],
   "verification_url": "https://coursera.org/verify/specialization/1ANTWGRM9K5X"
 }

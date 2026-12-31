@@ -20,6 +20,33 @@
   "original": "originals/4a38d7cbed20.pdf",
   "parents": [],
   "skills": [
+    "Strategic Thinking",
+    "Business Strategies",
+    "Leadership Development",
+    "Business Planning",
+    "Strategic Leadership",
+    "Business Strategy",
+    "Business Ethics",
+    "Team Leadership",
+    "Culture",
+    "Organizational Strategy",
+    "Organizational Structure",
+    "Growth Strategies",
+    "Leadership",
+    "Decision Making",
+    "Ethical Standards And Conduct",
+    "Organizational Change",
+    "Business Management",
+    "Business Modeling",
+    "Strategic Decision-Making",
+    "Competitive Analysis",
+    "Workplace inclusivity",
+    "Safety Culture",
+    "Diversity and Inclusion",
+    "Creativity",
+    "Team Motivation"
+  ],
+  "skills_image": [
     "Leading Teams",
     "Designing the Organization",
     "Managing the Organization",
@@ -28,6 +55,7 @@
     "Strategic Leadership",
     "Management"
   ],
+  "skills_source": "web-courses",
   "source": {
     "name": null,
     "sha256": "4a38d7cbed2017d4941ac4b2b1a419580c9ba2b05af2e4b56db61cc590625e55",
@@ -38,5 +66,6 @@
   "summary": "Ángel Mateo G. R. completó la especialización en línea Strategic Leadership and Management, enfocada en liderazgo, gestión de organizaciones y estrategia.",
   "thumbnail": "thumbs/4a38d7cbed20.webp",
   "title": "Strategic Leadership and Management",
+  "tools": [],
   "verification_url": "https://coursera.org/verify/specialization/ZZLEV74ZDVH6"
 }

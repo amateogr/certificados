@@ -21,6 +21,13 @@
   "parents": [],
   "skills": [
     "Game Theory",
+    "Resource Allocation",
+    "Decision Making",
+    "Mathematical Modeling",
+    "Problem Solving"
+  ],
+  "skills_image": [
+    "Game Theory",
     "Game Theory II: Advanced Applications",
     "network economics",
     "strategic social systems",
@@ -31,6 +38,7 @@
     "pricing",
     "auctions"
   ],
+  "skills_source": "web-courses",
   "source": {
     "name": null,
     "sha256": "4e776d268df8743d672bb7413a3f671759554d8126c4960077f411c23e048b16",
@@ -41,5 +49,6 @@
   "summary": "Certificado de finalización del programa en línea 'Game Theory and Mechanism Design: From Strategy to Markets', emitido a través de Coursera.",
   "thumbnail": "thumbs/4e776d268df8.webp",
   "title": "Game Theory and Mechanism Design: From Strategy to Markets",
+  "tools": [],
   "verification_url": "https://coursera.org/verify/specialization/5ISVMBUH1ENE"
 }

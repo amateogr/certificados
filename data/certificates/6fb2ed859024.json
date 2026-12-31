@@ -20,6 +20,19 @@
   "original": "originals/6fb2ed859024.pdf",
   "parents": [],
   "skills": [
+    "Communication",
+    "Vocabulary",
+    "English Language",
+    "Critical Thinking",
+    "Analytical Skills",
+    "Verbal Communication Skills",
+    "Oral Comprehension",
+    "Language Learning",
+    "Critical Thinking and Problem Solving",
+    "Language Competency",
+    "Problem Solving"
+  ],
+  "skills_image": [
     "Critical Thinking",
     "Problem-Solving",
     "Predictions",
@@ -33,6 +46,7 @@
     "Purpose",
     "Clear communication"
   ],
+  "skills_source": "web-courses",
   "source": {
     "name": null,
     "sha256": "6fb2ed8590240e0d22ba00e0c2f2fca4a489dbf0d1fdfc6d6d4dd2b096a62830",
@@ -43,5 +57,6 @@
   "summary": "Certificado de finalización de la especialización en línea 'Learn English Now: Academic and Professional Thinking' emitido por Arizona State University a través de Coursera.",
   "thumbnail": "thumbs/6fb2ed859024.webp",
   "title": "Learn English Now: Academic and Professional Thinking",
+  "tools": [],
   "verification_url": "https://coursera.org/verify/specializat"
 }

@@ -20,6 +20,15 @@
   "original": "originals/89a866db65bd.pdf",
   "parents": [],
   "skills": [
+    "Algorithms",
+    "Graph Theory",
+    "Bioinformatics",
+    "Probability",
+    "Analysis",
+    "Data Structures",
+    "Social Network Analysis"
+  ],
+  "skills_image": [
     "Divide and Conquer",
     "Sorting and Searching",
     "Randomized Algorithms",
@@ -31,6 +40,7 @@
     "Dynamic Programming",
     "NP-Complete Problems"
   ],
+  "skills_source": "web-courses",
   "source": {
     "name": null,
     "sha256": "89a866db65bd44e4bcdd4dd060ff7ee67aa09c34af1c363667cca376b1826ffd",
@@ -41,5 +51,6 @@
   "summary": "Certificado de la especialización en Algoritmos de Stanford University a través de Coursera, completado por Ángel Mateo G. R.",
   "thumbnail": "thumbs/89a866db65bd.webp",
   "title": "Algorithms",
+  "tools": [],
   "verification_url": "https://coursera.org/verify/specialization/088QGSP230SK"
 }

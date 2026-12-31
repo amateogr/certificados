@@ -21,11 +21,39 @@
   "parents": [],
   "skills": [
     "Project Management",
+    "Project Planning",
+    "Project Documentation",
+    "Project Management Life Cycle",
+    "Strategic Thinking",
+    "Stakeholder Management",
+    "Project Estimation",
+    "Stakeholder Analysis",
+    "Milestones (Project Management)",
+    "Interviewing Skills",
+    "Meeting Facilitation",
+    "Quality Assessment",
+    "Problem Solving",
+    "Discussion Facilitation",
+    "Google Gemini",
+    "Branding",
+    "Web Presence",
+    "AI literacy",
+    "Generative AI",
+    "Project Scoping",
+    "Scope Management",
+    "Cost Benefit Analysis",
+    "Goal Setting",
+    "Business Writing",
+    "Change Management"
+  ],
+  "skills_image": [
+    "Project Management",
     "Project Initiation",
     "Project Planning",
     "Project Execution",
     "Agile Project Management"
   ],
+  "skills_source": "web-courses",
   "source": {
     "name": null,
     "sha256": "ff12df909d4b1c559a9774588d52ddafa69a1641b85d52790db8d0def952675c",
@@ -36,5 +64,6 @@
   "summary": "Certificado profesional en gestión de proyectos otorgado por Google a Ángel Mateo G. R. tras completar siete cursos en Coursera.",
   "thumbnail": "thumbs/ff12df909d4b.webp",
   "title": "Google Project Management",
+  "tools": [],
   "verification_url": "https://coursera.org/verify/professional-cert/6I8PLB6YZKB2"
 }

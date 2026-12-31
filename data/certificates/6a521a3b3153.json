@@ -20,10 +20,32 @@
   "original": "originals/6a521a3b3153.pdf",
   "parents": [],
   "skills": [
+    "Business Strategies",
+    "Business Strategy",
+    "Customer Analysis",
+    "Strategic Thinking",
+    "Corporate Strategy",
+    "Journey Mapping",
+    "Strategic Partnership",
+    "Revenue Management",
+    "Business Modeling",
+    "Market Dynamics",
+    "Business Relationship Management",
+    "Relationship Management",
+    "Business Analysis",
+    "Financial Analysis",
+    "Consumer Behaviour",
+    "Return On Investment",
+    "Branding",
+    "Customer Insights",
+    "Financial Acumen"
+  ],
+  "skills_image": [
     "Creating Customer Value",
     "Building Competitive Advantage",
     "Business Strategy"
   ],
+  "skills_source": "web-courses",
   "source": {
     "name": null,
     "sha256": "6a521a3b31530362e86a919a0b047031ff4cabf7896cd7ef64874e86512f86d3",
@@ -34,5 +56,6 @@
   "summary": "Certificado de la especialización Introduction to Business Strategy emitido por Harvard Business School Online a través de Coursera.",
   "thumbnail": "thumbs/6a521a3b3153.webp",
   "title": "Introduction to Business Strategy",
+  "tools": [],
   "verification_url": "https://coursera.org/verify/specialization/ON146ANICPUI"
 }

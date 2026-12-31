@@ -21,12 +21,40 @@
   "parents": [],
   "skills": [
     "Biology",
+    "Chemistry",
+    "General Science and Research",
+    "Scientific Methods",
+    "Environmental Issue",
+    "Environmental Science",
+    "Life Sciences",
+    "Environment",
+    "Psychology",
+    "Clinical Trials",
+    "Child Development",
+    "Business Economics",
+    "Clinical Research Ethics",
+    "Decision Making",
+    "Liberal Arts",
+    "Clinical Research",
+    "Human Development",
+    "Critical Thinking",
+    "Research",
+    "Biochemistry",
+    "Ethical Standards And Conduct",
+    "Biotechnology",
+    "Respiration",
+    "Food and Beverage",
+    "Molecular Biology"
+  ],
+  "skills_image": [
+    "Biology",
     "Energy",
     "Cells",
     "Genetics",
     "Evolution",
     "Ecology"
   ],
+  "skills_source": "web-courses",
   "source": {
     "name": null,
     "sha256": "9cc83e635174245018638f35b84ef82beabeda93a5c71123c048a82120ed2b71",
@@ -37,5 +65,6 @@
   "summary": "Certificado de finalización de la especialización online 'Biology Everywhere' impartida por University of Colorado Boulder.",
   "thumbnail": "thumbs/9cc83e635174.webp",
   "title": "Biology Everywhere",
+  "tools": [],
   "verification_url": "https://coursera.org/verify/specialization/5TAYRRU8SZUY"
 }

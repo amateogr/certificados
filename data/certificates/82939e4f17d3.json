@@ -20,10 +20,25 @@
   "original": "originals/82939e4f17d3.pdf",
   "parents": [],
   "skills": [
+    "Team Leadership",
+    "Conflict Management",
+    "Resilience",
+    "Team Motivation",
+    "Leadership Development",
+    "Relationship Building",
+    "Self-Awareness",
+    "Personal Development",
+    "Emotional Intelligence",
+    "Influencing",
+    "Relationship Management",
+    "Leadership"
+  ],
+  "skills_image": [
     "Leadership",
     "Becoming an Effective Leader",
     "Leading High-Performing Teams"
   ],
+  "skills_source": "web-courses",
   "source": {
     "name": null,
     "sha256": "82939e4f17d32efde15f9eca1836c8ed4f2a25d2bef551142d71810b4f66a74f",
@@ -34,5 +49,6 @@
   "summary": "Certificado de la especialización Introduction to Leadership Principles otorgado por Harvard Business School Online a Ángel Mateo G. R.",
   "thumbnail": "thumbs/82939e4f17d3.webp",
   "title": "Introduction to Leadership Principles",
+  "tools": [],
   "verification_url": "https://coursera.org/verify/specialization/1FE9PTVE4XGV"
 }

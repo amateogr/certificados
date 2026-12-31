@@ -20,12 +20,40 @@
   "original": "originals/0222979a1409.pdf",
   "parents": [],
   "skills": [
+    "Risk Mitigation",
+    "Target Market",
+    "Logistics Management",
+    "Manufacturing Operations",
+    "Transportation, Supply Chain, and Logistics",
+    "Transportation Operations",
+    "Supply Chain Planning",
+    "Risk Management",
+    "Market Analysis",
+    "Business Risk Management",
+    "Decision Making",
+    "Business Strategies",
+    "Franchising",
+    "Mergers & Acquisitions",
+    "Business Strategy",
+    "Regulation and Legal Compliance",
+    "Business Ethics",
+    "Economics",
+    "Business Economics",
+    "Political Sciences",
+    "Intellectual Property",
+    "Law, Regulation, and Compliance",
+    "Commercial Laws",
+    "Tax",
+    "Financial Systems"
+  ],
+  "skills_image": [
     "International Business Context",
     "International Marketing and Management",
     "International Supply Chains and Logistics",
     "International Finance and Accounting",
     "International Business Entry Strategies"
   ],
+  "skills_source": "web-courses",
   "source": {
     "name": null,
     "sha256": "0222979a140904eda6b9ba17b1a6c88d37cd02e0337746888fead0b33c08c3e9",
@@ -36,5 +64,6 @@
   "summary": "Certificado de la especialización online en International Business emitido por la University of Colorado Boulder y completado por Ángel Mateo G. R.",
   "thumbnail": "thumbs/0222979a1409.webp",
   "title": "International Business",
+  "tools": [],
   "verification_url": "https://coursera.org/verify/specializat"
 }

@@ -20,11 +20,20 @@
   "original": "originals/0f2c9a9be143.pdf",
   "parents": [],
   "skills": [
+    "Oral Comprehension",
+    "English Language",
+    "Vocabulary",
+    "Grammar",
+    "Language Competency",
+    "Literacy"
+  ],
+  "skills_image": [
     "TOEFL Reading and Listening Sections Skills Mastery",
     "TOEFL Speaking and Writing Sections Skills Mastery",
     "TOEFL Test-Taking Strategies",
     "TOEFL iBT preparation"
   ],
+  "skills_source": "web-courses",
   "source": {
     "name": null,
     "sha256": "0f2c9a9be14326092d59b930c2a6a088dd76c387d43102042232bc7c5f62a260",
@@ -35,5 +44,6 @@
   "summary": "Ángel Mateo G. R. completó con éxito la especialización en línea TOEFL Preparation, enfocada en estrategias y práctica para el examen TOEFL iBT.",
   "thumbnail": "thumbs/0f2c9a9be143.webp",
   "title": "TOEFL Preparation",
+  "tools": [],
   "verification_url": "https://coursera.org/verify/specialization/JEXXFRF51Z9J"
 }

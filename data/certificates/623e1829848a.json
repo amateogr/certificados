@@ -20,6 +20,19 @@
   "original": "originals/623e1829848a.pdf",
   "parents": [],
   "skills": [
+    "Algorithms",
+    "Python Programming",
+    "Graph Theory",
+    "Deductive Reasoning",
+    "Computer Programming",
+    "Logical Reasoning",
+    "Cryptography",
+    "Cryptographic Protocols",
+    "Key Management",
+    "Arithmetic",
+    "Encryption"
+  ],
+  "skills_image": [
     "Mathematical Thinking in Computer Science",
     "Combinatorics",
     "Probability",
@@ -28,6 +41,7 @@
     "Cryptography",
     "Delivery Problem"
   ],
+  "skills_source": "web-courses",
   "source": {
     "name": null,
     "sha256": "623e1829848a988a538baf638d736122f4c13f5ba501629ea83667187fa51f6a",
@@ -38,5 +52,6 @@
   "summary": "Certificado otorgado a Ángel Mateo G. R. por completar la especialización en línea 'Introduction to Discrete Mathematics for Computer Science' a través de Coursera.",
   "thumbnail": "thumbs/623e1829848a.webp",
   "title": "Introduction to Discrete Mathematics for Computer Science",
+  "tools": [],
   "verification_url": "https://coursera.org/verify/specialization/3V77Y985SXEX"
 }

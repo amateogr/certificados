@@ -20,6 +20,33 @@
   "original": "originals/88b627e6227b.pdf",
   "parents": [],
   "skills": [
+    "FinTech",
+    "Financial Inclusion",
+    "Payment Systems",
+    "Logistic Regression",
+    "Consumer Lending",
+    "Fundraising and Crowdsourcing",
+    "Banking Services",
+    "Fundraising",
+    "Banking",
+    "Payment Processing",
+    "Emerging Technologies",
+    "Value Propositions",
+    "Digital Assets",
+    "Business Analysis",
+    "Business Solutions",
+    "Algorithms",
+    "Blockchain",
+    "Market Dynamics",
+    "Investment Management",
+    "Investments",
+    "Machine Learning",
+    "Financial Trading",
+    "Artificial Intelligence",
+    "Artificial Intelligence and Machine Learning (AI/ML)",
+    "Asset Management"
+  ],
+  "skills_image": [
     "Payment Technologies",
     "Blockchain",
     "Cryptocurrency",
@@ -28,6 +55,7 @@
     "Artificial Intelligence",
     "Investment Technology"
   ],
+  "skills_source": "web-courses",
   "source": {
     "name": null,
     "sha256": "88b627e6227b3e48c9c6eb539aed8b86cb0c4c84974a42682a221783757dee48",
@@ -38,5 +66,6 @@
   "summary": "Ángel Mateo G. R. completó la especialización online Financial Technology (Fintech) Innovations, abarcando tecnologías de pago, criptomonedas, blockchain, inversión y más.",
   "thumbnail": "thumbs/88b627e6227b.webp",
   "title": "Financial Technology (Fintech) Innovations",
+  "tools": [],
   "verification_url": "https://coursera.org/verify/specialization/3P9LEJUV3LPB"
 }

@@ -20,6 +20,18 @@
   "original": "originals/b324bc1cf5a0.pdf",
   "parents": [],
   "skills": [
+    "Mathematical Modeling",
+    "Algebra",
+    "Graphing",
+    "Applied Mathematics",
+    "Advanced Mathematics",
+    "Probability & Statistics",
+    "Arithmetic",
+    "Geometry",
+    "Analytical Skills",
+    "Deductive Reasoning"
+  ],
+  "skills_image": [
     "Algebra",
     "Equations",
     "Inequalities",
@@ -34,6 +46,7 @@
     "Quantitative analysis",
     "Logical reasoning"
   ],
+  "skills_source": "web-courses",
   "source": {
     "name": null,
     "sha256": "b324bc1cf5a0c5a18c8ff4d4ccd7ec3e9b45d6cd2cdebfebbfd2f0ac4a7c2004",
@@ -44,5 +57,6 @@
   "summary": "Ángel Mateo G. R. completó con éxito la especialización en línea 'Algebra: Elementary to Advanced', que cubre álgebra, geometría, funciones y análisis cuantitativo.",
   "thumbnail": "thumbs/b324bc1cf5a0.webp",
   "title": "Algebra: Elementary to Advanced",
+  "tools": [],
   "verification_url": "https://coursera.org/verify/specialization/QO73TE2E7LB4"
 }

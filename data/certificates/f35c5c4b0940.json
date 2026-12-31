@@ -20,6 +20,31 @@
   "original": "originals/f35c5c4b0940.pdf",
   "parents": [],
   "skills": [
+    "Java Programming",
+    "File I/O",
+    "Java",
+    "Algorithms",
+    "Computer Programming",
+    "Software Design",
+    "Program Development",
+    "Data Structures",
+    "Software Engineering",
+    "Object Oriented Programming (OOP)",
+    "Data Manipulation",
+    "Software Testing",
+    "Data Analysis",
+    "Problem Solving",
+    "Data Processing",
+    "Programming Principles",
+    "Application Programming Interface (API)",
+    "Performance Testing",
+    "Debugging",
+    "Web Servers",
+    "Cryptography",
+    "Encryption",
+    "Object Oriented Design"
+  ],
+  "skills_image": [
     "JavaScript",
     "HTML",
     "CSS",
@@ -30,6 +55,7 @@
     "Data Representation",
     "Debugging"
   ],
+  "skills_source": "web-courses",
   "source": {
     "name": null,
     "sha256": "f35c5c4b0940362d94f82199616596f56662f4a88e6c71812635862a176838ea",
@@ -40,5 +66,6 @@
   "summary": "Certificado de la especialización en Java Programming and Software Engineering Fundamentals otorgado a Ángel Mateo G. R. tras completar 5 cursos sobre desarrollo de software.",
   "thumbnail": "thumbs/f35c5c4b0940.webp",
   "title": "Java Programming and Software Engineering Fundamentals",
+  "tools": [],
   "verification_url": "https://coursera.org/verify/specialization/21FE3ROY7Q2I"
 }
