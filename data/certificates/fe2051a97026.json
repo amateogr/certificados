@@ -22,8 +22,18 @@
     "623e1829848a"
   ],
   "skills": [
+    "Program Development",
+    "Mathematical Modeling",
+    "Combinatorics",
+    "Theoretical Computer Science",
+    "Python Programming",
+    "Algorithms",
+    "Graph Theory"
+  ],
+  "skills_image": [
     "Delivery Problem"
   ],
+  "skills_source": "web",
   "source": {
     "name": null,
     "sha256": "fe2051a970265a39469f5a74279ab2366650fe9a87ea8e24bc700eb9e68fd65d",
@@ -34,5 +44,6 @@
   "summary": "Ángel Mateo G. R. completó con éxito el curso en línea \"Delivery Problem\", autorizado por la University of California San Diego y ofrecido a través de Coursera.",
   "thumbnail": "thumbs/fe2051a97026.webp",
   "title": "Delivery Problem",
+  "tools": [],
   "verification_url": "https://coursera.org/verify/56U5Z7TM9FG9"
 }

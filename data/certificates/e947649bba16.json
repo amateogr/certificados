@@ -22,9 +22,13 @@
     "89a866db65bd"
   ],
   "skills": [
+    "Algorithms"
+  ],
+  "skills_image": [
     "Shortest Paths",
     "NP-Complete Problems"
   ],
+  "skills_source": "web",
   "source": {
     "name": null,
     "sha256": "e947649bba169b2c9fc27df31bcc00341298f058b357c7d86dc97bcf5aacf011",
@@ -35,5 +39,6 @@
   "summary": "Certificado de la Universidad de Stanford en Coursera que acredita la finalización del curso Shortest Paths Revisited, NP-Complete Problems and What To Do About Them por Ángel Mateo G. R.",
   "thumbnail": "thumbs/e947649bba16.webp",
   "title": "Shortest Paths Revisited, NP-Complete Problems and What To Do About Them",
+  "tools": [],
   "verification_url": "https://coursera.org/verify/BR0JPZP2J4XJ"
 }

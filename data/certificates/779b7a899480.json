@@ -22,14 +22,14 @@
   "skills": [
     "Infrastructure As A Service (IaaS)",
     "Cloud Deployment",
-    "DevOps",
     "Cloud Computing Architecture",
     "Public Cloud",
-    "Cloud-Native Computing",
+    "DevOps",
     "Cloud Development",
     "Cloud Storage",
     "Cloud Engineering",
     "Application Deployment",
+    "Cloud-Native Computing",
     "Docker (Software)",
     "Cloud Security"
   ],

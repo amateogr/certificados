@@ -20,8 +20,23 @@
   "original": "originals/ee4761534151.pdf",
   "parents": [],
   "skills": [
+    "Software Development",
+    "Software Design Patterns",
+    "Software Development Life Cycle",
+    "Web Development",
+    "Unified Modeling Language",
+    "Software Engineering",
+    "Programming Principles",
+    "Computer Programming Tools",
+    "Software Architecture",
+    "Back-End Web Development",
+    "Software Design",
+    "Python Programming"
+  ],
+  "skills_image": [
     "Software Engineering"
   ],
+  "skills_source": "web",
   "source": {
     "name": null,
     "sha256": "ee4761534151bcd4740355f68ef3155974e0f3b006ccd0756087c991f74c8787",
@@ -32,5 +47,6 @@
   "summary": "Certificado de la realización del curso en línea \"Introduction to Software Engineering\" autorizado por IBM a través de Coursera.",
   "thumbnail": "thumbs/ee4761534151.webp",
   "title": "Introduction to Software Engineering",
+  "tools": [],
   "verification_url": "https://coursera.org/verify/1HGEPTKP1RIF"
 }

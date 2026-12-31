@@ -20,8 +20,22 @@
   "original": "originals/f68959e1525d.pdf",
   "parents": [],
   "skills": [
+    "Go To Market Strategy",
+    "Marketing Communications",
+    "Branding",
+    "Brand Loyalty",
+    "Target Market",
+    "Marketing",
+    "Customer Analysis",
+    "Communication Planning",
+    "Marketing Strategies",
+    "Consumer Behaviour",
+    "Marketing Effectiveness"
+  ],
+  "skills_image": [
     "Marketing"
   ],
+  "skills_source": "web",
   "source": {
     "name": null,
     "sha256": "f68959e1525db6bee5f0559cb0fa0b5bc5a29871e95fadbc1cd018e9995b843b",
@@ -32,5 +46,6 @@
   "summary": "Certificado del curso en línea \"Introduction to Marketing\" ofrecido por la University of Pennsylvania a través de Coursera y completado por Ángel Mateo G. R.",
   "thumbnail": "thumbs/f68959e1525d.webp",
   "title": "Introduction to Marketing",
+  "tools": [],
   "verification_url": "https://coursera.org/verify/9ICZOBG971BA"
 }

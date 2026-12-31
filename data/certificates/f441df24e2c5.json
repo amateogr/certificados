@@ -22,10 +22,24 @@
     "82939e4f17d3"
   ],
   "skills": [
+    "Diversity and Inclusion",
+    "Team Collaboration",
+    "Conflict Management",
+    "Team Performance Management",
+    "Teamwork",
+    "Team Building",
+    "Employee Coaching",
+    "Collaboration",
+    "Leadership",
+    "Team Management",
+    "Team Leadership"
+  ],
+  "skills_image": [
     "Leading High-Performing Teams",
     "Leadership",
     "Team Management"
   ],
+  "skills_source": "web",
   "source": {
     "name": null,
     "sha256": "f441df24e2c59e4b98ad4c12684697aa7874e94983fe8fe775da652cfc76d0c2",
@@ -36,5 +50,6 @@
   "summary": "Certificado del curso en línea Leading High-Performing Teams emitido por Harvard Business School Online a través de Coursera.",
   "thumbnail": "thumbs/f441df24e2c5.webp",
   "title": "Leading High-Performing Teams",
+  "tools": [],
   "verification_url": "https://coursera.org/verify/W0RJQWLUA12S"
 }

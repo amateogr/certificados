@@ -22,10 +22,22 @@
     "3f3bd445bd39"
   ],
   "skills": [
+    "File I/O",
+    "Python Programming",
+    "Computer Programming",
+    "Programming Principles",
+    "Automation",
+    "Algorithms",
+    "Data Import/Export",
+    "Cybersecurity",
+    "Debugging"
+  ],
+  "skills_image": [
     "Python",
     "Cybersecurity",
     "Automation"
   ],
+  "skills_source": "web",
   "source": {
     "name": null,
     "sha256": "dd465770569953106915dc03c313e24fadd14e96dc8dcf088295ebb2815f8d5f",
@@ -36,5 +48,6 @@
   "summary": "Certificado de la finalización del curso en línea 'Automate Cybersecurity Tasks with Python' autorizado por Google a través de Coursera.",
   "thumbnail": "thumbs/dd4657705699.webp",
   "title": "Automate Cybersecurity Tasks with Python",
+  "tools": [],
   "verification_url": "https://coursera.org/verify/ORNHV4YEM90S"
 }

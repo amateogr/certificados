@@ -20,12 +20,20 @@
   "original": "originals/ddbb56c2c8a3.pdf",
   "parents": [],
   "skills": [
+    "Data Analysis",
+    "Algebra",
+    "Derivatives",
+    "Calculus",
+    "Data Analysis Software"
+  ],
+  "skills_image": [
     "Calculus",
     "Data",
     "Modeling",
     "Limits",
     "Derivatives"
   ],
+  "skills_source": "web",
   "source": {
     "name": null,
     "sha256": "ddbb56c2c8a3848229b5bcf77b51f0b00e11d86ca85a78f028b8f9f334b96b46",
@@ -36,5 +44,6 @@
   "summary": "Certificado del curso en línea Calculus through Data & Modeling: Limits & Derivatives, autorizado por Johns Hopkins University y ofrecido a través de Coursera.",
   "thumbnail": "thumbs/ddbb56c2c8a3.webp",
   "title": "Calculus through Data & Modeling: Limits & Derivatives",
+  "tools": [],
   "verification_url": "https://coursera.org/verify/RXFSNB7GXO1U"
 }

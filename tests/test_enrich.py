@@ -267,3 +267,21 @@ def test_progress_callback_receives_each_record_as_it_is_processed(tmp_path):
     st = store(tmp_path, rec(), rec("bbbbbbbbbbbb", verification_url="https://coursera.org/verify/OK123456", credential_id="OK123456", title="Dos"))
     run_enrich(st, fetcher({URL: PAGE, "https://coursera.org/verify/OK123456": PAGE}), {}, apply=False, progress=seen.append)
     assert [r["id"] for r in seen] == ["aaaaaaaaaaaa", "bbbbbbbbbbbb"]
+
+
+def test_real_verify_page_has_the_homepage_title_and_is_still_read(tmp_path):
+    # Coursera pone el <title> de su inicio también en las verify reales: no se puede descartar por el título
+    real = '<html><title data-rh="true">Coursera | Online Courses &amp; Credentials From Top Educators. Join for Free | Coursera</title><body>' + PAGE + "</body></html>"
+    st = store(tmp_path, rec(kind="course"))
+    f = fetcher({URL: real})
+    res = run_enrich(st, f, {}, apply=True)
+    assert res[0]["status"] == "updated" and st.load("aaaaaaaaaaaa")["skills"] == ["Generative AI", "Data Ethics"]
+    assert f.calls == [URL]
+
+
+def test_real_page_fixture_with_homepage_title_gives_official_skills(tmp_path):
+    html = open("tests/fixtures/coursera_verify_excerpt.html", encoding="utf-8").read()
+    html = html.replace("<html>", '<html><title>Coursera | Online Courses &amp; Credentials From Top Educators. Join for Free | Coursera</title>', 1)
+    st = store(tmp_path, rec(kind="course"))
+    run_enrich(st, fetcher({URL: html}), {}, apply=True)
+    assert st.load("aaaaaaaaaaaa")["skills_source"] == "web"

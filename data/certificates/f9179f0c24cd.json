@@ -21,8 +21,13 @@
   "parents": [],
   "skills": [
     "Web Design",
+    "User Experience Design"
+  ],
+  "skills_image": [
+    "Web Design",
     "User Experience Engineering"
   ],
+  "skills_source": "web",
   "source": {
     "name": null,
     "sha256": "f9179f0c24cd6891cc22bade547d681162fd99aba10b74244f299ad71ef8a8a7",
@@ -33,5 +38,6 @@
   "summary": "Certificado de finalización del curso en línea \"Web Design and User Experience Engineering: Assessment\" emitido por Northeastern University a través de Coursera.",
   "thumbnail": "thumbs/f9179f0c24cd.webp",
   "title": "Web Design and User Experience Engineering: Assessment",
+  "tools": [],
   "verification_url": "https://coursera.org/verify/JPW0DIF4925L"
 }

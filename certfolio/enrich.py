@@ -137,10 +137,10 @@ def _web(rec: dict, fetch, debug_dir) -> dict:
             if debug_dir:
                 Path(debug_dir).mkdir(parents=True, exist_ok=True)
                 (Path(debug_dir) / f"{rec['id']}.html").write_text(html, "utf-8")
-        if _is_generic_home(html):
-            continue
         got = parse_html(html)
         if not got["skills"] and not got["tools"]:
+            if _is_generic_home(html):  # el título de inicio también lo llevan las verify reales: solo cuenta si no hay lista
+                continue
             link = find_course_link(html, url, rec.get("title"))
             if link and link != url:
                 html2 = fetch(link)

@@ -20,9 +20,21 @@
   "original": "originals/fd0001b4e334.pdf",
   "parents": [],
   "skills": [
+    "Market Dynamics",
+    "Supply And Demand",
+    "Tax",
+    "Policy Analysis",
+    "Resource Utilization",
+    "Resource Allocation",
+    "Decision Making",
+    "Market Analysis",
+    "Economics"
+  ],
+  "skills_image": [
     "Microeconomics",
     "Markets"
   ],
+  "skills_source": "web",
   "source": {
     "name": null,
     "sha256": "fd0001b4e334299ca1a0509dbd3d566f91e03104317002312b5b9df9c9b276a5",
@@ -33,5 +45,6 @@
   "summary": "Certificado de finalización del curso en línea \"Microeconomics: The Power of Markets\", emitido por la University of Pennsylvania a través de Coursera.",
   "thumbnail": "thumbs/fd0001b4e334.webp",
   "title": "Microeconomics: The Power of Markets",
+  "tools": [],
   "verification_url": "https://coursera.org/verify/VMBMU1YBCO4S"
 }

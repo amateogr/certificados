@@ -22,8 +22,19 @@
     "4a38d7cbed20"
   ],
   "skills": [
+    "Stakeholder Analysis",
+    "Business Strategy",
+    "Stakeholder Management",
+    "Strategic Thinking",
+    "Governance",
+    "Mergers & Acquisitions",
+    "Strategic Decision-Making",
     "Corporate Strategy"
   ],
+  "skills_image": [
+    "Corporate Strategy"
+  ],
+  "skills_source": "web",
   "source": {
     "name": null,
     "sha256": "fdb905036acd1e8b047f0dc2d05e03612e0e711ec01b19466d8c7f07a13d76e9",
@@ -34,5 +45,6 @@
   "summary": "Certificado del curso en línea \"Corporate Strategy\" otorgado por University of Illinois Urbana-Champaign a través de Coursera.",
   "thumbnail": "thumbs/fdb905036acd.webp",
   "title": "Corporate Strategy",
+  "tools": [],
   "verification_url": "https://coursera.org/verify/1R9IZ9JDCHUT"
 }

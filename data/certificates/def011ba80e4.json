@@ -20,10 +20,16 @@
   "original": "originals/def011ba80e4.pdf",
   "parents": [],
   "skills": [
+    "Generative AI",
+    "ChatGPT",
+    "Prompt Engineering"
+  ],
+  "skills_image": [
     "Prompt Engineering",
     "Generative AI",
     "AI Prompts"
   ],
+  "skills_source": "web",
   "source": {
     "name": null,
     "sha256": "def011ba80e452eda6725a4135096f6734aae40d0cfa7e8adc96f4bafd4d9aff",
@@ -34,5 +40,6 @@
   "summary": "Certificado de finalización del curso en línea 'Prompt Engineering for Generative AI: Build Better AI Prompts' ofrecido por IBM a través de Coursera.",
   "thumbnail": "thumbs/def011ba80e4.webp",
   "title": "Prompt Engineering for Generative AI: Build Better AI Prompts",
+  "tools": [],
   "verification_url": "https://coursera.org/verify/FKZYRCK1L2T7"
 }

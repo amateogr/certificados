@@ -20,13 +20,30 @@
   "original": "originals/4f2cad54d747.pdf",
   "parents": [],
   "skills": [
-    "Lifelong Learning",
-    "Critical Thinking",
+    "AI literacy",
     "Generative AI",
-    "Model Training",
-    "Innovation",
+    "AI Enablement",
     "AI Integrations",
-    "AI literacy"
+    "Critical Thinking",
+    "Analysis",
+    "Complex Problem Solving",
+    "Gemini",
+    "Google Workspace",
+    "Google Gemini",
+    "Google Sheets",
+    "Business Workflow Analysis",
+    "Artificial Intelligence and Machine Learning (AI/ML)",
+    "Innovation",
+    "Model Training",
+    "Machine Learning",
+    "Lifelong Learning",
+    "Strategic Thinking",
+    "Data Security",
+    "AI Security",
+    "Social Impact",
+    "Content Creation",
+    "Large Language Modeling",
+    "Prompt Engineering"
   ],
   "skills_image": [
     "Introduction to AI",
@@ -35,7 +52,7 @@
     "Use AI Responsibly",
     "Stay Ahead of the AI Curve"
   ],
-  "skills_source": "web",
+  "skills_source": "web-courses",
   "source": {
     "name": null,
     "sha256": "4f2cad54d7479f261bb63dc5d3c00d842d0d21c3ba5221d9acfeb0c51b8dd159",
@@ -46,9 +63,6 @@
   "summary": "Certificado de la especialización Google AI Essentials completada en línea a través de Coursera, enfocada en el uso responsable y productivo de herramientas de IA.",
   "thumbnail": "thumbs/4f2cad54d747.webp",
   "title": "Google AI Essentials",
-  "tools": [
-    "Google Sheets",
-    "Google Gemini"
-  ],
+  "tools": [],
   "verification_url": "https://coursera.org/verify/specialization/UJFBUTFLHL3S"
 }

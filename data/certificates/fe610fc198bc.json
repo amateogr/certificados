@@ -20,8 +20,17 @@
   "original": "originals/fe610fc198bc.pdf",
   "parents": [],
   "skills": [
+    "Mechanical Engineering",
+    "Numerical Analysis",
+    "Mathematical Software",
+    "Physics",
+    "Chemistry",
+    "Mechanics"
+  ],
+  "skills_image": [
     "Quantum Mechanics"
   ],
+  "skills_source": "web",
   "source": {
     "name": null,
     "sha256": "fe610fc198bc21315ccf4162189222f9e9f4aa855e9ea1a5fe7f0f916f03dfaf",
@@ -32,5 +41,6 @@
   "summary": "Ángel Mateo G. R. completó con éxito el curso en línea sobre Mecánica Cuántica autorizado por la University of Colorado Boulder a través de Coursera.",
   "thumbnail": "thumbs/fe610fc198bc.webp",
   "title": "Quantum Mechanics",
+  "tools": [],
   "verification_url": "https://coursera.org/verify/T3N5SYVJCTBG"
 }

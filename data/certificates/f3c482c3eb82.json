@@ -20,9 +20,20 @@
   "original": "originals/f3c482c3eb82.pdf",
   "parents": [],
   "skills": [
+    "Operations Management",
+    "Presentations",
+    "Problem Solving",
+    "Creative Problem-Solving",
+    "Creative Thinking",
+    "Creativity",
+    "Ideation",
+    "Innovation"
+  ],
+  "skills_image": [
     "Creativity",
     "Idea Generation"
   ],
+  "skills_source": "web",
   "source": {
     "name": null,
     "sha256": "f3c482c3eb8200142f7982cb3e861a98f8df94939d78ca8b204583cd973d0e12",
@@ -33,5 +44,6 @@
   "summary": "Certificado de la finalización del curso en línea 'Cracking the Creativity Code: Discovering Ideas' ofrecido por Technion - Israel Institute of Technology a través de Coursera.",
   "thumbnail": "thumbs/f3c482c3eb82.webp",
   "title": "Cracking the Creativity Code: Discovering Ideas",
+  "tools": [],
   "verification_url": "https://coursera.org/verify/171GZOBNKHPQ"
 }

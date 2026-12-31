@@ -22,8 +22,20 @@
     "3f3bd445bd39"
   ],
   "skills": [
+    "Intrusion Detection and Prevention",
+    "Security Information and Event Management (SIEM)",
+    "Network Monitoring",
+    "Computer Security Incident Management",
+    "Incident Response",
+    "Threat Detection",
+    "Splunk",
+    "Network Analysis",
+    "Incident Management"
+  ],
+  "skills_image": [
     "Detection and Response"
   ],
+  "skills_source": "web",
   "source": {
     "name": null,
     "sha256": "ec795ff7ff60789de7397ae6b7628ed1a4fcf242f477b23be2ce1d1531aa4005",
@@ -34,5 +46,6 @@
   "summary": "Certificado de finalización del curso en línea Sound the Alarm: Detection and Response, autorizado por Google a través de Coursera.",
   "thumbnail": "thumbs/ec795ff7ff60.webp",
   "title": "Sound the Alarm: Detection and Response",
+  "tools": [],
   "verification_url": "https://coursera.org/verify/ILGH6UNMD3DE"
 }

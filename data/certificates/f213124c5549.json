@@ -22,11 +22,26 @@
     "f35c5c4b0940"
   ],
   "skills": [
+    "User Interface (UI) Design",
+    "Computational Thinking",
+    "UI Components",
+    "Computer Programming",
+    "HTML and CSS",
+    "Event-Driven Programming",
+    "Web Design and Development",
+    "Web Design",
+    "Programming Principles",
+    "Javascript",
+    "Web Development",
+    "Algorithms"
+  ],
+  "skills_image": [
     "Programming Foundations",
     "JavaScript",
     "HTML",
     "CSS"
   ],
+  "skills_source": "web",
   "source": {
     "name": null,
     "sha256": "f213124c55498c92913a4ecc7731df5959f757ced5d75384848116346d8b179a",
@@ -37,5 +52,6 @@
   "summary": "Certificado del curso en línea \"Programming Foundations with JavaScript, HTML and CSS\" ofrecido por Duke University a través de Coursera.",
   "thumbnail": "thumbs/f213124c5549.webp",
   "title": "Programming Foundations with JavaScript, HTML and CSS",
+  "tools": [],
   "verification_url": "https://coursera.org/verify/28FGWLWRVQ33"
 }

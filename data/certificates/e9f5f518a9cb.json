@@ -22,8 +22,20 @@
     "ff12df909d4b"
   ],
   "skills": [
+    "Coaching",
+    "Problem Solving",
+    "Organizational Change",
+    "Agile Project Management",
+    "Product Roadmaps",
+    "User Story",
+    "Influencing",
+    "Backlogs",
+    "Agile Methodology"
+  ],
+  "skills_image": [
     "Agile Project Management"
   ],
+  "skills_source": "web",
   "source": {
     "name": null,
     "sha256": "e9f5f518a9cbb24c4be7fd225dd59c572ddeec6da780de45c76cdc28b8d8508b",
@@ -34,5 +46,6 @@
   "summary": "Certificado de la realización del curso en línea \"Agile Project Management\" autorizado por Google y ofrecido a través de Coursera.",
   "thumbnail": "thumbs/e9f5f518a9cb.webp",
   "title": "Agile Project Management",
+  "tools": [],
   "verification_url": "https://coursera.org/verify/QDMJ9NL48MH4"
 }

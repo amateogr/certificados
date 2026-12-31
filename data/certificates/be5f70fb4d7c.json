@@ -20,15 +20,15 @@
   "original": "originals/be5f70fb4d7c.pdf",
   "parents": [],
   "skills": [
-    "Programming Principles",
     "Version Control",
-    "Code Reusability",
+    "Programming Principles",
     "GitHub",
     "Python Programming",
-    "Jupyter",
     "Algorithms",
+    "Code Reusability",
     "Git (Version Control System)",
     "Scripting",
+    "Jupyter",
     "Computational Logic",
     "Unit Testing",
     "Maintainability"

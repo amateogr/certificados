@@ -20,9 +20,22 @@
   "original": "originals/f0b8a9460e0f.pdf",
   "parents": [],
   "skills": [
+    "Machine Learning",
+    "Cybersecurity",
+    "Machine Learning Algorithms",
+    "Email Security",
+    "Authentications",
+    "Jupyter",
+    "Fraud detection",
+    "Applied Machine Learning",
+    "Threat Detection",
+    "Artificial Intelligence"
+  ],
+  "skills_image": [
     "Artificial Intelligence",
     "Cybersecurity"
   ],
+  "skills_source": "web",
   "source": {
     "name": "Coursera 5GAURZ4X1UA6.pdf",
     "sha256": "f0b8a9460e0f26bdabeabe1ec1fc050b58ed6af60952f457fce017493dcf89be",
@@ -33,5 +46,6 @@
   "summary": "Certificado del curso en línea \"Introduction to AI for Cybersecurity\" ofrecido por Johns Hopkins University a través de Coursera y completado por Ángel Mateo G. R.",
   "thumbnail": "thumbs/f0b8a9460e0f.webp",
   "title": "Introduction to AI for Cybersecurity",
+  "tools": [],
   "verification_url": "https://coursera.org/verify/5GAURZ4X1UA6"
 }

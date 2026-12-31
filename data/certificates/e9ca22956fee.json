@@ -22,8 +22,20 @@
     "6fb2ed859024"
   ],
   "skills": [
+    "Language Competency",
+    "Vocabulary",
+    "Communication Strategies",
+    "Organizational Skills",
+    "Learning Strategies",
+    "Critical Thinking",
+    "English Language",
+    "Literacy",
+    "Oral Comprehension"
+  ],
+  "skills_image": [
     "Critical Thinking"
   ],
+  "skills_source": "web",
   "source": {
     "name": null,
     "sha256": "e9ca22956feeaeb1e22ea0f68db64bc488dac8467520bdfd1779c64da35d4ac8",
@@ -34,5 +46,6 @@
   "summary": "Ángel Mateo G. R. completó exitosamente el curso en línea autorizado por Arizona State University a través de Coursera.",
   "thumbnail": "thumbs/e9ca22956fee.webp",
   "title": "Foundations in Critical Thinking",
+  "tools": [],
   "verification_url": "https://coursera.org/verify/UIRUT6G04RGZ"
 }

@@ -20,11 +20,16 @@
   "original": "originals/dd8840f6b0d7.pdf",
   "parents": [],
   "skills": [
+    "Mechanics",
+    "Physics"
+  ],
+  "skills_image": [
     "Big Bang",
     "Dark Energy",
     "Physics",
     "Astronomy"
   ],
+  "skills_source": "web",
   "source": {
     "name": null,
     "sha256": "dd8840f6b0d775c9c9632898272d32e6ae2d73433c0213ca27d3666098bacc81",
@@ -35,5 +40,6 @@
   "summary": "Certificado de finalización del curso en línea 'From the Big Bang to Dark Energy', emitido por The University of Tokyo a través de Coursera.",
   "thumbnail": "thumbs/dd8840f6b0d7.webp",
   "title": "From the Big Bang to Dark Energy",
+  "tools": [],
   "verification_url": "https://coursera.org/verify/NFK6FEOAK1N6"
 }

@@ -20,22 +20,31 @@
   "original": "originals/3f3bd445bd39.pdf",
   "parents": [],
   "skills": [
-    "Threat Management",
     "Cybersecurity",
-    "Threat Detection",
-    "Network Architecture",
-    "Web Presence",
-    "Hardening",
+    "Security Controls",
+    "Security Information and Event Management (SIEM)",
+    "Cyber Risk",
     "Incident Response",
-    "Network Protocols",
-    "Computer Security Incident Management",
-    "Vulnerability Assessments",
-    "Network Security",
-    "Threat Modeling",
-    "Intrusion Detection and Prevention",
-    "Debugging",
     "Vulnerability Management",
-    "Cloud Security"
+    "Authorization (Computing)",
+    "Authentications",
+    "Data Security",
+    "Computer Security Incident Management",
+    "Cyber Attacks",
+    "Network Protocols",
+    "General Networking",
+    "Computer Networking",
+    "Network Security",
+    "Network Architecture",
+    "Hardening",
+    "Virtual Private Networks (VPN)",
+    "Cloud Computing",
+    "TCP/IP",
+    "Firewall",
+    "Cloud Infrastructure",
+    "Risk Mitigation",
+    "Open Web Application Security Project (OWASP)",
+    "Risk Analysis"
   ],
   "skills_image": [
     "Python",
@@ -47,7 +56,7 @@
     "Network Security",
     "Risk Management"
   ],
-  "skills_source": "web",
+  "skills_source": "web-courses",
   "source": {
     "name": null,
     "sha256": "3f3bd445bd3939755342122fd630567d0c893f6c7709b07e8bfc3c502874bf96",
@@ -58,11 +67,6 @@
   "summary": "Certificado profesional de Google Cybersecurity completado en línea a través de Coursera por Ángel Mateo G. R.",
   "thumbnail": "thumbs/3f3bd445bd39.webp",
   "title": "Google Cybersecurity",
-  "tools": [
-    "Operating Systems",
-    "SQL",
-    "Python Programming",
-    "Linux"
-  ],
+  "tools": [],
   "verification_url": "https://coursera.org/verify/professional-cert/228BKTRV045D"
 }
