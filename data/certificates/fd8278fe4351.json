@@ -1,0 +1,47 @@
+{
+  "added_at": "2026-12-31",
+  "category": "Ingeniería de software",
+  "confidence": {
+    "category": 1.0,
+    "expiry_date": 1.0,
+    "issue_date": 0.0,
+    "issuer": 1.0,
+    "skills": 1.0,
+    "title": 1.0
+  },
+  "credential_id": "8LTFH1O6UVPL",
+  "expiry_date": "2026-12-31",
+  "id": "fd8278fe4351",
+  "issue_date": null,
+  "issuer": "IBM",
+  "issues": [],
+  "kind": "certificate",
+  "language": "en",
+  "original": "originals/fd8278fe4351.pdf",
+  "parents": [],
+  "skills": [
+    "Command-Line Interface",
+    "Git (Version Control System)",
+    "DevOps",
+    "Version Control",
+    "GitHub",
+    "Open Source Technology"
+  ],
+  "skills_image": [
+    "Git",
+    "GitHub"
+  ],
+  "skills_source": "web",
+  "source": {
+    "name": "Coursera 8LTFH1O6UVPL.pdf",
+    "sha256": "fd8278fe4351a97cccadbdd5ec949654fcba50799c9bc4c8d75eeb3895c358aa",
+    "type": "file",
+    "url": null
+  },
+  "status": "ok",
+  "summary": "Certificado de finalización del curso en línea \"Getting Started with Git and GitHub\", autorizado por IBM y ofrecido a través de Coursera.",
+  "thumbnail": "thumbs/fd8278fe4351.webp",
+  "title": "Getting Started with Git and GitHub",
+  "tools": [],
+  "verification_url": "https://coursera.org/verify/8LTFH1O6UVPL"
+}
