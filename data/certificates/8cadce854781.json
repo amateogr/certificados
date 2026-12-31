@@ -1,0 +1,52 @@
+{
+  "added_at": "2026-12-31",
+  "category": "Ingeniería de software",
+  "confidence": {
+    "category": 1.0,
+    "expiry_date": 1.0,
+    "issue_date": 1.0,
+    "issuer": 1.0,
+    "skills": 1.0,
+    "title": 1.0
+  },
+  "credential_id": "HWMIHR0VZRA J",
+  "expiry_date": null,
+  "id": "8cadce854781",
+  "issue_date": "2026-12-31",
+  "issuer": "IBM",
+  "issues": [],
+  "kind": "certificate",
+  "language": "en",
+  "original": "originals/8cadce854781.pdf",
+  "parents": [],
+  "skills": [
+    "Responsive Web Design",
+    "Web Development",
+    "Scripting",
+    "Bootstrap (Front-End Framework)",
+    "Cascading Style Sheets (CSS)",
+    "Debugging",
+    "Data Validation",
+    "Browser Compatibility",
+    "Event-Driven Programming",
+    "Javascript"
+  ],
+  "skills_image": [
+    "HTML",
+    "CSS",
+    "JavaScript"
+  ],
+  "skills_source": "web",
+  "source": {
+    "name": "Coursera HWMIHR0VZRAJ.pdf",
+    "sha256": "8cadce854781b31d228efb3029ab4d3a905bae894cb7805a96045538e48cda4f",
+    "type": "file",
+    "url": null
+  },
+  "status": "ok",
+  "summary": "Certificado de finalización del curso en línea 'Introduction to HTML, CSS, & JavaScript' ofrecido por IBM a través de Coursera.",
+  "thumbnail": "thumbs/8cadce854781.webp",
+  "title": "Introduction to HTML, CSS, & JavaScript",
+  "tools": [],
+  "verification_url": "https://coursera.org/verify/HWMIHR0VZRAJ"
+}
