@@ -241,3 +241,29 @@ def test_dry_run_reports_derived_without_writing(tmp_path):
     st, f = _program_and_children(tmp_path, {"CHILD0000001": _page("SQL")})
     res = {r["id"]: r for r in run_enrich(st, f, {}, apply=False)}
     assert res["aaaaaaaaaaaa"]["status"] == "derived" and "skills_source" not in st.load("aaaaaaaaaaaa")
+
+
+HOME_SHELL = "<html><title>Coursera | Online Courses &amp; Credentials From Top Educators. Join for Free | Coursera</title><body><h2>Skills</h2></body></html>"
+
+
+def test_alternate_urls_are_not_tried_when_the_recorded_page_loaded(tmp_path):
+    st = store(tmp_path, rec(kind="specialization"))
+    f = fetcher({URL: EMPTY})
+    res = run_enrich(st, f, {}, apply=False, debug_dir=tmp_path / "dbg")
+    assert res[0]["status"] == "no-official" and f.calls == [URL]
+    assert (tmp_path / "dbg" / "aaaaaaaaaaaa.html").read_text("utf-8") == EMPTY
+    assert URL in (tmp_path / "dbg" / "diagnostico.txt").read_text("utf-8")
+
+
+def test_alternates_are_tried_when_the_recorded_page_is_the_generic_homepage(tmp_path):
+    good = "https://coursera.org/verify/professional-cert/FJXUNADCA0O9"
+    st = store(tmp_path, rec(kind="professional-certificate"))
+    run_enrich(st, fetcher({URL: HOME_SHELL, good: PAGE}), {}, apply=True)
+    assert st.load("aaaaaaaaaaaa")["skills_source"] == "web"
+
+
+def test_progress_callback_receives_each_record_as_it_is_processed(tmp_path):
+    seen = []
+    st = store(tmp_path, rec(), rec("bbbbbbbbbbbb", verification_url="https://coursera.org/verify/OK123456", credential_id="OK123456", title="Dos"))
+    run_enrich(st, fetcher({URL: PAGE, "https://coursera.org/verify/OK123456": PAGE}), {}, apply=False, progress=seen.append)
+    assert [r["id"] for r in seen] == ["aaaaaaaaaaaa", "bbbbbbbbbbbb"]

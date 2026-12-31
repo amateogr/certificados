@@ -117,18 +117,28 @@ def diagnose(rec: dict, url: str, html: str) -> str:
             f"headings: {heads}\njson-keys: {keys}\nsnippets: {snippets}\n")
 
 
+def _is_generic_home(html: str) -> bool:
+    """Coursera responde 200 con su página de inicio a URLs de verificación inexistentes."""
+    title = _TITLE.search(html[:200_000])
+    return bool(title and re.match(r"\s*Coursera\s*\|\s*Online Courses", re.sub(r"&amp;", "&", title.group(1))))
+
+
 def _web(rec: dict, fetch, debug_dir) -> dict:
-    first_error, last_html, last_url = None, None, None
+    """Lee la URL registrada. Las variantes reconstruidas solo se prueban si esa URL falla o devuelve la página de inicio."""
+    first_error, first_page = None, None
     for url in candidate_urls(rec):
         try:
             html = fetch(url)
         except (FetchError, UnsafeURL, OSError) as exc:
             first_error = first_error or exc
             continue
-        last_html, last_url = html, url
-        if debug_dir:
-            Path(debug_dir).mkdir(parents=True, exist_ok=True)
-            (Path(debug_dir) / f"{rec['id']}.html").write_text(html, "utf-8")
+        if first_page is None:
+            first_page = (url, html)
+            if debug_dir:
+                Path(debug_dir).mkdir(parents=True, exist_ok=True)
+                (Path(debug_dir) / f"{rec['id']}.html").write_text(html, "utf-8")
+        if _is_generic_home(html):
+            continue
         got = parse_html(html)
         if not got["skills"] and not got["tools"]:
             link = find_course_link(html, url, rec.get("title"))
@@ -142,48 +152,40 @@ def _web(rec: dict, fetch, debug_dir) -> dict:
                     got = parse_html(html2)
         if got["skills"] or got["tools"]:
             return got
-    if last_html is None:
+        break  # página válida sin sección: probar variantes no ayuda
+    if first_page is None:
         if first_error:
             raise first_error
         raise FetchError("sin URL de verificación utilizable")
     if debug_dir:
         with open(Path(debug_dir) / "diagnostico.txt", "a", encoding="utf-8") as fh:
-            fh.write(diagnose(rec, last_url, last_html) + "\n")
+            fh.write(diagnose(rec, *first_page) + "\n")
     return {"skills": [], "tools": []}
 
 
 def run_enrich(store: Store, fetch, pasted: dict, *, apply: bool, only: str | None = None,
-               pause: float = 0.0, debug_dir=None, pending: bool = False) -> list[dict]:
-    results = []
-    first_fetch = True
+               pause: float = 0.0, debug_dir=None, pending: bool = False, progress=None) -> list[dict]:
+    results: list[dict] = []
     overlay: dict[str, dict] = {}  # habilidades oficiales leídas en esta corrida (también en simulación)
     to_derive: list[tuple[dict, dict]] = []
-    for rec in sorted(store.load_all(), key=lambda r: r["id"]):
-        if only and rec["id"] != only:
-            continue
-        if pending and rec.get("skills_source"):
-            continue
-        manual = _paste_match(rec, pasted)
-        provider = provider_of(rec.get("verification_url"))
-        if not manual and not provider:
-            continue
-        out = {"id": rec["id"], "title": rec.get("title"), "status": "", "source": None, "message": "",
-               "before": len(rec.get("skills") or []), "after": None}
-        results.append(out)
+    fetched = False
+
+    def one(rec: dict, out: dict, manual) -> None:
+        nonlocal fetched
         if manual:
             official, source = manual, "manual"
         elif rec.get("skills_source") == "manual":
             out.update(status="skipped", message="habilidades manuales; no se tocan")
-            continue
+            return
         else:
-            if pause and not first_fetch:
+            if pause and fetched:
                 time.sleep(pause)
-            first_fetch = False
+            fetched = True
             try:
                 official, source = _web(rec, fetch, debug_dir), "web"
             except (FetchError, UnsafeURL, OSError) as exc:
                 out.update(status="error", message=str(exc)[:200])
-                continue
+                return
         if not official["skills"] and not official["tools"]:
             out.update(status="no-official", message="la página no trae 'Skills you will gain' ni 'Tools you'll learn' de este curso")
             if source == "web" and rec.get("kind") in PROGRAM_KINDS:
@@ -195,7 +197,7 @@ def run_enrich(store: Store, fetch, pasted: dict, *, apply: bool, only: str | No
                     back = {k: v for k, v in rec.items() if k != "skills_source"}
                     back.update(skills=list(rec["skills_image"]), tools=[])
                     store._write(back)
-            continue
+            return
         overlay[rec["id"]] = official
         new = dict(rec)
         if official["skills"]:
@@ -207,10 +209,25 @@ def run_enrich(store: Store, fetch, pasted: dict, *, apply: bool, only: str | No
         out.update(source=source, after=len(new["skills"]))
         if all(new.get(k) == rec.get(k) for k in ("skills", "tools", "skills_source")):
             out["status"] = "unchanged"
-            continue
+            return
         out["status"] = "updated"
         if apply:
-            store._write(new)
+            store._write(new)  # se escribe registro a registro: una interrupción no pierde lo ya hecho
+
+    for rec in sorted(store.load_all(), key=lambda r: r["id"]):
+        if only and rec["id"] != only:
+            continue
+        if pending and rec.get("skills_source"):
+            continue
+        manual = _paste_match(rec, pasted)
+        if not manual and not provider_of(rec.get("verification_url")):
+            continue
+        out = {"id": rec["id"], "title": rec.get("title"), "status": "", "source": None, "message": "",
+               "before": len(rec.get("skills") or []), "after": None}
+        results.append(out)
+        one(rec, out, manual)
+        if progress:
+            progress(out)
     _derive_programs(store, to_derive, overlay, apply)
     return results
 

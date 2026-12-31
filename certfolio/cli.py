@@ -225,14 +225,25 @@ def cmd_build(p: Pipeline, args) -> int:
     return 0
 
 
+def _enrich_line(r: dict) -> str:
+    extra = f" ({r['before']} -> {r['after']})" if r["after"] is not None else ""
+    note = f"  {r['message']}" if r["message"] else ""
+    return f"{r['status']:<11} {r['id']}  {r['title'] or '-'}{extra}{note}"
+
+
 def cmd_enrich_skills(p: Pipeline, args) -> int:
+    def live(r):  # progreso en vivo: si la terminal se cierra, lo ya hecho queda escrito y visible
+        print(_enrich_line(r), flush=True)
+
     results = run_enrich(p.store, p.web_fetch(), p.pasted(), apply=args.apply, only=args.only,
-                         pause=float(p.cfg.get("enrich_pause_seconds", 0)), debug_dir=args.debug_dir, pending=args.pending)
-    for r in results:
-        extra = f" ({r['before']} -> {r['after']})" if r["after"] is not None else ""
-        note = f"  {r['message']}" if r["message"] else ""
-        print(f"{r['status']:<11} {r['id']}  {r['title'] or '-'}{extra}{note}")
-    counts = {}
+                         pause=float(p.cfg.get("enrich_pause_seconds", 0)), debug_dir=args.debug_dir,
+                         pending=args.pending, progress=live)
+    derived = [r for r in results if r["status"] == "derived"]
+    if derived:
+        print("-- especializaciones sin lista propia (unión de las habilidades oficiales de sus cursos):")
+        for r in derived:
+            print(_enrich_line(r))
+    counts: dict[str, int] = {}
     for r in results:
         counts[r["status"]] = counts.get(r["status"], 0) + 1
     print(f"{len(results)} registro(s): " + ", ".join(f"{k}={v}" for k, v in sorted(counts.items()))
