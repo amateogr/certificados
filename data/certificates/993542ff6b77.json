@@ -1,0 +1,37 @@
+{
+  "added_at": "2026-12-31",
+  "category": "Ingeniería de software",
+  "confidence": {
+    "category": 0.9,
+    "expiry_date": 0.0,
+    "issue_date": 0.0,
+    "issuer": 0.9,
+    "skills": 1.0,
+    "title": 1.0
+  },
+  "credential_id": null,
+  "expiry_date": null,
+  "id": "993542ff6b77",
+  "issue_date": null,
+  "issuer": "IBM",
+  "issues": [],
+  "kind": "certificate",
+  "language": "en",
+  "original": "originals/993542ff6b77.png",
+  "parents": [],
+  "skills": [
+    "Git",
+    "GitHub"
+  ],
+  "source": {
+    "name": "git-and-github-essentials.1.png",
+    "sha256": "993542ff6b7738549fa4d8d845a2e62f6764838b284fb6547dcaeb70ff6e94b4",
+    "type": "file",
+    "url": null
+  },
+  "status": "ok",
+  "summary": "Insignia digital emitida por IBM Developer Skills Network para el curso Git and GitHub Essentials.",
+  "thumbnail": "thumbs/993542ff6b77.webp",
+  "title": "Git and GitHub Essentials",
+  "verification_url": null
+}

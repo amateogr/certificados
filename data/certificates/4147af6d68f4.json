@@ -1,0 +1,38 @@
+{
+  "added_at": "2026-12-31",
+  "category": "Ingeniería de software",
+  "confidence": {
+    "category": 0.9,
+    "expiry_date": 1.0,
+    "issue_date": 1.0,
+    "issuer": 1.0,
+    "skills": 1.0,
+    "title": 1.0
+  },
+  "credential_id": null,
+  "expiry_date": null,
+  "id": "4147af6d68f4",
+  "issue_date": null,
+  "issuer": "IBM Developer Skills Network",
+  "issues": [],
+  "kind": "certificate",
+  "language": "en",
+  "original": "originals/4147af6d68f4.png",
+  "parents": [],
+  "skills": [
+    "HTML",
+    "CSS",
+    "JavaScript"
+  ],
+  "source": {
+    "name": "introduction-to-html-css-javascript.png",
+    "sha256": "4147af6d68f4323e688d15a914eb3348325f2d49ba472fa81cc59cd3249f1f09",
+    "type": "file",
+    "url": null
+  },
+  "status": "ok",
+  "summary": "Insignia digital que certifica el curso Introduction to HTML, CSS, & JavaScript emitida por IBM Developer Skills Network a través de Coursera.",
+  "thumbnail": "thumbs/4147af6d68f4.webp",
+  "title": "Introduction to HTML, CSS, & JavaScript",
+  "verification_url": null
+}
