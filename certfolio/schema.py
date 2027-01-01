@@ -12,6 +12,7 @@ import unicodedata
 from urllib.parse import urlsplit, urlunsplit
 
 from .sanitize import clean_text
+from .webskills import provider_of
 
 CATEGORIES = (
     "Ciencia de datos e IA",
@@ -175,6 +176,17 @@ def normalize_record(
 
     conf_in = raw.get("confidence") if isinstance(raw.get("confidence"), dict) else {}
     confidence = {k: _clamp(conf_in[k]) for k in CONFIDENCE_FIELDS if k in conf_in}
+    credential_id = clean_text(raw.get("credential_id"), 80)
+
+    if provider_of(verification_url) == "coursera":
+        # Los certificados de Coursera no caducan: su única fecha es la de emisión.
+        if not issue_date and expiry_date and expiry_date <= today.isoformat()[: len(expiry_date)]:
+            issue_date, expiry_date = expiry_date, None
+            confidence["issue_date"] = confidence.get("expiry_date", 0.0)
+        # El PDF separa letras ("...VZRA J"); la URL de verificación conserva el ID íntegro.
+        slug = verification_url.rstrip("/").rsplit("/", 1)[-1]
+        if credential_id and re.sub(r"\s+", "", credential_id).casefold() == slug.casefold():
+            credential_id = slug
 
     if source_text:
         toks = set(_tokens(source_text))
@@ -212,7 +224,7 @@ def normalize_record(
         "kind": kind,
         "parents": parent_ids,
         "skills": skills,
-        "credential_id": clean_text(raw.get("credential_id"), 80),
+        "credential_id": credential_id,
         "verification_url": verification_url,
         "language": lang,
         "summary": clean_text(raw.get("summary"), 280),

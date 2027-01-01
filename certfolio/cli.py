@@ -56,13 +56,15 @@ class Pipeline:
         if self.store.has(cid):
             prev = self.store.load(cid)
             return {"source": label, "status": "duplicate", "id": cid, "title": prev.get("title"),
-                    "issuer": prev.get("issuer"), "issues": []}
+                    "issuer": prev.get("issuer"), "issues": prev.get("issues") or [],
+                    "published": prev.get("status") == "ok"}
         record = extract_certificate(source, self.provider, self.cfg)
         match = self._find_match(record)
         if match is not None:
             if match.get("thumbnail") or not (source.thumb_source or source.original):
                 return {"source": label, "status": "duplicate", "id": match["id"], "title": match.get("title"),
-                        "issuer": match.get("issuer"), "issues": []}
+                        "issuer": match.get("issuer"), "issues": match.get("issues") or [],
+                        "published": match.get("status") == "ok"}
             merged = dict(match)
             if record.get("status") == "ok":  # el archivo manda; si su lectura no es fiable, se conservan los datos previos
                 for key in FILE_PRIORITY_FIELDS:
@@ -145,6 +147,10 @@ def _comment(results: list[dict]) -> str:
                          f"Revisa `data/certificates/{r['id']}.json` y ejecuta `python -m certfolio approve {r['id']}`.")
         elif r["status"] == "merged":
             lines.append(f"- 🔗 {who}: archivo adjuntado a la credencial que ya existía.")
+        elif r["status"] == "duplicate" and not r.get("published", True):
+            why = "; ".join(r["issues"][:3]) or "en revisión"
+            lines.append(f"- ⚠️ {who} ya estaba registrado pero **sin publicar**: {why}. "
+                         f"Corrige `data/certificates/{r['id']}.json` y ejecuta `python -m certfolio approve {r['id']}`.")
         elif r["status"] == "duplicate":
             lines.append(f"- ♻️ {who} ya estaba registrado.")
         else:
@@ -157,6 +163,17 @@ def _write_outputs(root: Path, args, results: list[dict]) -> None:
         (root / args.report).write_text(json.dumps({"results": results}, ensure_ascii=False, indent=2), "utf-8")
     if getattr(args, "comment_file", None):
         (root / args.comment_file).write_text(_comment(results), "utf-8")
+
+
+def _announce(env, results: list[dict]) -> None:
+    """Sin issue no hay comentario: el resultado de inbox/ va al log y al resumen de la ejecución en Actions."""
+    if not results:
+        return
+    text = _comment(results)
+    print(text)
+    if env.get("GITHUB_STEP_SUMMARY"):
+        with open(env["GITHUB_STEP_SUMMARY"], "a", encoding="utf-8") as fh:
+            fh.write(text + "\n")
 
 
 def cmd_ingest_inbox(p: Pipeline, args) -> int:
@@ -178,6 +195,7 @@ def cmd_ingest_inbox(p: Pipeline, args) -> int:
         else:
             f.unlink()
     _write_outputs(p.root, args, results)
+    _announce(p.env, results)
     return 0
 
 

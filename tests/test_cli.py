@@ -361,3 +361,15 @@ def test_merge_never_replaces_official_skills_with_image_skills(root):
     assert report(root)["results"][0]["status"] == "merged"
     rec = json.loads((root / f"data/certificates/{CV_ID}.json").read_text("utf-8"))
     assert rec["skills"] == ["Generative AI"] and rec["tools"] == ["Blockchain"] and rec["skills_source"] == "web"
+
+
+def test_reupload_of_unpublished_record_says_why(root, capsys):
+    low = '{"title": "X", "issuer": null, "issue_date": null, "confidence": {"title": 0.9}}'
+    (root / "inbox/a.png").write_bytes(make_png())
+    run(root, ["ingest-inbox"], provider=FakeProvider(low))
+    capsys.readouterr()
+    (root / "inbox/a.png").write_bytes(make_png())
+    summary = root / "summary.md"
+    run(root, ["ingest-inbox"], provider=FakeProvider(low), env={"GITHUB_STEP_SUMMARY": str(summary)})
+    for text in (capsys.readouterr().out, summary.read_text("utf-8")):
+        assert "sin publicar" in text and "issuer: missing" in text

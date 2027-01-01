@@ -185,3 +185,25 @@ def test_unknown_kind_and_invalid_parent_ids_are_discarded():
 
 def test_all_kinds_are_known():
     assert set(KINDS) == {"certificate", "course", "specialization", "professional-certificate", "badge", "recognition"}
+
+
+def test_coursera_single_date_read_as_expiry_becomes_issue_date():
+    rec, _ = norm(raw(issue_date=None, expiry_date="2026-12-01",
+                      verification_url="https://coursera.org/verify/8LTFH1O6UVPL",
+                      confidence={"title": 0.95, "issuer": 0.95, "issue_date": 0.0, "expiry_date": 1.0}))
+    assert (rec["issue_date"], rec["expiry_date"], rec["status"]) == ("2026-12-01", None, "ok")
+
+
+def test_non_coursera_expiry_without_issue_date_is_kept():
+    rec, _ = norm(raw(issue_date=None, expiry_date="2026-12-01", verification_url="https://example.org/c/1"))
+    assert (rec["issue_date"], rec["expiry_date"]) == (None, "2026-12-01")
+
+
+def test_coursera_credential_id_loses_pdf_letter_spacing():
+    rec, _ = norm(raw(credential_id="HWMIHR0VZRA J", verification_url="https://coursera.org/verify/HWMIHR0VZRAJ"))
+    assert rec["credential_id"] == "HWMIHR0VZRAJ"
+
+
+def test_credential_id_with_meaningful_spaces_is_untouched():
+    rec, _ = norm(raw(credential_id="SS-01 Foja 082", verification_url="https://coursera.org/verify/HWMIHR0VZRAJ"))
+    assert rec["credential_id"] == "SS-01 Foja 082"
