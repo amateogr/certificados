@@ -18,7 +18,9 @@
   "kind": "certificate",
   "language": "en",
   "original": "originals/60f133873e23.pdf",
-  "parents": [],
+  "parents": [
+    "191b4169ebce"
+  ],
   "skills": [
     "Data Management",
     "Data Analysis",

@@ -20,8 +20,21 @@
   "original": "originals/c192e0e04fba.pdf",
   "parents": [],
   "skills": [
+    "Big Data",
+    "Data Science",
+    "Digital Transformation",
+    "Data-Driven Decision-Making",
+    "Data Mining",
+    "Deep Learning",
+    "Machine Learning",
+    "Data Literacy",
+    "Cloud Computing",
+    "Data Storage"
+  ],
+  "skills_image": [
     "Data Science"
   ],
+  "skills_source": "manual",
   "source": {
     "name": null,
     "sha256": "c192e0e04fbae5d99450718d6fcd233339316c5f0019ca9ea41b00c090dc3f7d",
@@ -32,5 +45,6 @@
   "summary": "Ángel Mateo G. R. completó con éxito el curso en línea \"What is Data Science?\", autorizado por IBM y ofrecido a través de Coursera.",
   "thumbnail": "thumbs/c192e0e04fba.webp",
   "title": "What is Data Science?",
+  "tools": [],
   "verification_url": "https://coursera.org/verify/GUIPKA8A4OHZ"
 }

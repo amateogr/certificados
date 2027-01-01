@@ -18,7 +18,9 @@
   "kind": "certificate",
   "language": "en",
   "original": "originals/b0ab957e436a.pdf",
-  "parents": [],
+  "parents": [
+    "191b4169ebce"
+  ],
   "skills": [
     "Responsible AI",
     "Big Data",

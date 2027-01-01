@@ -18,7 +18,9 @@
   "kind": "certificate",
   "language": "en",
   "original": "originals/03f0b24b4f35.pdf",
-  "parents": [],
+  "parents": [
+    "191b4169ebce"
+  ],
   "skills": [
     "Fraud detection",
     "Risk Analysis",

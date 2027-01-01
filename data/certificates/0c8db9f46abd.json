@@ -18,7 +18,9 @@
   "kind": "certificate",
   "language": "en",
   "original": "originals/0c8db9f46abd.pdf",
-  "parents": [],
+  "parents": [
+    "191b4169ebce"
+  ],
   "skills": [
     "Machine Learning",
     "Human Resources",
