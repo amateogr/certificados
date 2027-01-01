@@ -4,15 +4,15 @@
   "confidence": {
     "category": 1.0,
     "expiry_date": 1.0,
-    "issue_date": 0.0,
+    "issue_date": 1.0,
     "issuer": 1.0,
     "skills": 1.0,
     "title": 1.0
   },
   "credential_id": "8LTFH1O6UVPL",
-  "expiry_date": "2026-12-31",
+  "expiry_date": null,
   "id": "fd8278fe4351",
-  "issue_date": null,
+  "issue_date": "2026-12-31",
   "issuer": "IBM",
   "issues": [],
   "kind": "certificate",

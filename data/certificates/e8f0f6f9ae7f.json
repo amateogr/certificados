@@ -5,7 +5,7 @@
     "category": 0.8,
     "expiry_date": 1.0,
     "issue_date": 1.0,
-    "issuer": 0.4,
+    "issuer": 1.0,
     "skills": 0.9,
     "title": 1.0
   },
@@ -13,10 +13,8 @@
   "expiry_date": null,
   "id": "e8f0f6f9ae7f",
   "issue_date": "2025-07-02",
-  "issuer": null,
-  "issues": [
-    "issuer: missing"
-  ],
+  "issuer": "Universidad de Colima",
+  "issues": [],
   "kind": "certificate",
   "language": "es",
   "original": "originals/e8f0f6f9ae7f.pdf",
@@ -30,7 +28,7 @@
     "type": "file",
     "url": null
   },
-  "status": "needs-review",
+  "status": "ok",
   "summary": "Certificado de participación en el taller Comunicación efectiva: de la idea a la acción, con duración de 12 horas, emitido el 2 de julio de 2025.",
   "thumbnail": "thumbs/e8f0f6f9ae7f.webp",
   "title": "Comunicación efectiva: de la idea a la acción",

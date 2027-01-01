@@ -4,7 +4,7 @@
   "confidence": {
     "category": 0.9,
     "expiry_date": 0.0,
-    "issue_date": 0.0,
+    "issue_date": 1.0,
     "issuer": 0.9,
     "skills": 1.0,
     "title": 1.0
@@ -12,10 +12,10 @@
   "credential_id": null,
   "expiry_date": null,
   "id": "993542ff6b77",
-  "issue_date": null,
+  "issue_date": "2026-12-31",
   "issuer": "IBM",
   "issues": [],
-  "kind": "certificate",
+  "kind": "badge",
   "language": "en",
   "original": "originals/993542ff6b77.png",
   "parents": [],
